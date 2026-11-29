@@ -72,28 +72,28 @@ Description: Fish shell configuration for SopLOS
  applied to both new and existing users. Sets Fish as the default shell.
 
 Package: future-soplos-cursors
-Version: 1.0.0
+Version: 1.0.0-1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://github.com/SoplosLinux/future-soplos
 Priority: optional
 Section: x11
-Filename: pool/main/f/future-soplos-cursors/future-soplos-cursors_1.0.0_all.deb
-Size: 161460
-SHA256: bd87bbbf00107b94a6a06fc74855694f4c62c62d72b7f194b01fcfd71e30137f
-SHA1: 0f856ca69aacb054988974881c3ba4f48dc939f1
-MD5sum: 7a89584ec65fcbb395db25ec775fcec4
+Filename: pool/main/f/future-soplos-cursors/future-soplos-cursors_1.0.0-1_all.deb
+Size: 161608
+SHA256: 7af9e3dcbdc4de35fd7e3c07129306245d9d3a00fac98064a8f5178214b7dede
+SHA1: 063e93295a32cc044d49ec0e88e9ca7edab0d7a5
+MD5sum: d08aff8c4c954339998b2c2c445da26e
 Description: Future cursor theme in the Soplos Linux colors
  The Future cursors recolored with the Soplos palette, installed in
- /usr/share/icons/Future-Soplos. The theme has a scalable SVG version, which
+ /usr/share/icons/Future-cursors. The theme has a scalable SVG version, which
  GNOME 51 needs, and the XCursor files for every other desktop.
  .
- It replaces the Future cursors of Soplos Linux: the folder Future-cursors
- becomes a link to this theme.
+ It replaces the Future cursors of Soplos Linux and keeps their folder name,
+ so no setting has to change.
  .
  Based on Future cursors by yeyushengfan258, which is based on Capitaine
  cursors.
- Build date: 2026-11-27
+ Build date: 2026-11-29
 
 Package: ghostty
 Version: 1.4.0-1
