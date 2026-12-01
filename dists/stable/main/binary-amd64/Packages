@@ -697,25 +697,25 @@ Description: Soplos Plymouth theme.
  Build date: 2025-12-20
 
 Package: soplos-release
-Version: 1.0.1-2
+Version: 1.0.1-3
 Architecture: all
 Maintainer: Sergi Perich
 Priority: required
 Section: admin
-Filename: pool/main/s/soplos-release/soplos-release_1.0.1-2_all.deb
-Size: 6512
-SHA256: f99edcf8944cd67651bc886d5e90f396eb864b12052bf76c9148ae6c0dc032ce
-SHA1: 745ac0d07dd45b0db13736a68c9f36ed72820601
-MD5sum: d259f793ed94128c504ac1c846566926
+Filename: pool/main/s/soplos-release/soplos-release_1.0.1-3_all.deb
+Size: 6516
+SHA256: f6febe1ea6c1f16bf2b0f5a14918361961329a613df35cb8288a55fcacceeec1
+SHA1: d4e7c890bc3826c79963d9d1c174894743e226cd
+MD5sum: 4916d5f934bd78cc3a214331bc4ded3f
 Description: Soplos Linux release information (internal system package)
  This package contains release information and version files for Soplos Linux.
  It is essential for operating system identification.
  .
  This is an internal system package and does not provide any user interface.
- This release corresponds to Soplos Linux Tyson 2026.11.
+ This release corresponds to Soplos Linux Tyson 2026.12.
 Essential: yes
 Replaces: base-files
-Recommends: branding-soplos, soplos-grub-theme, soplos-plasma-classic-black-theme, soplos-plasma-classic-white-theme, soplos-plasma-modern-black-themes, soplos-plasma-modern-white-themes, soplos-plymouth-theme, soplos-wallpapers01, soplos-wallpapers02, fastfetch-soplos, future-soplos-cursors
+Recommends: branding-soplos, soplos-grub-theme, soplos-plasma-classic-black-theme, soplos-plasma-classic-white-theme, soplos-plasma-modern-black-themes, soplos-plasma-modern-white-themes, soplos-plymouth-theme, soplos-wallpapers01, soplos-wallpapers02, fastfetch-soplos, soplos-wallpapers2027, future-soplos-cursors
 
 Package: soplos-repo-selector
 Version: 3.0.0
