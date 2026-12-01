@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261201T070148
+Time: 20261201T110306
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1251,6 +1251,11 @@ Provides:
   binaries:
     - "soplos-kernel-installer"
 Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1796083200
+    description:
+      C: "<p>Kernels built without module signing now disable IMA_ARCH_POLICY so they boot under Secure Boot, the Secure Boot page reads /boot/efi through pkexec when mounted with umask=0077, and Zen patch lookup stops paging once GitHub releases are older than the requested kernel.</p>"
   - version: "3.0.0"
     type: stable
     unix-timestamp: 1794873600

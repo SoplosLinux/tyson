@@ -180,6 +180,11 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-01">
+      <description>
+        <p>Kernels built without module signing now disable IMA_ARCH_POLICY so they boot under Secure Boot, the Secure Boot page reads /boot/efi through pkexec when mounted with umask=0077, and Zen patch lookup stops paging once GitHub releases are older than the requested kernel.</p>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-11-17">
       <description>
         <p>First stable release.</p>

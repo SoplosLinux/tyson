@@ -531,20 +531,20 @@ Description: Soplos Icons, the original icon theme of Soplos Linux
  Build date: 2026-11-30
 
 Package: soplos-kernel-installer
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 7375
+Installed-Size: 7404
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, apt, curl, gpg, pciutils, util-linux, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: mokutil, openssl, sbsigntool, efibootmgr
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-kernel-installer/soplos-kernel-installer_3.0.0_amd64.deb
-Size: 3477912
-SHA256: 655b5ad055b354ac1a51948465edc14b7804d90d2c698a50377197ef4db7f2d3
-SHA1: 08e18e60f7cb59965180aa57eb15e0f08b8b99b0
-MD5sum: de39e0b710324b5f2a4143ac1483123e
+Filename: pool/main/s/soplos-kernel-installer/soplos-kernel-installer_3.0.0-1_amd64.deb
+Size: 3491736
+SHA256: 4e9c9a7589779c97189873f1b240fa42279042d6eeae638bd77b677be21b2f24
+SHA1: 748618cd0d9dbcbd97f79f6aa2923f079ce7f6fe
+MD5sum: c6b352f7c8db45317704196638b799d9
 Description: Build and install Linux kernels on Soplos Linux
  Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
 
