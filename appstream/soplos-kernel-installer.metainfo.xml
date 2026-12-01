@@ -183,6 +183,13 @@
     <release version="3.0.0-1" date="2026-12-01">
       <description>
         <p>Kernels built without module signing now disable IMA_ARCH_POLICY so they boot under Secure Boot, the Secure Boot page reads /boot/efi through pkexec when mounted with umask=0077, and Zen patch lookup stops paging once GitHub releases are older than the requested kernel.</p>
+        <p xml:lang="es">Los kernels compilados sin firma de módulos ahora desactivan IMA_ARCH_POLICY para arrancar con Secure Boot, la página de Secure Boot lee /boot/efi mediante pkexec cuando está montado con umask=0077 y la búsqueda de parches Zen deja de paginar cuando las versiones en GitHub son anteriores al kernel pedido.</p>
+        <p xml:lang="fr">Les noyaux compilés sans signature de modules désactivent désormais IMA_ARCH_POLICY pour démarrer avec Secure Boot, la page Secure Boot lit /boot/efi via pkexec lorsqu'il est monté avec umask=0077 et la recherche du patch Zen s'arrête dès que les versions GitHub sont plus anciennes que le noyau demandé.</p>
+        <p xml:lang="pt">Os kernels compilados sem assinatura de módulos agora desativam IMA_ARCH_POLICY para arrancar com Secure Boot, a página do Secure Boot lê /boot/efi através do pkexec quando montado com umask=0077 e a procura do patch Zen para de paginar quando as versões no GitHub são anteriores ao kernel pedido.</p>
+        <p xml:lang="de">Ohne Modulsignatur gebaute Kernel deaktivieren nun IMA_ARCH_POLICY, damit sie unter Secure Boot starten, die Secure-Boot-Seite liest /boot/efi bei umask=0077 über pkexec und die Zen-Patch-Suche stoppt, sobald die GitHub-Releases älter als der gewünschte Kernel sind.</p>
+        <p xml:lang="it">I kernel compilati senza firma dei moduli ora disattivano IMA_ARCH_POLICY per avviarsi con Secure Boot, la pagina Secure Boot legge /boot/efi tramite pkexec quando è montato con umask=0077 e la ricerca della patch Zen si ferma quando le release su GitHub sono precedenti al kernel richiesto.</p>
+        <p xml:lang="ru">Ядра, собранные без подписи модулей, теперь отключают IMA_ARCH_POLICY для загрузки с Secure Boot, страница Secure Boot читает /boot/efi через pkexec при монтировании с umask=0077, а поиск патча Zen останавливается, когда релизы на GitHub старше запрошенного ядра.</p>
+        <p xml:lang="ro">Kernelele compilate fără semnarea modulelor dezactivează acum IMA_ARCH_POLICY pentru a porni cu Secure Boot, pagina Secure Boot citește /boot/efi prin pkexec când este montat cu umask=0077, iar căutarea patch-ului Zen se oprește când versiunile de pe GitHub sunt mai vechi decât kernelul cerut.</p>
       </description>
     </release>
     <release version="3.0.0" date="2026-11-17">
