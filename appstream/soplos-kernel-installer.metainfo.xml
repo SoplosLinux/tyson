@@ -180,6 +180,18 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-2" date="2026-12-02">
+      <description>
+        <p>The Secure Boot page now recognises the bootloader entry the computer started from, also when efibootmgr writes its path after the partition, and no longer warns that shim is missing in the EFI/BOOT folder, where it is named BOOTX64.EFI.</p>
+        <p xml:lang="es">La página de Secure Boot reconoce ahora la entrada del cargador de arranque con la que ha arrancado el equipo, también cuando efibootmgr escribe su ruta después de la partición, y ya no avisa de que falta shim en la carpeta EFI/BOOT, donde se llama BOOTX64.EFI.</p>
+        <p xml:lang="fr">La page Secure Boot reconnaît désormais l'entrée du chargeur de démarrage utilisée par l'ordinateur, même lorsque efibootmgr écrit son chemin après la partition, et n'indique plus que shim est absent du dossier EFI/BOOT, où il s'appelle BOOTX64.EFI.</p>
+        <p xml:lang="pt">A página do Secure Boot reconhece agora a entrada do gestor de arranque com que o computador arrancou, também quando o efibootmgr escreve o seu caminho depois da partição, e já não avisa de que falta o shim na pasta EFI/BOOT, onde se chama BOOTX64.EFI.</p>
+        <p xml:lang="de">Die Secure-Boot-Seite erkennt nun den Bootloader-Eintrag, mit dem der Computer gestartet wurde, auch wenn efibootmgr den Pfad nach der Partition schreibt, und meldet nicht mehr, dass shim im Ordner EFI/BOOT fehlt, wo es BOOTX64.EFI heißt.</p>
+        <p xml:lang="it">La pagina Secure Boot riconosce ora la voce del bootloader da cui il computer si è avviato, anche quando efibootmgr scrive il percorso dopo la partizione, e non segnala più la mancanza di shim nella cartella EFI/BOOT, dove si chiama BOOTX64.EFI.</p>
+        <p xml:lang="ru">Страница Secure Boot теперь распознаёт запись загрузчика, с которой запустился компьютер, в том числе когда efibootmgr пишет путь после раздела, и больше не сообщает об отсутствии shim в папке EFI/BOOT, где он называется BOOTX64.EFI.</p>
+        <p xml:lang="ro">Pagina Secure Boot recunoaște acum intrarea încărcătorului cu care a pornit calculatorul, chiar și când efibootmgr scrie calea după partiție, și nu mai avertizează că lipsește shim din folderul EFI/BOOT, unde se numește BOOTX64.EFI.</p>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-12-01">
       <description>
         <p>Kernels built without module signing now disable IMA_ARCH_POLICY so they boot under Secure Boot, the Secure Boot page reads /boot/efi through pkexec when mounted with umask=0077, and Zen patch lookup stops paging once GitHub releases are older than the requested kernel.</p>
