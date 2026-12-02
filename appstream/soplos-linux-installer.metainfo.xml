@@ -276,6 +276,60 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-3" date="2026-12-02">
+      <description>
+        <p>The window that offers the update of the installer is clearer while it updates.</p>
+        <p xml:lang="es">La ventana que ofrece actualizar el instalador es más clara mientras actualiza.</p>
+        <p xml:lang="fr">La fenêtre qui propose la mise à jour de l’installateur est plus claire pendant la mise à jour.</p>
+        <p xml:lang="de">Das Fenster, das die Aktualisierung des Installationsprogramms anbietet, ist während der Aktualisierung klarer.</p>
+        <p xml:lang="pt">A janela que oferece a atualização do instalador é mais clara enquanto atualiza.</p>
+        <p xml:lang="it">La finestra che propone l’aggiornamento del programma di installazione è più chiara durante l’aggiornamento.</p>
+        <p xml:lang="ro">Fereastra care oferă actualizarea programului de instalare este mai clară în timpul actualizării.</p>
+        <p xml:lang="ru">Окно, предлагающее обновить установщик, стало понятнее во время обновления.</p>
+        <ul>
+          <li>It no longer shows the two buttons while it updates: before, the disabled one looked active and Continue without updating did nothing.</li>
+          <li xml:lang="es">Ya no muestra los dos botones mientras actualiza: antes, el desactivado parecía activo y Continuar sin actualizar no hacía nada.</li>
+          <li xml:lang="fr">Elle n’affiche plus les deux boutons pendant la mise à jour : avant, le bouton désactivé semblait actif et Continuer sans mettre à jour ne faisait rien.</li>
+          <li xml:lang="de">Es zeigt während der Aktualisierung nicht mehr die beiden Schaltflächen: Vorher wirkte die deaktivierte aktiv, und „Ohne Aktualisierung fortfahren“ tat nichts.</li>
+          <li xml:lang="pt">Já não mostra os dois botões enquanto atualiza: antes, o desativado parecia ativo e Continuar sem atualizar não fazia nada.</li>
+          <li xml:lang="it">Non mostra più i due pulsanti durante l’aggiornamento: prima quello disattivato sembrava attivo e Continua senza aggiornare non faceva nulla.</li>
+          <li xml:lang="ro">Nu mai arată cele două butoane în timpul actualizării: înainte, cel dezactivat părea activ, iar Continuă fără actualizare nu făcea nimic.</li>
+          <li xml:lang="ru">Во время обновления оно больше не показывает две кнопки: раньше отключённая выглядела активной, а «Продолжить без обновления» ничего не делала.</li>
+          <li>Its title now says that the installer is being updated, and a thin bar slides under the text, as in the other Soplos apps.</li>
+          <li xml:lang="es">Su título ahora dice que el instalador se está actualizando, y una barra fina se desliza bajo el texto, como en las demás apps de Soplos.</li>
+          <li xml:lang="fr">Son titre indique désormais que l’installateur est en cours de mise à jour, et une barre fine glisse sous le texte, comme dans les autres applications Soplos.</li>
+          <li xml:lang="de">Sein Titel sagt jetzt, dass das Installationsprogramm aktualisiert wird, und ein dünner Balken gleitet unter dem Text, wie in den anderen Soplos-Apps.</li>
+          <li xml:lang="pt">O título agora diz que o instalador está a ser atualizado, e uma barra fina desliza sob o texto, como nas outras apps do Soplos.</li>
+          <li xml:lang="it">Il titolo ora dice che il programma di installazione si sta aggiornando, e una barra sottile scorre sotto il testo, come nelle altre app Soplos.</li>
+          <li xml:lang="ro">Titlul spune acum că programul de instalare se actualizează, iar o bară subțire alunecă sub text, ca în celelalte aplicații Soplos.</li>
+          <li xml:lang="ru">Заголовок теперь сообщает, что установщик обновляется, а под текстом скользит тонкая полоса, как в других приложениях Soplos.</li>
+          <li>If the update fails, the buttons come back, so it can be tried again or the installation can continue with this version.</li>
+          <li xml:lang="es">Si la actualización falla, los botones vuelven, para poder intentarlo de nuevo o seguir con la instalación con esta versión.</li>
+          <li xml:lang="fr">Si la mise à jour échoue, les boutons reviennent, pour pouvoir réessayer ou poursuivre l’installation avec cette version.</li>
+          <li xml:lang="de">Schlägt die Aktualisierung fehl, kommen die Schaltflächen zurück, damit man es erneut versuchen oder die Installation mit dieser Version fortsetzen kann.</li>
+          <li xml:lang="pt">Se a atualização falhar, os botões voltam, para poder tentar de novo ou continuar a instalação com esta versão.</li>
+          <li xml:lang="it">Se l’aggiornamento fallisce, i pulsanti tornano, per poter riprovare o proseguire l’installazione con questa versione.</li>
+          <li xml:lang="ro">Dacă actualizarea eșuează, butoanele revin, ca să se poată încerca din nou sau să se continue instalarea cu această versiune.</li>
+          <li xml:lang="ru">Если обновление не удалось, кнопки возвращаются, чтобы можно было повторить попытку или продолжить установку с этой версией.</li>
+          <li>Pressing Enter while it updates no longer starts the update a second time.</li>
+          <li xml:lang="es">Pulsar Enter mientras actualiza ya no inicia la actualización una segunda vez.</li>
+          <li xml:lang="fr">Appuyer sur Entrée pendant la mise à jour ne lance plus la mise à jour une seconde fois.</li>
+          <li xml:lang="de">Enter während der Aktualisierung startet die Aktualisierung nicht mehr ein zweites Mal.</li>
+          <li xml:lang="pt">Premir Enter enquanto atualiza já não inicia a atualização uma segunda vez.</li>
+          <li xml:lang="it">Premere Invio durante l’aggiornamento non avvia più l’aggiornamento una seconda volta.</li>
+          <li xml:lang="ro">Apăsarea tastei Enter în timpul actualizării nu mai pornește actualizarea a doua oară.</li>
+          <li xml:lang="ru">Нажатие Enter во время обновления больше не запускает обновление второй раз.</li>
+          <li>The window is drawn by the version already installed, so the images that carry 3.0.0-1 or 3.0.0-2 keep showing the previous one while they update to this one.</li>
+          <li xml:lang="es">La ventana la dibuja la versión ya instalada, así que las imágenes que llevan la 3.0.0-1 o la 3.0.0-2 siguen mostrando la anterior mientras se actualizan a esta.</li>
+          <li xml:lang="fr">La fenêtre est dessinée par la version déjà installée, donc les images qui contiennent la 3.0.0-1 ou la 3.0.0-2 continuent d’afficher l’ancienne pendant qu’elles passent à celle-ci.</li>
+          <li xml:lang="de">Das Fenster wird von der bereits installierten Version gezeichnet, daher zeigen die Images mit 3.0.0-1 oder 3.0.0-2 weiterhin das vorherige, während sie auf diese aktualisieren.</li>
+          <li xml:lang="pt">A janela é desenhada pela versão já instalada, por isso as imagens que levam a 3.0.0-1 ou a 3.0.0-2 continuam a mostrar a anterior enquanto se atualizam para esta.</li>
+          <li xml:lang="it">La finestra è disegnata dalla versione già installata, quindi le immagini che contengono la 3.0.0-1 o la 3.0.0-2 continuano a mostrare la precedente mentre si aggiornano a questa.</li>
+          <li xml:lang="ro">Fereastra este desenată de versiunea deja instalată, așa că imaginile care conțin 3.0.0-1 sau 3.0.0-2 continuă să o arate pe cea veche cât timp se actualizează la aceasta.</li>
+          <li xml:lang="ru">Окно рисует уже установленная версия, поэтому образы с 3.0.0-1 или 3.0.0-2 продолжают показывать прежнее, пока обновляются до этой.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-2" date="2026-11-27">
       <description>
         <p>Manual partitioning now resizes existing NTFS, ext and btrfs partitions: the data is kept and the space freed takes new partitions.</p>
