@@ -566,19 +566,19 @@ Description: Soplos Linux look for the Limine boot menu
  and copies the background to the FAT partition Limine boots from.
 
 Package: soplos-linux-installer
-Version: 3.0.0-3
+Version: 3.0.0-4
 Architecture: amd64
-Installed-Size: 15510
+Installed-Size: 15514
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: sudo, curl, util-linux, parted, dosfstools, e2fsprogs, btrfs-progs, xfsprogs, f2fs-tools, jfsutils, exfatprogs, squashfs-tools, cryptsetup, ntfs-3g, efibootmgr, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.0-3_amd64.deb
-Size: 11725698
-SHA256: 0193263905c08fabe2fa2bdfaa26c2c4422c2a5f1e7978f21403216174968c0a
-SHA1: d83047ce947de129a8f7bb413b56955d5e41af44
-MD5sum: 2c77abcd3dd3210e9ed795a5c8e0e2df
+Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.0-4_amd64.deb
+Size: 11726288
+SHA256: 31a8a813a3ae8bc4370cd85fd36de2f9c355172a244183839985371a0791e97e
+SHA1: e83a6f4163d7d1693211717aacb6eea99bb85116
+MD5sum: 8fd00593cbbbcd4fc0c9f8f51afd5773
 Description: Installer of Soplos Linux
  The installer of Soplos Linux. It copies the system to the disk, lets you choose GRUB, systemd-boot or Limine as the boot loader, and installs the drivers the hardware needs.
 

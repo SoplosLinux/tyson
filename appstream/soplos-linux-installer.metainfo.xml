@@ -276,6 +276,44 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-4" date="2026-12-06">
+      <description>
+        <p>The installed system keeps what the image brings: the wallpaper of the login screen, the shell of the user and access to the system journal.</p>
+        <p xml:lang="es">El sistema instalado conserva lo que trae la imagen: el fondo de la pantalla de inicio de sesión, la shell del usuario y el acceso al registro del sistema.</p>
+        <p xml:lang="fr">Le système installé garde ce qu’apporte l’image : le fond de l’écran de connexion, le shell de l’utilisateur et l’accès au journal du système.</p>
+        <p xml:lang="de">Das installierte System behält, was das Image mitbringt: den Hintergrund des Anmeldebildschirms, die Shell des Benutzers und den Zugriff auf das Systemjournal.</p>
+        <p xml:lang="pt">O sistema instalado mantém o que a imagem traz: o fundo do ecrã de início de sessão, a shell do utilizador e o acesso ao registo do sistema.</p>
+        <p xml:lang="it">Il sistema installato mantiene ciò che porta l’immagine: lo sfondo della schermata di accesso, la shell dell’utente e l’accesso al registro di sistema.</p>
+        <p xml:lang="ro">Sistemul instalat păstrează ce aduce imaginea: fundalul ecranului de autentificare, shell-ul utilizatorului și accesul la jurnalul sistemului.</p>
+        <p xml:lang="ru">Установленная система сохраняет то, что несёт образ: фон экрана входа, оболочку пользователя и доступ к системному журналу.</p>
+        <ul>
+          <li>Tyron: the installer no longer puts a fixed picture on the login screen, which shows the wallpaper of each user.</li>
+          <li xml:lang="es">Tyron: el instalador ya no pone una imagen fija en la pantalla de inicio de sesión, que muestra el fondo de cada usuario.</li>
+          <li xml:lang="fr">Tyron : l’installateur ne met plus d’image fixe sur l’écran de connexion, qui affiche le fond de chaque utilisateur.</li>
+          <li xml:lang="de">Tyron: Das Installationsprogramm setzt kein festes Bild mehr auf den Anmeldebildschirm, der den Hintergrund jedes Benutzers zeigt.</li>
+          <li xml:lang="pt">Tyron: o instalador já não põe uma imagem fixa no ecrã de início de sessão, que mostra o fundo de cada utilizador.</li>
+          <li xml:lang="it">Tyron: il programma di installazione non mette più un’immagine fissa nella schermata di accesso, che mostra lo sfondo di ogni utente.</li>
+          <li xml:lang="ro">Tyron: programul de instalare nu mai pune o imagine fixă pe ecranul de autentificare, care arată fundalul fiecărui utilizator.</li>
+          <li xml:lang="ru">Tyron: установщик больше не ставит фиксированную картинку на экран входа, который показывает фон каждого пользователя.</li>
+          <li>The new user gets the shell the image gives its live user (zsh in Soplos) instead of always bash.</li>
+          <li xml:lang="es">El usuario nuevo recibe la shell que la imagen da a su usuario live (zsh en Soplos) en lugar de bash siempre.</li>
+          <li xml:lang="fr">Le nouvel utilisateur reçoit le shell que l’image donne à son utilisateur live (zsh dans Soplos) au lieu de toujours bash.</li>
+          <li xml:lang="de">Der neue Benutzer erhält die Shell, die das Image seinem Live-Benutzer gibt (zsh in Soplos), statt immer bash.</li>
+          <li xml:lang="pt">O novo utilizador recebe a shell que a imagem dá ao seu utilizador live (zsh no Soplos) em vez de sempre bash.</li>
+          <li xml:lang="it">Il nuovo utente riceve la shell che l’immagine dà al suo utente live (zsh in Soplos) invece di sempre bash.</li>
+          <li xml:lang="ro">Utilizatorul nou primește shell-ul pe care imaginea îl dă utilizatorului live (zsh în Soplos) în loc de bash mereu.</li>
+          <li xml:lang="ru">Новый пользователь получает оболочку, которую образ даёт своему live-пользователю (zsh в Soplos), а не всегда bash.</li>
+          <li>The new user is in the systemd-journal group, so Soplos System Service can show the earlier boots.</li>
+          <li xml:lang="es">El usuario nuevo está en el grupo systemd-journal, para que Soplos System Service pueda mostrar los arranques anteriores.</li>
+          <li xml:lang="fr">Le nouvel utilisateur est dans le groupe systemd-journal, pour que Soplos System Service puisse afficher les démarrages précédents.</li>
+          <li xml:lang="de">Der neue Benutzer ist in der Gruppe systemd-journal, damit Soplos System Service die früheren Starts anzeigen kann.</li>
+          <li xml:lang="pt">O novo utilizador está no grupo systemd-journal, para que o Soplos System Service possa mostrar os arranques anteriores.</li>
+          <li xml:lang="it">Il nuovo utente è nel gruppo systemd-journal, così Soplos System Service può mostrare gli avvii precedenti.</li>
+          <li xml:lang="ro">Utilizatorul nou este în grupul systemd-journal, ca Soplos System Service să poată arăta pornirile anterioare.</li>
+          <li xml:lang="ru">Новый пользователь входит в группу systemd-journal, чтобы Soplos System Service мог показывать прошлые загрузки.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-3" date="2026-12-02">
       <description>
         <p>The window that offers the update of the installer is clearer while it updates.</p>

@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261202T205344
+Time: 20261206T003248
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1443,6 +1443,18 @@ Provides:
   binaries:
     - "soplos-linux-installer"
 Releases:
+  - version: "3.0.0-4"
+    type: stable
+    unix-timestamp: 1796515200
+    description:
+      C: "<p>The installed system keeps what the image brings: the wallpaper of the login screen, the shell of the user and access to the system journal.</p><ul><li>Tyron: the installer no longer puts a fixed picture on the login screen, which shows the wallpaper of each user.</li><li>The new user gets the shell the image gives its live user (zsh in Soplos) instead of always bash.</li><li>The new user is in the systemd-journal group, so Soplos System Service can show the earlier boots.</li></ul>"
+      de: "<p>Das installierte System behält, was das Image mitbringt: den Hintergrund des Anmeldebildschirms, die Shell des Benutzers und den Zugriff auf das Systemjournal.</p><ul><li>Tyron: Das Installationsprogramm setzt kein festes Bild mehr auf den Anmeldebildschirm, der den Hintergrund jedes Benutzers zeigt.</li><li>Der neue Benutzer erhält die Shell, die das Image seinem Live-Benutzer gibt (zsh in Soplos), statt immer bash.</li><li>Der neue Benutzer ist in der Gruppe systemd-journal, damit Soplos System Service die früheren Starts anzeigen kann.</li></ul>"
+      es: "<p>El sistema instalado conserva lo que trae la imagen: el fondo de la pantalla de inicio de sesión, la shell del usuario y el acceso al registro del sistema.</p><ul><li>Tyron: el instalador ya no pone una imagen fija en la pantalla de inicio de sesión, que muestra el fondo de cada usuario.</li><li>El usuario nuevo recibe la shell que la imagen da a su usuario live (zsh en Soplos) en lugar de bash siempre.</li><li>El usuario nuevo está en el grupo systemd-journal, para que Soplos System Service pueda mostrar los arranques anteriores.</li></ul>"
+      fr: "<p>Le système installé garde ce qu’apporte l’image : le fond de l’écran de connexion, le shell de l’utilisateur et l’accès au journal du système.</p><ul><li>Tyron : l’installateur ne met plus d’image fixe sur l’écran de connexion, qui affiche le fond de chaque utilisateur.</li><li>Le nouvel utilisateur reçoit le shell que l’image donne à son utilisateur live (zsh dans Soplos) au lieu de toujours bash.</li><li>Le nouvel utilisateur est dans le groupe systemd-journal, pour que Soplos System Service puisse afficher les démarrages précédents.</li></ul>"
+      it: "<p>Il sistema installato mantiene ciò che porta l’immagine: lo sfondo della schermata di accesso, la shell dell’utente e l’accesso al registro di sistema.</p><ul><li>Tyron: il programma di installazione non mette più un’immagine fissa nella schermata di accesso, che mostra lo sfondo di ogni utente.</li><li>Il nuovo utente riceve la shell che l’immagine dà al suo utente live (zsh in Soplos) invece di sempre bash.</li><li>Il nuovo utente è nel gruppo systemd-journal, così Soplos System Service può mostrare gli avvii precedenti.</li></ul>"
+      pt: "<p>O sistema instalado mantém o que a imagem traz: o fundo do ecrã de início de sessão, a shell do utilizador e o acesso ao registo do sistema.</p><ul><li>Tyron: o instalador já não põe uma imagem fixa no ecrã de início de sessão, que mostra o fundo de cada utilizador.</li><li>O novo utilizador recebe a shell que a imagem dá ao seu utilizador live (zsh no Soplos) em vez de sempre bash.</li><li>O novo utilizador está no grupo systemd-journal, para que o Soplos System Service possa mostrar os arranques anteriores.</li></ul>"
+      ro: "<p>Sistemul instalat păstrează ce aduce imaginea: fundalul ecranului de autentificare, shell-ul utilizatorului și accesul la jurnalul sistemului.</p><ul><li>Tyron: programul de instalare nu mai pune o imagine fixă pe ecranul de autentificare, care arată fundalul fiecărui utilizator.</li><li>Utilizatorul nou primește shell-ul pe care imaginea îl dă utilizatorului live (zsh în Soplos) în loc de bash mereu.</li><li>Utilizatorul nou este în grupul systemd-journal, ca Soplos System Service să poată arăta pornirile anterioare.</li></ul>"
+      ru: "<p>Установленная система сохраняет то, что несёт образ: фон экрана входа, оболочку пользователя и доступ к системному журналу.</p><ul><li>Tyron: установщик больше не ставит фиксированную картинку на экран входа, который показывает фон каждого пользователя.</li><li>Новый пользователь получает оболочку, которую образ даёт своему live-пользователю (zsh в Soplos), а не всегда bash.</li><li>Новый пользователь входит в группу systemd-journal, чтобы Soplos System Service мог показывать прошлые загрузки.</li></ul>"
   - version: "3.0.0-3"
     type: stable
     unix-timestamp: 1796169600
