@@ -579,17 +579,17 @@ Description: Build and install Linux kernels on Soplos Linux
  Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
 
 Package: soplos-limine-theme
-Version: 2.0.0
+Version: 2.0.1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: limine-soplos
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-limine-theme/soplos-limine-theme_2.0.0_all.deb
-Size: 125000
-SHA256: 45208f06cd4ef37c79fb0bd541446b76a69cb0eac13f7ca137d5d5255c356a31
-SHA1: 40ba9025d65aee407ab9d5008933d94e9865ecb8
-MD5sum: 6555c591bfbab355c3e67d95d5e8fc2b
+Filename: pool/main/s/soplos-limine-theme/soplos-limine-theme_2.0.1_all.deb
+Size: 73584
+SHA256: 1ebec8e190e909d5d8e44bce9a1a1c0bd83e9b588b3ef01f9bf3f9e177d94752
+SHA1: a09d76d5fd43f9dcfe2d17012d78ebb38a8ffa2a
+MD5sum: 756b7b954d3f1dac68207a09e6c9c1db
 Description: Soplos Linux look for the Limine boot menu
  The background and the colours of the Soplos GRUB theme for the Limine
  boot menu. limine-soplos reads them from /etc/limine-soplos/theme.conf
