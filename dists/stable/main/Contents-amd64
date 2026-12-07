@@ -159,7 +159,6 @@ usr/bin/soplos-sys-cleaner	    utils/soplos-sys-cleaner
 usr/bin/soplos-sys-cleaner-basic	    utils/soplos-sys-cleaner
 usr/bin/soplos-system-service	    admin/soplos-system-service
 usr/bin/soplos-webapp-manager	    utils/soplos-webapp-manager
-usr/bin/soplos-welcome	    utils/soplos-welcome
 usr/bin/soplos-welcome-live	    utils/soplos-welcome-live
 usr/bin/startplasma-login-wayland	    kde/plasma-login-manager
 usr/bin/telegram-desktop	    net/telegram-desktop
@@ -173,18 +172,6 @@ usr/lib/soplos-kernel-installer/00-soplos-nvidia-patches	    utils/soplos-kernel
 usr/lib/soplos-linux-installer/resources/vbox/VBoxLinuxAdditions.run	    admin/soplos-linux-installer
 usr/lib/soplos-look-manager/soplos-look-manager-style-preview	    utils/soplos-look-manager
 usr/lib/soplos-vmware-modules/build-modules.sh	    misc/soplos-vmware-modules
-usr/lib/soplos-welcome/00-soplos-nvidia-patches	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/appimage-icons/affinity.png	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/appimage-icons/audacity.png	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/appimage-icons/coolercontrol.png	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/appimage-icons/doublecmd.png	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/appimage-icons/es-de.png	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/appimage-icons/whatsapp.png	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/appimage-icons/xodus-nexus.png	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/davinci/makeresolvedeb_1.10.1_multi.sh	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/vbox/VBoxLinuxAdditions.run	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/vmware/soplos-vmware-modules_1.0.0_amd64.deb	    utils/soplos-welcome
-usr/lib/soplos-welcome/resources/wallpapers/wallpapers.tar.xz	    utils/soplos-welcome
 usr/lib/systemd/system/grub-btrfsd.service	    admin/grub-btrfs
 usr/lib/systemd/system/limine-btrfsd.service	    admin/limine-btrfs
 usr/lib/systemd/system/limine-soplos-update.path	    admin/limine-soplos
@@ -234,7 +221,6 @@ usr/share/applications/soplos-sys-cleaner.desktop	    utils/soplos-sys-cleaner
 usr/share/applications/soplos-system-service.desktop	    admin/soplos-system-service
 usr/share/applications/soplos-webapp-manager.desktop	    utils/soplos-webapp-manager
 usr/share/applications/soplos-welcome-live.desktop	    utils/soplos-welcome-live
-usr/share/applications/soplos-welcome.desktop	    utils/soplos-welcome
 usr/share/bash-completion/completions/ghostty.bash	    utils/ghostty,utils/ghostty-tip
 usr/share/bat/syntaxes/ghostty.sublime-syntax	    utils/ghostty,utils/ghostty-tip
 usr/share/branding-soplos/logo.txt	    misc/branding-soplos
@@ -389,16 +375,6 @@ usr/share/doc/soplos-webapp-manager/screenshots/screenshot01.png	    utils/soplo
 usr/share/doc/soplos-webapp-manager/screenshots/screenshot02.png	    utils/soplos-webapp-manager
 usr/share/doc/soplos-webapp-manager/screenshots/screenshot03.png	    utils/soplos-webapp-manager
 usr/share/doc/soplos-webapp-manager/screenshots/screenshot04.png	    utils/soplos-webapp-manager
-usr/share/doc/soplos-welcome/changelog.gz	    utils/soplos-welcome
-usr/share/doc/soplos-welcome/copyright	    utils/soplos-welcome
-usr/share/doc/soplos-welcome/screenshots/screenshot01.png	    utils/soplos-welcome
-usr/share/doc/soplos-welcome/screenshots/screenshot02.png	    utils/soplos-welcome
-usr/share/doc/soplos-welcome/screenshots/screenshot03.png	    utils/soplos-welcome
-usr/share/doc/soplos-welcome/screenshots/screenshot04.png	    utils/soplos-welcome
-usr/share/doc/soplos-welcome/screenshots/screenshot05.png	    utils/soplos-welcome
-usr/share/doc/soplos-welcome/screenshots/screenshot06.png	    utils/soplos-welcome
-usr/share/doc/soplos-welcome/screenshots/screenshot07.png	    utils/soplos-welcome
-usr/share/doc/soplos-welcome/screenshots/screenshot08.png	    utils/soplos-welcome
 usr/share/doc/soplos-welcome-live/changelog.gz	    utils/soplos-welcome-live
 usr/share/doc/soplos-welcome-live/copyright	    utils/soplos-welcome-live
 usr/share/doc/soplos-welcome-live/screenshots/screenshot01.png	    utils/soplos-welcome-live
@@ -4334,7 +4310,6 @@ usr/share/icons/hicolor/128x128/apps/soplos-sys-cleaner.png	    utils/soplos-sys
 usr/share/icons/hicolor/128x128/apps/soplos-system-service.png	    admin/soplos-system-service
 usr/share/icons/hicolor/128x128/apps/soplos-webapp-manager.png	    utils/soplos-webapp-manager
 usr/share/icons/hicolor/128x128/apps/soplos-welcome-live.png	    utils/soplos-welcome-live
-usr/share/icons/hicolor/128x128/apps/soplos-welcome.png	    utils/soplos-welcome
 usr/share/icons/hicolor/128x128@2/apps/com.mitchellh.ghostty.png	    utils/ghostty,utils/ghostty-tip
 usr/share/icons/hicolor/16x16/apps/com.mitchellh.ghostty.png	    utils/ghostty,utils/ghostty-tip
 usr/share/icons/hicolor/16x16/apps/com.soplos.msi-keyboard.png	    utils/msi-keyboard-gui
@@ -4359,7 +4334,6 @@ usr/share/icons/hicolor/256x256@2/apps/soplos-sys-cleaner.png	    utils/soplos-s
 usr/share/icons/hicolor/256x256@2/apps/soplos-system-service.png	    admin/soplos-system-service
 usr/share/icons/hicolor/256x256@2/apps/soplos-webapp-manager.png	    utils/soplos-webapp-manager
 usr/share/icons/hicolor/256x256@2/apps/soplos-welcome-live.png	    utils/soplos-welcome-live
-usr/share/icons/hicolor/256x256@2/apps/soplos-welcome.png	    utils/soplos-welcome
 usr/share/icons/hicolor/32x32/apps/com.mitchellh.ghostty.png	    utils/ghostty,utils/ghostty-tip
 usr/share/icons/hicolor/32x32/apps/com.soplos.msi-keyboard.png	    utils/msi-keyboard-gui
 usr/share/icons/hicolor/32x32/apps/org.telegram.desktop.png	    net/telegram-desktop
@@ -4376,7 +4350,6 @@ usr/share/icons/hicolor/32x32/apps/soplos-sys-cleaner.png	    utils/soplos-sys-c
 usr/share/icons/hicolor/32x32/apps/soplos-system-service.png	    admin/soplos-system-service
 usr/share/icons/hicolor/32x32/apps/soplos-webapp-manager.png	    utils/soplos-webapp-manager
 usr/share/icons/hicolor/32x32/apps/soplos-welcome-live.png	    utils/soplos-welcome-live
-usr/share/icons/hicolor/32x32/apps/soplos-welcome.png	    utils/soplos-welcome
 usr/share/icons/hicolor/32x32@2/apps/com.mitchellh.ghostty.png	    utils/ghostty,utils/ghostty-tip
 usr/share/icons/hicolor/48x48/apps/com.soplos.msi-keyboard.png	    utils/msi-keyboard-gui
 usr/share/icons/hicolor/48x48/apps/org.telegram.desktop.png	    net/telegram-desktop
@@ -4394,7 +4367,6 @@ usr/share/icons/hicolor/512x512/apps/soplos-sys-cleaner.png	    utils/soplos-sys
 usr/share/icons/hicolor/512x512/apps/soplos-system-service.png	    admin/soplos-system-service
 usr/share/icons/hicolor/512x512/apps/soplos-webapp-manager.png	    utils/soplos-webapp-manager
 usr/share/icons/hicolor/512x512/apps/soplos-welcome-live.png	    utils/soplos-welcome-live
-usr/share/icons/hicolor/512x512/apps/soplos-welcome.png	    utils/soplos-welcome
 usr/share/icons/hicolor/64x64/apps/com.soplos.msi-keyboard.png	    utils/msi-keyboard-gui
 usr/share/icons/hicolor/64x64/apps/org.telegram.desktop.png	    net/telegram-desktop
 usr/share/icons/hicolor/scalable/apps/kuteditor.svg	    sound/kuteditor
@@ -95810,7 +95782,6 @@ usr/share/man/man1/soplos-sys-cleaner.1.gz	    utils/soplos-sys-cleaner
 usr/share/man/man1/soplos-system-service.1.gz	    admin/soplos-system-service
 usr/share/man/man1/soplos-webapp-manager.1.gz	    utils/soplos-webapp-manager
 usr/share/man/man1/soplos-welcome-live.1.gz	    utils/soplos-welcome-live
-usr/share/man/man1/soplos-welcome.1.gz	    utils/soplos-welcome
 usr/share/man/man5/ghostty.5.gz	    utils/ghostty,utils/ghostty-tip
 usr/share/man/man8/grub-btrfs.8.gz	    admin/grub-btrfs
 usr/share/man/man8/grub-btrfsd.8.gz	    admin/grub-btrfs
@@ -95829,7 +95800,6 @@ usr/share/metainfo/org.soplos.store.metainfo.xml	    admin/soplos-store
 usr/share/metainfo/org.soplos.syscleaner.metainfo.xml	    utils/soplos-sys-cleaner
 usr/share/metainfo/org.soplos.systemservice.metainfo.xml	    admin/soplos-system-service
 usr/share/metainfo/org.soplos.webappmanager.metainfo.xml	    utils/soplos-webapp-manager
-usr/share/metainfo/org.soplos.welcome.metainfo.xml	    utils/soplos-welcome
 usr/share/metainfo/org.soplos.welcomelive.metainfo.xml	    utils/soplos-welcome-live
 usr/share/metainfo/org.soploslinux.soplos.metainfo.xml	    admin/soplos-release
 usr/share/msi-keyboard-gui/LICENSE	    utils/msi-keyboard-gui
@@ -96469,7 +96439,6 @@ usr/share/polkit-1/actions/org.soplos.reposelector.policy	    utils/soplos-repo-
 usr/share/polkit-1/actions/org.soplos.store.policy	    admin/soplos-store
 usr/share/polkit-1/actions/org.soplos.syscleaner.policy	    utils/soplos-sys-cleaner
 usr/share/polkit-1/actions/org.soplos.systemservice.policy	    admin/soplos-system-service
-usr/share/polkit-1/actions/org.soplos.welcome.policy	    utils/soplos-welcome
 usr/share/polkit-1/rules.d/10-soplos-packagekit.rules	    admin/soplos-release
 usr/share/scx_loader/config.toml	    admin/scx-loader
 usr/share/soplos-limine-theme/background.png	    admin/soplos-limine-theme
