@@ -631,68 +631,68 @@ Description: Themes and layout manager for Soplos Linux Plasma
  Soplos Look Manager changes how Soplos Linux Tyson looks: global themes, wallpapers, icons, cursors, the panel layout, the start-up screen and the Plasma Login Manager.
 
 Package: soplos-plasma-classic-black-theme
-Version: 0.0.3-5
+Version: 0.0.3-6
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Replaces: soplos-color-scheme
 Conflicts: soplos-color-scheme
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-classic-black-theme/soplos-plasma-classic-black-theme_0.0.3-5_all.deb
-Size: 4420768
-SHA256: 4c9c02ca6d084cdbfb424354bf9abdbf518c78a580dcd77037cfaa71cf284e4c
-SHA1: a1bbf0330da2a65212c1e13d83cf82a413f33569
-MD5sum: e2bdd75ceb7bc77fec94b06028dbc4c7
+Filename: pool/main/s/soplos-plasma-classic-black-theme/soplos-plasma-classic-black-theme_0.0.3-6_all.deb
+Size: 4420776
+SHA256: 96833959538419460e7728eaf39ee8ec990cf4dbd7fb229483281f80281f3a2c
+SHA1: 606bc90238be89552bf0178a7810f88b0fe3cd68
+MD5sum: 99c1c5ca9547b34301be7461b205ac74
 Description: Soplos Classic Black global theme for KDE Plasma 6.
  This package provides the Soplos Classic Black global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
- Build date: 2026-11-14
+ Build date: 2026-12-07
 
 Package: soplos-plasma-classic-white-theme
-Version: 0.0.3-5
+Version: 0.0.3-6
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Replaces: soplos-color-scheme
 Conflicts: soplos-color-scheme
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-classic-white-theme/soplos-plasma-classic-white-theme_0.0.3-5_all.deb
-Size: 4502576
-SHA256: d0ae21272c42166e7239a3a79b4e68b818fd617024281fa86da94802c37a523b
-SHA1: 4cf448ca5c9ffd5dc55115e997466eaf94f9a623
-MD5sum: 5cfe043b0262067c856fa246879711a0
+Filename: pool/main/s/soplos-plasma-classic-white-theme/soplos-plasma-classic-white-theme_0.0.3-6_all.deb
+Size: 4502628
+SHA256: 27394baa834a66407b8d6e7035fe23cb852215975431b323f374d2e556ab6867
+SHA1: 5894eee0ae256f54f5169ab21239d41ac0ee890c
+MD5sum: 164955a0e41434b251b1e0da35d595fb
 Description: Soplos Classic White global theme for KDE Plasma 6.
  This package provides the Soplos Classic White global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
- Build date: 2026-11-14
+ Build date: 2026-12-07
 
 Package: soplos-plasma-modern-black-themes
-Version: 0.0.3-5
+Version: 0.0.3-6
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-modern-black-themes/soplos-plasma-modern-black-themes_0.0.3-5_all.deb
+Filename: pool/main/s/soplos-plasma-modern-black-themes/soplos-plasma-modern-black-themes_0.0.3-6_all.deb
 Size: 4764304
-SHA256: caf1a20bb1cffe6c4a90db77dc90e79141fc03097c66db397e49dd16b4c2d60a
-SHA1: 1b1da1f3a3fc4127cb2fbf9ae9bb86fae320cb41
-MD5sum: 8dfe3c077e0d6039826e78ffeb32bf22
+SHA256: 3e1f834813cd1b7304805aed26d5ab439e9eea95c38471fb36b08904ad270873
+SHA1: 5cb7d568485faaf0ca62d96d3a485661c6b89a05
+MD5sum: 3fffb3d68696759cb84e13aa8a2ba7d7
 Description: Soplos Modern Black global theme for KDE Plasma 6.
  This package provides the Soplos Modern Black global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
- Build date: 2026-11-14
+ Build date: 2026-12-07
 
 Package: soplos-plasma-modern-white-themes
-Version: 0.0.3-5
+Version: 0.0.3-6
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-modern-white-themes/soplos-plasma-modern-white-themes_0.0.3-5_all.deb
-Size: 4843232
-SHA256: 08d826d280e9fd553e478658f50c03afdbbe863437390b347acb526dd0153f6c
-SHA1: bf15f33619c39618160b898d893cfa41c98378d0
-MD5sum: 84d29bc3db15fd0cec1d9f64f97ceb05
+Filename: pool/main/s/soplos-plasma-modern-white-themes/soplos-plasma-modern-white-themes_0.0.3-6_all.deb
+Size: 4843212
+SHA256: ac5a9e6bd91fd96b2218dfcbf2f9c55e3bb5f5bb7cfef66bd5098b7008bc8881
+SHA1: 95cf7c5139e90c648abf51d48ba541448841ab8a
+MD5sum: a915bfe34e5fe61cb10fb95646226247
 Description: Soplos Modern White global theme for KDE Plasma 6.
  This package provides the Soplos Modern White global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
- Build date: 2026-11-14
+ Build date: 2026-12-07
 
 Package: soplos-plymouth-manager
 Version: 3.0.0
