@@ -254,6 +254,16 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-3" date="2026-12-07">
+      <description>
+        <p>Security: added Limine BTRFS and systemd-boot BTRFS snapshot integration options for Btrfs systems using Limine or systemd-boot.</p>
+      </description>
+    </release>
+    <release version="3.0.0-2" date="2026-11-20">
+      <description>
+        <p>Flatpak installation on Tyron (Xfce) now installs only flatpak without pulling in GNOME Software.</p>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-11-19">
       <description>
         <p>Soplos Gaming Panel in the Gaming page, first among the programs, installed from the Soplos repository.</p>

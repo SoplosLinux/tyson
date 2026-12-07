@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261207T173804
+Time: 20261207T174906
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3608,6 +3608,16 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-3"
+    type: stable
+    unix-timestamp: 1796601600
+    description:
+      C: "<p>Security: added Limine BTRFS and systemd-boot BTRFS snapshot integration options for Btrfs systems using Limine or systemd-boot.</p>"
+  - version: "3.0.0-2"
+    type: stable
+    unix-timestamp: 1795132800
+    description:
+      C: "<p>Flatpak installation on Tyron (Xfce) now installs only flatpak without pulling in GNOME Software.</p>"
   - version: "3.0.0-1"
     type: stable
     unix-timestamp: 1795046400

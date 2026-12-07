@@ -929,19 +929,19 @@ Description: Create and manage isolated Web Applications
  A lightweight Site Specific Browser (SSB) manager for Soplos Linux. Creates isolated, desktop-integrated web applications with support for multiple browsers.
 
 Package: soplos-welcome
-Version: 3.0.0-2
+Version: 3.0.0-3
 Architecture: amd64
-Installed-Size: 65838
+Installed-Size: 65842
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: curl, wget, pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-welcome/soplos-welcome_3.0.0-2_amd64.deb
-Size: 61999066
-SHA256: c207f3509fff118474c6b6aa98f68ecb82f5c440881dd94021d6d35188783021
-SHA1: 9dee4827b5f3fcc4226b55e50368aea087254bee
-MD5sum: c9cdfef1f7e308b3f3cb4ac7cadfe42b
+Filename: pool/main/s/soplos-welcome/soplos-welcome_3.0.0-3_amd64.deb
+Size: 61999604
+SHA256: b8bb3b88bb064954dda8887be5153cae8da21f3dab9d8661d715bf385eea0053
+SHA1: e3003894bf77563b9710d7d0c60f8bb0ee272f80
+MD5sum: 69578075c71707c52f26d825b4ab2344
 Description: Welcome screen for Soplos Linux
  A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks.
 
