@@ -3,40 +3,40 @@ Label: SoplosLinux
 Suite: stable
 Codename: stable
 Version: 1.0
-Date: Mon, 07 Dec 2026 18:14:34 UTC
+Date: Mon, 07 Dec 2026 20:58:53 UTC
 Architectures: amd64
 Components: main
 Description: Repositorio APT Oficial de Soplos Linux Tyson
 MD5Sum:
- 459891f21ab5581beaedc16ac5e4f445 48083 main/binary-amd64/Packages
- b07fabdd42091fb9b839eb40795e76cd 16295 main/binary-amd64/Packages.gz
+ 5ba31e5a9e9bf77634e69999afdd0808 48083 main/binary-amd64/Packages
+ 79ef7004057aad4992c003359fef80dd 16295 main/binary-amd64/Packages.gz
  28a4f92c73b997be7d923c36571d475a 163 main/binary-amd64/Release
- b5680b6148722723b2178fdeb337cb04 9005271 main/Contents-amd64
- 1f041b26949159156bf66a56f206c4a1 585617 main/Contents-amd64.gz
- c8c9dc6c1fa2a30798d98c24a9402bab 259566 main/dep11/Components-amd64.yml
- 886670d1b008df5bfa991a46afeab281 74077 main/dep11/Components-amd64.yml.gz
+ 8f04f4412f02df93106ddc763ddfcae3 9006847 main/Contents-amd64
+ 69c02e9d25a47ccc9aed5a3bf18db5e3 585734 main/Contents-amd64.gz
+ 758ddd12599f643b7b417868863996cf 259566 main/dep11/Components-amd64.yml
+ 7b908ae43917ad3a6eadb91d2286ad45 74077 main/dep11/Components-amd64.yml.gz
  5712ef546a45cb18cdf21d9119d18fe3 71680 main/dep11/icons-48x48.tar
  3436ca9b2e6a6703def113f8e4a68a03 92160 main/dep11/icons-64x64.tar
  ee21a2267cf49a2109ff93bc9059ddd7 245760 main/dep11/icons-128x128.tar
 SHA1:
- 9ea5765ace625bee5c054d19cfe03a6602df14ce 48083 main/binary-amd64/Packages
- 0f1953e5ac90fd19d8faf391859a126495dd872a 16295 main/binary-amd64/Packages.gz
+ 3c10a4a08de491fbceb1cfd3efbc0594b6131cbb 48083 main/binary-amd64/Packages
+ 3b5703b64d1d877ed34d4c6c553518a962e44a85 16295 main/binary-amd64/Packages.gz
  fdfc34c88d9b3768cca0f724ad953c0fc0eabcc6 163 main/binary-amd64/Release
- 9b17c0e2626ec0a34b8e2aac37a4f92167b6c84d 9005271 main/Contents-amd64
- e13f63355a3d211b3485ecb81d6fa56bbc5a70ae 585617 main/Contents-amd64.gz
- 159144df2944f163aa97f6d4c3a71c788fe8d200 259566 main/dep11/Components-amd64.yml
- 1bfd4b638433153edfe1be38919840768085b8b0 74077 main/dep11/Components-amd64.yml.gz
+ e17ca821ea5f80ee8dfc0de9025ddd34c9cb895c 9006847 main/Contents-amd64
+ 69802dfce11bc2a9d7282582c596a461eaad6b68 585734 main/Contents-amd64.gz
+ b5dfc6e7b099f5c788e85e854c647e74d7006a18 259566 main/dep11/Components-amd64.yml
+ 54bc87c52587e21bead2a04f05fcf815faf21c1e 74077 main/dep11/Components-amd64.yml.gz
  8beee5dde6551377282511fc32ab0ab4b25864b9 71680 main/dep11/icons-48x48.tar
  3295896fd324addb7b812f90153740295009a8c0 92160 main/dep11/icons-64x64.tar
  976ffc3a580c4b17822cd2ffe573f8a9543c4363 245760 main/dep11/icons-128x128.tar
 SHA256:
- f224584d691d49f157df49bb9eaa2d169cc3e5ee75dce4f425f9413ba1f938ab 48083 main/binary-amd64/Packages
- 0d71103fcb889aea485f301d1a0c8f5aabf9078db2c7c989d44ca08a7a2ec072 16295 main/binary-amd64/Packages.gz
+ fad8228c98aad9895433d0722ca0e315a75ed206b0749b4d552d453ee66db7db 48083 main/binary-amd64/Packages
+ 2c6e10266723dc8ac691d219ffd1ae33dc7f84a7986b1d5504624724600f3eb9 16295 main/binary-amd64/Packages.gz
  4d93d68ac0c23048f7b7b4cc35ae9930f6bbdc017ce28da0c2dda22abd5ad11e 163 main/binary-amd64/Release
- c6b479a01b1c1e56566bfedcadfe94e1fab1966eb72e6c53acb340c30997b5d3 9005271 main/Contents-amd64
- 9eec03356eb28c564acd278dd5cf430a3e45b5d96117cc899601b9f7669d86ee 585617 main/Contents-amd64.gz
- b6a536e29337761430abb1a1a9d678db56e7d6d58ee4737d648c7c87a8ec12fe 259566 main/dep11/Components-amd64.yml
- 7ed7a44c477cb79fb33376d3f493b12c1f0bf90785d038b1a4756a46178bfc81 74077 main/dep11/Components-amd64.yml.gz
+ 0fa19b7a9059f3647b1c69e62c63a205d7de91e756705da96744d0e3bc4cf92b 9006847 main/Contents-amd64
+ 9e65bbd73749f3197473c9ae7c408d89a1136825189004393a0b0bb21a662775 585734 main/Contents-amd64.gz
+ 225a759c4b03f71c5acc80edfdebe0f06d24b0656438dc4f27f924130efc29b8 259566 main/dep11/Components-amd64.yml
+ c073d85bcce24954a98f5da119b4d9ecf2d4da4b490ddbbddd03e5a5aed3125f 74077 main/dep11/Components-amd64.yml.gz
  9e2c116b87e4e1fc7b08c89cdbbe58f906c43cbe78595fb70153e897bf647e3b 71680 main/dep11/icons-48x48.tar
  57e2f6f365db7a33ac0e80b3b0ad78eec915fdfdea2c338b0e8f8a50c2a4b6cd 92160 main/dep11/icons-64x64.tar
  767b24eeeb589a94a3062e4804521f8af4ab9a7ceebc3429f071a6df777f9e1d 245760 main/dep11/icons-128x128.tar
