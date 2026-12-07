@@ -270,17 +270,17 @@ Description: modern, advanced, portable, multiprotocol bootloader
  boot disk and keeps its menu in step with the installed kernels.
 
 Package: limine-btrfs
-Version: 1.0.0
+Version: 1.0.1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: limine-soplos (>= 1.0.1), btrfs-progs, bash (>= 4.0), coreutils, util-linux, mount, inotify-tools
 Priority: optional
 Section: admin
-Filename: pool/main/l/limine-btrfs/limine-btrfs_1.0.0_all.deb
-Size: 4940
-SHA256: d72d6bc2e7dbc91a89670163151aa03ddeaaf3a6949e91c9466f1b43128664c4
-SHA1: 32286b0401c7ed14d649ae01525b2ace5b7f3be0
-MD5sum: 6195f8434902be14e73b62307875ab2e
+Filename: pool/main/l/limine-btrfs/limine-btrfs_1.0.1_all.deb
+Size: 5284
+SHA256: 44d70cebb660b27055cc3f4be283b9d01e11515c15242ec27fb0724184eca412
+SHA1: 311e4648c856b8ffd43a8fc9c22381f6d995a828
+MD5sum: d27c25208c912982052e58ad5eef2f4f
 Description: Btrfs snapshot boot entries for Limine on Soplos Linux
  Automatically adds the most recent Btrfs snapshots from Timeshift or Snapper
  to the Limine boot menu (under /Snapshots) and keeps their kernels and
@@ -964,17 +964,17 @@ Description: Welcome screen for Soplos Linux live sessions
  The welcome screen of the Soplos Linux live session. Install Soplos Linux, repair an installed system, partition disks, and change the language and keyboard of the live session.
 
 Package: systemd-boot-btrfs
-Version: 1.0.0
+Version: 1.0.1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: systemd-boot, btrfs-progs, bash (>= 4.0), coreutils, util-linux, mount, inotify-tools
 Priority: optional
 Section: admin
-Filename: pool/main/s/systemd-boot-btrfs/systemd-boot-btrfs_1.0.0_all.deb
-Size: 5292
-SHA256: adb783e99f40feb589a131a04c2c6bd11bbae3ff60ac2ec4304f21496e333269
-SHA1: 5d0e1a9160a6f49bf40a912406c6968ef8499143
-MD5sum: 660992fef3386cf5c8aceef909a888e4
+Filename: pool/main/s/systemd-boot-btrfs/systemd-boot-btrfs_1.0.1_all.deb
+Size: 5464
+SHA256: b28bb9385e2ba7bafa3a269af8602f51edd8e5d8a17dba1d2bc35b8ddb909b0d
+SHA1: 72393a363add21bdd9f4eb6e6c4354a77e332525
+MD5sum: e6d22512565d9fa7abfd933eabf7148e
 Description: Btrfs snapshot boot entries for systemd-boot on Soplos Linux
  Automatically creates Boot Loader Specification (BLS) entries in the ESP for
  the most recent Btrfs snapshots from Timeshift or Snapper, keeping their
