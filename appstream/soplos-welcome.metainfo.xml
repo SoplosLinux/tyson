@@ -257,21 +257,49 @@
     <release version="3.0.0-3" date="2026-12-07">
       <description>
         <p>Security: added Limine BTRFS and systemd-boot BTRFS snapshot integration options for Btrfs systems using Limine or systemd-boot.</p>
+        <p xml:lang="es">Seguridad: añadidas las opciones Limine BTRFS y systemd-boot BTRFS para integrar instantáneas Btrfs en sistemas con Limine o systemd-boot.</p>
+        <p xml:lang="fr">Sécurité : ajout des options Limine BTRFS et systemd-boot BTRFS pour intégrer les instantanés Btrfs sur les systèmes utilisant Limine ou systemd-boot.</p>
+        <p xml:lang="de">Sicherheit: Optionen für Limine BTRFS und systemd-boot BTRFS hinzugefügt, um Btrfs-Snapshots auf Systemen mit Limine oder systemd-boot zu integrieren.</p>
+        <p xml:lang="pt">Segurança: adicionadas as opções Limine BTRFS e systemd-boot BTRFS para integrar instantâneos Btrfs em sistemas com Limine ou systemd-boot.</p>
+        <p xml:lang="it">Sicurezza: aggiunte le opzioni Limine BTRFS e systemd-boot BTRFS per integrare gli snapshot Btrfs sui sistemi con Limine o systemd-boot.</p>
+        <p xml:lang="ro">Securitate: adăugate opțiunile Limine BTRFS și systemd-boot BTRFS pentru integrarea instantaneelor Btrfs pe sistemele cu Limine sau systemd-boot.</p>
+        <p xml:lang="ru">Безопасность: добавлены параметры Limine BTRFS и systemd-boot BTRFS для интеграции снимков Btrfs в системах с Limine или systemd-boot.</p>
       </description>
     </release>
     <release version="3.0.0-2" date="2026-11-20">
       <description>
         <p>Flatpak installation on Tyron (Xfce) now installs only flatpak without pulling in GNOME Software.</p>
+        <p xml:lang="es">La instalación de Flatpak en Tyron (Xfce) ahora instala solo flatpak sin arrastrar GNOME Software.</p>
+        <p xml:lang="fr">L'installation de Flatpak sur Tyron (Xfce) installe désormais uniquement flatpak sans installer GNOME Software.</p>
+        <p xml:lang="de">Die Flatpak-Installation unter Tyron (Xfce) installiert nun ausschließlich flatpak, ohne GNOME Software nachzuziehen.</p>
+        <p xml:lang="pt">A instalação do Flatpak no Tyron (Xfce) passa a instalar apenas o flatpak, sem incluir o GNOME Software.</p>
+        <p xml:lang="it">L'installazione di Flatpak su Tyron (Xfce) ora installa solo flatpak senza includere GNOME Software.</p>
+        <p xml:lang="ro">Instalarea Flatpak pe Tyron (Xfce) instalează acum doar flatpak, fără a instala și GNOME Software.</p>
+        <p xml:lang="ru">Установка Flatpak в Tyron (Xfce) теперь устанавливает только flatpak без установки GNOME Software.</p>
       </description>
     </release>
     <release version="3.0.0-1" date="2026-11-19">
       <description>
         <p>Soplos Gaming Panel in the Gaming page, first among the programs, installed from the Soplos repository.</p>
+        <p xml:lang="es">Soplos Gaming Panel en la página Gaming, el primero entre los programas, instalado desde el repositorio de Soplos.</p>
+        <p xml:lang="fr">Soplos Gaming Panel dans la page Gaming, en première position parmi les programmes, installé depuis le dépôt Soplos.</p>
+        <p xml:lang="de">Soplos Gaming Panel auf der Seite Gaming, als erstes Programm, installiert aus dem Soplos-Repository.</p>
+        <p xml:lang="pt">Soplos Gaming Panel na página Gaming, em primeiro lugar entre os programas, instalado a partir do repositório Soplos.</p>
+        <p xml:lang="it">Soplos Gaming Panel nella pagina Gaming, al primo posto tra i programmi, installato dal repository di Soplos.</p>
+        <p xml:lang="ro">Soplos Gaming Panel în pagina Gaming, primul dintre programe, instalat din depozitul Soplos.</p>
+        <p xml:lang="ru">Soplos Gaming Panel на странице Gaming, первым среди программ, устанавливается из репозитория Soplos.</p>
       </description>
     </release>
     <release version="3.0.0" date="2026-11-15">
       <description>
         <p>First stable release of Soplos Welcome 3.0. The Epic Games Launcher installs from Epic's own Linux package, Antigravity follows its latest release, and every download address was checked.</p>
+        <p xml:lang="es">Primera versión estable de Soplos Welcome 3.0. Epic Games Launcher se instala desde el paquete oficial de Epic para Linux, Antigravity sigue su última versión y se han verificado todas las direcciones de descarga.</p>
+        <p xml:lang="fr">Première version stable de Soplos Welcome 3.0. Epic Games Launcher s'installe depuis le paquet Linux officiel d'Epic, Antigravity suit sa dernière version et toutes les adresses de téléchargement ont été vérifiées.</p>
+        <p xml:lang="de">Erste stabile Version von Soplos Welcome 3.0. Der Epic Games Launcher wird aus dem offiziellen Linux-Paket von Epic installiert, Antigravity folgt der neuesten Version und alle Download-Adressen wurden überprüft.</p>
+        <p xml:lang="pt">Primeira versão estável do Soplos Welcome 3.0. O Epic Games Launcher é instalado a partir do pacote oficial da Epic para Linux, o Antigravity acompanha a versão mais recente e todos os endereços de transferência foram verificados.</p>
+        <p xml:lang="it">Prima versione stabile di Soplos Welcome 3.0. Epic Games Launcher si installa dal pacchetto Linux ufficiale di Epic, Antigravity segue l'ultima versione e tutti gli indirizzi di download sono stati verificati.</p>
+        <p xml:lang="ro">Prima versiune stabilă a Soplos Welcome 3.0. Epic Games Launcher se instalează din pachetul oficial Epic pentru Linux, Antigravity urmărește cea mai nouă versiune și toate adresele de descărcare au fost verificate.</p>
+        <p xml:lang="ru">Первый стабильный выпуск Soplos Welcome 3.0. Epic Games Launcher устанавливается из официального пакета Epic для Linux, Antigravity отслеживает последнюю версию, а все адреса загрузки проверены.</p>
       </description>
     </release>
   </releases>
