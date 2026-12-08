@@ -254,6 +254,18 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-4" date="2026-12-08">
+      <description>
+        <p>In the Software page, Flatpak and Snap now install only flatpak and snapd across Tyron (Xfce), Boro (GNOME), and Tyson (Plasma), without pulling in GNOME Software or Discover plugins unless the user explicitly installs those stores.</p>
+        <p xml:lang="es">En la página de Software, Flatpak y Snap ahora instalan únicamente flatpak y snapd en Tyron (Xfce), Boro (GNOME) y Tyson (Plasma), sin arrastrar complementos de GNOME Software o Discover salvo que el usuario instale esas tiendas explícitamente.</p>
+        <p xml:lang="fr">Dans la page Logiciels, Flatpak et Snap installent désormais uniquement flatpak et snapd sur Tyron (Xfce), Boro (GNOME) et Tyson (Plasma), sans installer de greffons GNOME Software ou Discover sauf si l'utilisateur installe explicitement ces boutiques.</p>
+        <p xml:lang="de">Auf der Software-Seite installieren Flatpak und Snap nun auf Tyron (Xfce), Boro (GNOME) und Tyson (Plasma) ausschließlich flatpak und snapd, ohne GNOME Software- oder Discover-Plugins nachzuziehen, sofern der Benutzer diese Stores nicht ausdrücklich installiert.</p>
+        <p xml:lang="pt">Na página de Software, o Flatpak e o Snap agora instalam apenas flatpak e snapd no Tyron (Xfce), Boro (GNOME) e Tyson (Plasma), sem incluir plugins do GNOME Software ou Discover, a menos que o usuário instale essas lojas explicitamente.</p>
+        <p xml:lang="it">Nella pagina Software, Flatpak e Snap ora installano solo flatpak e snapd su Tyron (Xfce), Boro (GNOME) e Tyson (Plasma), senza installare plugin di GNOME Software o Discover a meno che l'utente non installi esplicitamente tali store.</p>
+        <p xml:lang="ro">În pagina Software, Flatpak și Snap instalează acum doar flatpak și snapd pe Tyron (Xfce), Boro (GNOME) și Tyson (Plasma), fără a instala pluginuri GNOME Software sau Discover decât dacă utilizatorul instalează explicit acele magazine.</p>
+        <p xml:lang="ru">На странице «Программы» Flatpak и Snap теперь устанавливают только flatpak и snapd в Tyron (Xfce), Boro (GNOME) и Tyson (Plasma), не подтягивая плагины GNOME Software или Discover, если пользователь не устанавливает эти магазины явно.</p>
+      </description>
+    </release>
     <release version="3.0.0-3" date="2026-12-07">
       <description>
         <p>Security: added Limine BTRFS and systemd-boot BTRFS snapshot integration options for Btrfs systems using Limine or systemd-boot.</p>
