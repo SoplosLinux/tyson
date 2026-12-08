@@ -276,6 +276,36 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-5" date="2026-12-08">
+      <description>
+        <p>The system update during installation no longer pulls in recommended packages that the image does not ship.</p>
+        <p xml:lang="es">La actualización del sistema durante la instalación ya no instala paquetes recomendados que la imagen no incluye.</p>
+        <p xml:lang="fr">La mise à jour du système pendant l’installation n’installe plus les paquets recommandés que l’image n’inclut pas.</p>
+        <p xml:lang="de">Die Systemaktualisierung während der Installation zieht keine empfohlenen Pakete mehr nach, die das Image nicht enthält.</p>
+        <p xml:lang="pt">A atualização do sistema durante a instalação já não instala pacotes recomendados que a imagem não inclui.</p>
+        <p xml:lang="it">L’aggiornamento del sistema durante l’installazione non installa più pacchetti raccomandati non inclusi nell’immagine.</p>
+        <p xml:lang="ro">Actualizarea sistemului din timpul instalării nu mai trage pachete recomandate care nu sunt incluse în imagine.</p>
+        <p xml:lang="ru">Обновление системы во время установки больше не подтягивает рекомендуемые пакеты, которых нет в образе.</p>
+        <ul>
+          <li>apt-get full-upgrade during installation now runs with --no-install-recommends, so upgrading existing packages no longer installs uninstalled Recommends such as plasma-discover on Tyson.</li>
+          <li xml:lang="es">apt-get full-upgrade durante la instalación se ejecuta ahora con --no-install-recommends, de modo que actualizar los paquetes existentes ya no instala recomendados ausentes como plasma-discover en Tyson.</li>
+          <li xml:lang="fr">apt-get full-upgrade pendant l’installation s’exécute désormais avec --no-install-recommends, afin que la mise à jour des paquets existants n’installe plus les paquets recommandés absents comme plasma-discover sur Tyson.</li>
+          <li xml:lang="de">apt-get full-upgrade wird während der Installation nun mit --no-install-recommends ausgeführt, sodass beim Aktualisieren vorhandener Pakete keine fehlenden empfohlenen Pakete wie plasma-discover unter Tyson mehr installiert werden.</li>
+          <li xml:lang="pt">O apt-get full-upgrade durante a instalação passa a ser executado com --no-install-recommends, para que a atualização dos pacotes existentes deixe de instalar recomendações ausentes como o plasma-discover no Tyson.</li>
+          <li xml:lang="it">apt-get full-upgrade durante l’installazione viene ora eseguito con --no-install-recommends, così l’aggiornamento dei pacchetti esistenti non installa più pacchetti raccomandati assenti come plasma-discover su Tyson.</li>
+          <li xml:lang="ro">apt-get full-upgrade din timpul instalării rulează acum cu --no-install-recommends, astfel încât actualizarea pachetelor existente să nu mai instaleze pachete recomandate lipsă precum plasma-discover pe Tyson.</li>
+          <li xml:lang="ru">apt-get full-upgrade во время установки теперь запускается с --no-install-recommends, поэтому обновление существующих пакетов больше не устанавливает отсутствующие рекомендуемые пакеты вроде plasma-discover в Tyson.</li>
+          <li>No APT pinning is added, so users who want to install plasma-discover or other recommended packages manually after installation can still do so.</li>
+          <li xml:lang="es">No se añade ningún pinning de APT, de modo que quien quiera instalar plasma-discover u otros paquetes recomendados manualmente tras instalar el sistema puede hacerlo sin restricciones.</li>
+          <li xml:lang="fr">Aucun pinning APT n’est ajouté, afin que quiconque souhaite installer manuellement plasma-discover ou d’autres paquets recommandés après l’installation puisse le faire librement.</li>
+          <li xml:lang="de">Es wird kein APT-Pinning hinzugefügt, sodass Nutzer, die plasma-discover oder andere empfohlene Pakete nach der Installation manuell installieren möchten, dies weiterhin tun können.</li>
+          <li xml:lang="pt">Não é adicionado qualquer pinning de APT, pelo que quem quiser instalar o plasma-discover ou outros pacotes recomendados manualmente após a instalação continua a poder fazê-lo.</li>
+          <li xml:lang="it">Non viene aggiunto alcun pinning APT, così chi desidera installare manualmente plasma-discover o altri pacchetti raccomandati dopo l’installazione può continuare a farlo.</li>
+          <li xml:lang="ro">Nu se adaugă niciun pinning APT, astfel încât cei care doresc să instaleze manual plasma-discover sau alte pachete recomandate după instalare o pot face în continuare.</li>
+          <li xml:lang="ru">Никакой pinning APT не добавляется, поэтому пользователи, желающие установить plasma-discover или другие рекомендуемые пакеты вручную после установки системы, по-прежнему могут это сделать.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-4" date="2026-12-06">
       <description>
         <p>The installed system keeps what the image brings: the wallpaper of the login screen, the shell of the user and access to the system journal.</p>
