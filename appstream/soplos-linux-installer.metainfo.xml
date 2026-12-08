@@ -276,6 +276,36 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-6" date="2026-12-08">
+      <description>
+        <p>The installer completes the progress bar fix and avoids recommended packages during edition package installation.</p>
+        <p xml:lang="es">El instalador completa la corrección de la barra de progreso y evita paquetes recomendados al instalar los paquetes de la edición.</p>
+        <p xml:lang="fr">L’installateur complète la correction de la barre de progression et évite les paquets recommandés lors de l’installation des paquets de l’édition.</p>
+        <p xml:lang="de">Das Installationsprogramm vervollständigt die Korrektur des Fortschrittsbalkens und vermeidet empfohlene Pakete bei der Installation der Editionspakete.</p>
+        <p xml:lang="pt">O instalador conclui a correção da barra de progresso e evita pacotes recomendados ao instalar os pacotes da edição.</p>
+        <p xml:lang="it">Il programma di installazione completa la correzione della barra di avanzamento ed evita pacchetti raccomandati durante l’installazione dei pacchetti dell’edizione.</p>
+        <p xml:lang="ro">Programul de instalare finalizează corectarea barei de progres și evită pachetele recomandate la instalarea pachetelor ediției.</p>
+        <p xml:lang="ru">Установщик завершает исправление индикатора прогресса и избегает установки рекомендуемых пакетов при установке пакетов редакции.</p>
+        <ul>
+          <li>apt-get install for edition packages now runs with --no-install-recommends as well.</li>
+          <li xml:lang="es">apt-get install para los paquetes de la edición también se ejecuta ahora con --no-install-recommends.</li>
+          <li xml:lang="fr">apt-get install pour les paquets de l’édition s’exécute désormais aussi avec --no-install-recommends.</li>
+          <li xml:lang="de">apt-get install für Editionspakete wird nun ebenfalls mit --no-install-recommends ausgeführt.</li>
+          <li xml:lang="pt">O apt-get install para os pacotes da edição passa também a ser executado com --no-install-recommends.</li>
+          <li xml:lang="it">apt-get install per i pacchetti dell’edizione viene ora eseguito anch’esso con --no-install-recommends.</li>
+          <li xml:lang="ro">apt-get install pentru pachetele ediției rulează acum și el cu --no-install-recommends.</li>
+          <li xml:lang="ru">apt-get install для пакетов редакции теперь также запускается с --no-install-recommends.</li>
+          <li>The sliding progress bar in the update dialog and install footer now has explicit base dimensions in WebKitGTK.</li>
+          <li xml:lang="es">La barra de progreso deslizante en el diálogo de actualización y en el pie de instalación tiene ahora dimensiones base explícitas en WebKitGTK.</li>
+          <li xml:lang="fr">La barre de progression glissante dans la fenêtre de mise à jour et le pied d’installation dispose désormais de dimensions de base explicites dans WebKitGTK.</li>
+          <li xml:lang="de">Der gleitende Fortschrittsbalken im Aktualisierungsdialog und im Installationsfuß besitzt nun explizite Basisabmessungen in WebKitGTK.</li>
+          <li xml:lang="pt">A barra de progresso deslizante na janela de atualização e no rodapé da instalação passa a ter dimensões base explícitas no WebKitGTK.</li>
+          <li xml:lang="it">La barra di avanzamento scorrevole nella finestra di aggiornamento e nel piè di pagina dell’installazione ora ha dimensioni di base esplicite in WebKitGTK.</li>
+          <li xml:lang="ro">Bara de progres glisantă din fereastra de actualizare și din subsolul instalării are acum dimensiuni de bază explicite în WebKitGTK.</li>
+          <li xml:lang="ru">Скользящий индикатор прогресса в окне обновления и в нижней части установки теперь имеет явные базовые размеры в WebKitGTK.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-5" date="2026-12-08">
       <description>
         <p>The system update during installation no longer pulls in recommended packages that the image does not ship.</p>

@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261208T164728
+Time: 20261208T180340
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1443,6 +1443,18 @@ Provides:
   binaries:
     - "soplos-linux-installer"
 Releases:
+  - version: "3.0.0-6"
+    type: stable
+    unix-timestamp: 1796688000
+    description:
+      C: "<p>The installer completes the progress bar fix and avoids recommended packages during edition package installation.</p><ul><li>apt-get install for edition packages now runs with --no-install-recommends as well.</li><li>The sliding progress bar in the update dialog and install footer now has explicit base dimensions in WebKitGTK.</li></ul>"
+      de: "<p>Das Installationsprogramm vervollständigt die Korrektur des Fortschrittsbalkens und vermeidet empfohlene Pakete bei der Installation der Editionspakete.</p><ul><li>apt-get install für Editionspakete wird nun ebenfalls mit --no-install-recommends ausgeführt.</li><li>Der gleitende Fortschrittsbalken im Aktualisierungsdialog und im Installationsfuß besitzt nun explizite Basisabmessungen in WebKitGTK.</li></ul>"
+      es: "<p>El instalador completa la corrección de la barra de progreso y evita paquetes recomendados al instalar los paquetes de la edición.</p><ul><li>apt-get install para los paquetes de la edición también se ejecuta ahora con --no-install-recommends.</li><li>La barra de progreso deslizante en el diálogo de actualización y en el pie de instalación tiene ahora dimensiones base explícitas en WebKitGTK.</li></ul>"
+      fr: "<p>L’installateur complète la correction de la barre de progression et évite les paquets recommandés lors de l’installation des paquets de l’édition.</p><ul><li>apt-get install pour les paquets de l’édition s’exécute désormais aussi avec --no-install-recommends.</li><li>La barre de progression glissante dans la fenêtre de mise à jour et le pied d’installation dispose désormais de dimensions de base explicites dans WebKitGTK.</li></ul>"
+      it: "<p>Il programma di installazione completa la correzione della barra di avanzamento ed evita pacchetti raccomandati durante l’installazione dei pacchetti dell’edizione.</p><ul><li>apt-get install per i pacchetti dell’edizione viene ora eseguito anch’esso con --no-install-recommends.</li><li>La barra di avanzamento scorrevole nella finestra di aggiornamento e nel piè di pagina dell’installazione ora ha dimensioni di base esplicite in WebKitGTK.</li></ul>"
+      pt: "<p>O instalador conclui a correção da barra de progresso e evita pacotes recomendados ao instalar os pacotes da edição.</p><ul><li>O apt-get install para os pacotes da edição passa também a ser executado com --no-install-recommends.</li><li>A barra de progresso deslizante na janela de atualização e no rodapé da instalação passa a ter dimensões base explícitas no WebKitGTK.</li></ul>"
+      ro: "<p>Programul de instalare finalizează corectarea barei de progres și evită pachetele recomandate la instalarea pachetelor ediției.</p><ul><li>apt-get install pentru pachetele ediției rulează acum și el cu --no-install-recommends.</li><li>Bara de progres glisantă din fereastra de actualizare și din subsolul instalării are acum dimensiuni de bază explicite în WebKitGTK.</li></ul>"
+      ru: "<p>Установщик завершает исправление индикатора прогресса и избегает установки рекомендуемых пакетов при установке пакетов редакции.</p><ul><li>apt-get install для пакетов редакции теперь также запускается с --no-install-recommends.</li><li>Скользящий индикатор прогресса в окне обновления и в нижней части установки теперь имеет явные базовые размеры в WebKitGTK.</li></ul>"
   - version: "3.0.0-5"
     type: stable
     unix-timestamp: 1796688000
