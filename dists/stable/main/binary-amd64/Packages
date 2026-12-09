@@ -912,19 +912,19 @@ Description: Soplos Linux 2027 wallpapers
  Extra pack of twelve wallpapers in 3840x2160 for Soplos Linux Tyson.
 
 Package: soplos-webapp-manager
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 8050
+Installed-Size: 8062
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-webapp-manager/soplos-webapp-manager_3.0.0_amd64.deb
-Size: 3901934
-SHA256: d590dcbd4766851b9716f8e6af3e8afd31a81a3e4c03c38eaca9705838c6c9cb
-SHA1: bf5c91862f4c3408948c0e8278c494cd3fc58000
-MD5sum: 426c902d4b7d4894bd5fb4e195a3ae8a
+Filename: pool/main/s/soplos-webapp-manager/soplos-webapp-manager_3.0.0-1_amd64.deb
+Size: 3913620
+SHA256: a17c23ea16ee02ceb37aebfadc8ab2df0b37148749391aa59365f6770502a7af
+SHA1: ee9552912a6252952d6cd35a2d63c32ff70dc6f2
+MD5sum: 0d79742dd052309f9592c94a4fd4bbda
 Description: Create and manage isolated Web Applications
  A lightweight Site Specific Browser (SSB) manager for Soplos Linux. Creates isolated, desktop-integrated web applications with support for multiple browsers.
 
