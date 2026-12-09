@@ -216,6 +216,44 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-09">
+      <description>
+        <p>The fixed hero banner now uses the same layout as the other 3.0 Soplos applications, the fastest-mirror action is highlighted in orange, and virtual machines use shared-memory WebKitGTK rendering to avoid blank or partially painted windows. The screenshots have been updated.</p>
+        <p xml:lang="es">La cabecera fija usa ahora el mismo diseño que las demás aplicaciones 3.0 de Soplos, la acción de buscar el mirror más rápido se destaca en naranja y las máquinas virtuales usan renderizado WebKitGTK con memoria compartida para evitar ventanas vacías o dibujadas a medias. Las capturas se han actualizado.</p>
+        <p xml:lang="fr">La bannière fixe utilise désormais la même mise en page que les autres applications 3.0 de Soplos, l'action permettant de trouver le miroir le plus rapide est mise en évidence en orange et les machines virtuelles utilisent le rendu WebKitGTK en mémoire partagée pour éviter les fenêtres vides ou incomplètes. Les captures ont été mises à jour.</p>
+        <p xml:lang="de">Der feste Hero-Bereich verwendet jetzt dasselbe Layout wie die anderen Soplos-Anwendungen 3.0, die Aktion zum Finden des schnellsten Spiegelservers wird orange hervorgehoben und virtuelle Maschinen verwenden WebKitGTK-Rendering im gemeinsamen Speicher, um leere oder teilweise gezeichnete Fenster zu vermeiden. Die Bildschirmfotos wurden aktualisiert.</p>
+        <p xml:lang="pt">A faixa fixa usa agora o mesmo esquema das outras aplicações 3.0 do Soplos, a ação de encontrar o mirror mais rápido é destacada a laranja e as máquinas virtuais usam renderização WebKitGTK em memória partilhada para evitar janelas vazias ou parcialmente pintadas. As capturas foram atualizadas.</p>
+        <p xml:lang="it">La fascia fissa usa ora la stessa disposizione delle altre applicazioni 3.0 di Soplos, l'azione per trovare il mirror più veloce è evidenziata in arancione e le macchine virtuali usano il rendering WebKitGTK in memoria condivisa per evitare finestre vuote o dipinte a metà. Gli screenshot sono stati aggiornati.</p>
+        <p xml:lang="ro">Zona fixă principală folosește acum același aspect ca celelalte aplicații 3.0 Soplos, acțiunea de găsire a celui mai rapid mirror este evidențiată în portocaliu, iar mașinile virtuale folosesc randarea WebKitGTK în memorie partajată pentru a evita ferestrele goale sau desenate parțial. Capturile au fost actualizate.</p>
+        <p xml:lang="ru">Фиксированная верхняя панель теперь использует тот же макет, что и другие приложения Soplos 3.0, действие поиска самого быстрого зеркала выделено оранжевым, а виртуальные машины используют общий буфер WebKitGTK для избежания пустых или частично отрисованных окон. Снимки экрана обновлены.</p>
+        <ul>
+          <li>Fixed: in virtual machines, WebKitGTK 2.54 keeps the renderer active and uses shared memory instead of disabling DMA-BUF.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mantiene activo el renderizador y usa memoria compartida en lugar de desactivar DMA-BUF.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 garde le moteur de rendu actif et utilise la mémoire partagée au lieu de désactiver DMA-BUF.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen hält WebKitGTK 2.54 den Renderer aktiv und verwendet gemeinsamen Speicher statt DMA-BUF zu deaktivieren.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mantém o renderizador ativo e usa memória partilhada em vez de desativar DMA-BUF.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mantiene attivo il renderer e usa memoria condivisa invece di disattivare DMA-BUF.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 păstrează motorul de randare activ și folosește memorie partajată în loc să dezactiveze DMA-BUF.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 оставляет отрисовщик активным и использует общую память вместо отключения DMA-BUF.</li>
+          <li>Changed: the fixed hero banner now matches the 3.0 Soplos layout, and the fastest-mirror button is orange.</li>
+          <li xml:lang="es">Cambiado: la cabecera fija coincide ahora con el diseño 3.0 de Soplos y el botón del mirror más rápido es naranja.</li>
+          <li xml:lang="fr">Modifié : la bannière fixe correspond désormais à la disposition 3.0 de Soplos et le bouton du miroir le plus rapide est orange.</li>
+          <li xml:lang="de">Geändert: Der feste Hero-Bereich entspricht jetzt dem Soplos-Layout 3.0 und die Taste für den schnellsten Spiegel ist orange.</li>
+          <li xml:lang="pt">Alterado: a faixa fixa coincide agora com o esquema 3.0 do Soplos e o botão do mirror mais rápido é laranja.</li>
+          <li xml:lang="it">Modificato: l'intestazione fissa corrisponde ora al layout 3.0 di Soplos e il pulsante del mirror più veloce è arancione.</li>
+          <li xml:lang="ro">Modificat: zona principală fixă corespunde acum aspectului 3.0 Soplos, iar butonul pentru cel mai rapid mirror este portocaliu.</li>
+          <li xml:lang="ru">Изменено: фиксированная верхняя панель теперь соответствует макету Soplos 3.0, а кнопка самого быстрого зеркала оранжевая.</li>
+          <li>Changed: the screenshot set has been updated.</li>
+          <li xml:lang="es">Cambiado: el conjunto de capturas de pantalla se ha actualizado.</li>
+          <li xml:lang="fr">Modifié : les captures d’écran ont été mises à jour.</li>
+          <li xml:lang="de">Geändert: Die Bildschirmfotos wurden aktualisiert.</li>
+          <li xml:lang="pt">Alterado: o conjunto de capturas de ecrã foi atualizado.</li>
+          <li xml:lang="it">Modificato: la raccolta di screenshot è stata aggiornata.</li>
+          <li xml:lang="ro">Modificat: setul de capturi de ecran a fost actualizat.</li>
+          <li xml:lang="ru">Изменено: набор снимков экрана обновлён.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-11-17">
       <description>
         <p>First stable release.</p>
