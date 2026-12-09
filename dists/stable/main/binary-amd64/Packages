@@ -528,20 +528,20 @@ Description: Live gaming companion for Soplos Linux
  Control GameMode while playing, read and write the configuration of MangoHud, watch the use of the machine and open the games of Steam, Lutris and Heroic, from a small overlay drawn over the game.
 
 Package: soplos-grub-editor
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 7375
+Installed-Size: 7408
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, grub-common | grub2-common, tar, unzip, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: os-prober
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-grub-editor/soplos-grub-editor_3.0.0_amd64.deb
-Size: 3789444
-SHA256: 86902b7e0111b5b379a15801504904399e33367b1abcd48bc74c3af4d6d1d997
-SHA1: ecd64b5257cdaee253c8b4527668ba40fa4e8523
-MD5sum: 51805f663c2a36cc92de7b9983f4b7dd
+Filename: pool/main/s/soplos-grub-editor/soplos-grub-editor_3.0.0-1_amd64.deb
+Size: 3827356
+SHA256: 85e2f872add7ecfb4be8708c6dad81fff387252cce96499e720c3b5dfec46db9
+SHA1: 129c3f5d5df250071ed828f9fd9aaf6cab264151
+MD5sum: e1e6ce86833c08c143c82519030ab29c
 Description: Graphical editor for the GRUB boot loader of Soplos Linux
  Configure the GRUB2 boot loader of Soplos Linux: default entry and timeout, kernel parameters, custom boot entries, themes, backgrounds, colors and fonts.
 
