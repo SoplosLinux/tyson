@@ -35,48 +35,93 @@
       several sources appears once with a choice of where to install it.
     </p>
     <p>
-      It also shows a tray icon when updates are available, and it opens
-      .deb, .flatpak, .flatpakref, .snap and .AppImage files.
+      It also updates the firmware of the computer through fwupd, shows the
+      drivers of your hardware, warns in the system tray when updates are
+      available, and opens .deb, .flatpak, .flatpakref, .snap and .AppImage files.
     </p>
     <p xml:lang="es">
       Soplos Store busca, instala, actualiza y desinstala aplicaciones
       de APT, Flatpak, Snap y AppImages en un solo lugar. Las aplicaciones destacadas,
-      populares y categorías provienen de bases de datos públicas (Debian AppStream,
-      Flathub y Snap Store), con valoraciones de ODRS.
+      populares y las categorías provienen de bases de datos públicas (Debian AppStream,
+      Flathub y Snap Store), con valoraciones de ODRS, y una aplicación disponible en
+      varias fuentes aparece una sola vez, con la opción de elegir desde dónde instalarla.
     </p>
     <p xml:lang="es">
-      También incluye un notificador en la bandeja del sistema cuando hay actualizaciones
-      disponibles y permite instalar directamente paquetes .deb, .flatpak, .flatpakref, .snap y .AppImage.
+      También actualiza el firmware del ordenador con fwupd, muestra los drivers de
+      tu hardware, avisa en la bandeja del sistema cuando hay actualizaciones y abre
+      archivos .deb, .flatpak, .flatpakref, .snap y .AppImage.
     </p>
     <p xml:lang="fr">
       Soplos Store recherche, installe, met à jour et supprime des applications
       provenant d'APT, Flatpak, Snap et AppImage en un seul endroit. Les applications en vedette,
-      populaires et les catégories proviennent de bases de données publiques avec les évaluations ODRS.
+      populaires et les catégories proviennent de bases de données publiques (Debian AppStream,
+      Flathub et le Snap Store), avec les évaluations d'ODRS, et une application disponible
+      dans plusieurs sources n'apparaît qu'une fois, avec le choix de la source d'installation.
+    </p>
+    <p xml:lang="fr">
+      Il met aussi à jour le firmware de l'ordinateur avec fwupd, affiche les pilotes de
+      votre matériel, prévient dans la zone de notification quand des mises à jour sont
+      disponibles et ouvre les fichiers .deb, .flatpak, .flatpakref, .snap et .AppImage.
     </p>
     <p xml:lang="de">
       Soplos Store findet, installiert, aktualisiert und entfernt Anwendungen
-      aus APT, Flatpak, Snap und AppImages an einem zentralen Ort. Empfohlene Apps,
-      beliebte Apps und Kategorien stammen aus öffentlichen Datenbanken mit ODRS-Bewertungen.
+      aus APT, Flatpak, Snap und AppImages an einem zentralen Ort. Empfohlene, beliebte
+      Anwendungen und Kategorien stammen aus öffentlichen Datenbanken (Debian AppStream,
+      Flathub und Snap Store) mit Bewertungen von ODRS, und eine Anwendung aus mehreren
+      Quellen erscheint nur einmal, mit der Wahl, woher sie installiert wird.
+    </p>
+    <p xml:lang="de">
+      Außerdem aktualisiert es die Firmware des Computers über fwupd, zeigt die Treiber
+      Ihrer Hardware, meldet im Systemabschnitt verfügbare Updates und öffnet
+      .deb-, .flatpak-, .flatpakref-, .snap- und .AppImage-Dateien.
     </p>
     <p xml:lang="pt">
       O Soplos Store pesquisa, instala, atualiza e remove aplicações
-      do APT, Flatpak, Snap e AppImages num único local. Aplicações em destaque,
-      populares e categorias provêm de bases de dados públicas com classificações ODRS.
+      do APT, Flatpak, Snap e AppImages num único local. As aplicações em destaque,
+      populares e as categorias provêm de bases de dados públicas (Debian AppStream,
+      Flathub e Snap Store), com classificações do ODRS, e uma aplicação disponível em
+      várias fontes aparece uma só vez, com a escolha de onde a instalar.
+    </p>
+    <p xml:lang="pt">
+      Também atualiza o firmware do computador com o fwupd, mostra os drivers do seu
+      hardware, avisa na área de notificação quando há atualizações e abre ficheiros
+      .deb, .flatpak, .flatpakref, .snap e .AppImage.
     </p>
     <p xml:lang="it">
       Soplos Store cerca, installa, aggiorna e rimuove applicazioni
       da APT, Flatpak, Snap e AppImage in un unico posto. Le applicazioni in evidenza,
-      popolari e categorie provengono da database pubblici con valutazioni ODRS.
+      popolari e le categorie provengono da database pubblici (Debian AppStream, Flathub
+      e Snap Store), con le valutazioni di ODRS, e un'applicazione disponibile da più fonti
+      compare una sola volta, con la scelta della fonte da cui installarla.
+    </p>
+    <p xml:lang="it">
+      Aggiorna anche il firmware del computer tramite fwupd, mostra i driver del tuo
+      hardware, avvisa nel vassoio di sistema quando ci sono aggiornamenti e apre i file
+      .deb, .flatpak, .flatpakref, .snap e .AppImage.
     </p>
     <p xml:lang="ro">
       Soplos Store găsește, instalează, actualizează și elimină aplicații
       din APT, Flatpak, Snap și AppImage într-un singur loc. Aplicațiile recomandate,
-      populare și categoriile provin din baze de date publice cu evaluări ODRS.
+      populare și categoriile provin din baze de date publice (Debian AppStream, Flathub
+      și Snap Store), cu evaluări ODRS, iar o aplicație disponibilă din mai multe surse
+      apare o singură dată, cu alegerea sursei din care se instalează.
+    </p>
+    <p xml:lang="ro">
+      De asemenea, actualizează firmware-ul computerului prin fwupd, arată driverele
+      hardware-ului dumneavoastră, anunță în zona de notificare când există actualizări
+      și deschide fișiere .deb, .flatpak, .flatpakref, .snap și .AppImage.
     </p>
     <p xml:lang="ru">
       Soplos Store находит, устанавливает, обновляет и удаляет приложения
-      из APT, Flatpak, Snap и AppImage в одном месте. Популярные приложения,
-      рекомендации и категории загружаются из публичных баз данных с оценками ODRS.
+      из APT, Flatpak, Snap и AppImage в одном месте. Рекомендуемые и популярные
+      приложения и категории берутся из публичных баз данных (Debian AppStream, Flathub
+      и Snap Store) с оценками ODRS, а приложение из нескольких источников показывается
+      один раз, с выбором, откуда его установить.
+    </p>
+    <p xml:lang="ru">
+      Он также обновляет прошивку компьютера через fwupd, показывает драйверы вашего
+      оборудования, сообщает в системном лотке о доступных обновлениях и открывает файлы
+      .deb, .flatpak, .flatpakref, .snap и .AppImage.
     </p>
   </description>
 
@@ -281,9 +326,121 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-09">
+      <description>
+        <p>On virtual machines, this release keeps WebKitGTK 2.54 rendering active and uses shared memory instead of disabling DMA-BUF, avoiding blank or partially painted windows. Store descriptions and screenshots have been updated.</p>
+        <p xml:lang="es">En máquinas virtuales, esta versión mantiene activo el renderizador de WebKitGTK 2.54 y usa memoria compartida en lugar de desactivar DMA-BUF, evitando ventanas vacías o dibujadas a medias. También se han actualizado las descripciones y las capturas de la tienda.</p>
+        <p xml:lang="fr">Dans les machines virtuelles, cette version garde le moteur de rendu de WebKitGTK 2.54 actif et utilise la mémoire partagée au lieu de désactiver DMA-BUF, évitant les fenêtres vides ou incomplètes. Les descriptions et captures de la boutique ont été mises à jour.</p>
+        <p xml:lang="de">In virtuellen Maschinen hält diese Version den Renderer von WebKitGTK 2.54 aktiv und verwendet gemeinsamen Speicher statt DMA-BUF zu deaktivieren. Dadurch werden leere oder teilweise gezeichnete Fenster vermieden. Beschreibungen und Bildschirmfotos der Store-Anwendung wurden aktualisiert.</p>
+        <p xml:lang="pt">Em máquinas virtuais, esta versão mantém ativo o renderizador do WebKitGTK 2.54 e usa memória partilhada em vez de desativar DMA-BUF, evitando janelas vazias ou parcialmente pintadas. Também atualizou as descrições e capturas da loja.</p>
+        <p xml:lang="it">Nelle macchine virtuali, questa versione mantiene attivo il renderer di WebKitGTK 2.54 e usa memoria condivisa invece di disattivare DMA-BUF, evitando finestre vuote o dipinte a metà. Sono state aggiornate anche le descrizioni e gli screenshot dello store.</p>
+        <p xml:lang="ro">În mașinile virtuale, această versiune păstrează motorul de randare WebKitGTK 2.54 activ și folosește memorie partajată în loc să dezactiveze DMA-BUF, evitând ferestrele goale sau desenate parțial. Descrierile și capturile magazinului au fost actualizate.</p>
+        <p xml:lang="ru">В виртуальных машинах эта версия оставляет отрисовщик WebKitGTK 2.54 активным и использует общую память вместо отключения DMA-BUF, предотвращая пустые или частично отрисованные окна. Описания и снимки экрана магазина обновлены.</p>
+        <ul>
+          <li>Fixed: virtual machines keep WebKitGTK rendering active and use shared-memory DMA-BUF with WebKitGTK 2.54.</li>
+          <li xml:lang="es">Corregido: las máquinas virtuales mantienen activo el renderizado de WebKitGTK y usan DMA-BUF con memoria compartida con WebKitGTK 2.54.</li>
+          <li xml:lang="fr">Corrigé : les machines virtuelles gardent le rendu WebKitGTK actif et utilisent DMA-BUF en mémoire partagée avec WebKitGTK 2.54.</li>
+          <li xml:lang="de">Behoben: Virtuelle Maschinen halten das WebKitGTK-Rendering aktiv und verwenden DMA-BUF mit gemeinsamem Speicher unter WebKitGTK 2.54.</li>
+          <li xml:lang="pt">Corrigido: as máquinas virtuais mantêm o renderizador WebKitGTK ativo e usam DMA-BUF em memória partilhada com WebKitGTK 2.54.</li>
+          <li xml:lang="it">Risolto: le macchine virtuali mantengono attivo il rendering WebKitGTK e usano DMA-BUF in memoria condivisa con WebKitGTK 2.54.</li>
+          <li xml:lang="ro">Corectat: mașinile virtuale păstrează randarea WebKitGTK activă și folosesc DMA-BUF în memorie partajată cu WebKitGTK 2.54.</li>
+          <li xml:lang="ru">Исправлено: виртуальные машины оставляют отрисовку WebKitGTK активной и используют DMA-BUF с общей памятью для WebKitGTK 2.54.</li>
+
+          <li>Changed: store descriptions and screenshots have been updated.</li>
+          <li xml:lang="es">Cambiado: se han actualizado las descripciones y las capturas de la tienda.</li>
+          <li xml:lang="fr">Modifié : les descriptions et les captures d’écran de la boutique ont été mises à jour.</li>
+          <li xml:lang="de">Geändert: Beschreibungen und Bildschirmfotos der Store-Anwendung wurden aktualisiert.</li>
+          <li xml:lang="pt">Alterado: as descrições e as capturas de ecrã da loja foram atualizadas.</li>
+          <li xml:lang="it">Modificato: le descrizioni e gli screenshot dello store sono stati aggiornati.</li>
+          <li xml:lang="ro">Modificat: descrierile și capturile magazinului au fost actualizate.</li>
+          <li xml:lang="ru">Изменено: описания и снимки экрана магазина обновлены.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-11-16">
       <description>
-        <p>First stable release. An installed application can be opened from its page in the store, with the new Open button next to Uninstall.</p>
+        <p>Soplos Store is a new program, born in the 3.0 generation of Soplos programs: Tauri 2, a Rust core and a Svelte interface. It shares with the rest of the family the same window, the same light and dark theme that follows your desktop and the same eight languages.</p>
+        <p xml:lang="es">Soplos Store es un programa nuevo, nacido en la generación 3.0 de los programas de Soplos: Tauri 2, un núcleo en Rust y una interfaz en Svelte. Comparte con el resto de la familia la misma ventana, el mismo tema claro y oscuro que sigue a tu escritorio y los mismos ocho idiomas.</p>
+        <p xml:lang="de">Soplos Store ist ein neues Programm, entstanden in der Generation 3.0 der Soplos-Programme: Tauri 2, ein Kern in Rust und eine Oberfläche in Svelte. Es teilt mit dem Rest der Familie dasselbe Fenster, dasselbe helle und dunkle Thema, das Ihrem Desktop folgt, und dieselben acht Sprachen.</p>
+        <p xml:lang="fr">Soplos Store est un nouveau programme, né dans la génération 3.0 des programmes Soplos : Tauri 2, un cœur en Rust et une interface en Svelte. Il partage avec le reste de la famille la même fenêtre, le même thème clair et sombre qui suit votre bureau et les mêmes huit langues.</p>
+        <p xml:lang="it">Soplos Store è un programma nuovo, nato nella generazione 3.0 dei programmi Soplos: Tauri 2, un nucleo in Rust e un'interfaccia in Svelte. Condivide con il resto della famiglia la stessa finestra, lo stesso tema chiaro e scuro che segue il tuo desktop e le stesse otto lingue.</p>
+        <p xml:lang="pt">A Soplos Store é um programa novo, nascido na geração 3.0 dos programas Soplos: Tauri 2, um núcleo em Rust e uma interface em Svelte. Partilha com o resto da família a mesma janela, o mesmo tema claro e escuro que segue o seu ambiente de trabalho e os mesmos oito idiomas.</p>
+        <p xml:lang="ro">Soplos Store este un program nou, născut în generația 3.0 a programelor Soplos: Tauri 2, un nucleu în Rust și o interfață în Svelte. Împarte cu restul familiei aceeași fereastră, aceeași temă deschisă și întunecată care urmează desktopul dumneavoastră și aceleași opt limbi.</p>
+        <p xml:lang="ru">Soplos Store — новая программа, рождённая в поколении 3.0 программ Soplos: Tauri 2, ядро на Rust и интерфейс на Svelte. С остальным семейством её объединяют общее окно, светлая и тёмная тема, которая следует за вашим рабочим столом, и те же восемь языков.</p>
+        <p>It is the software center of Soplos Linux: applications from APT, Flatpak, Snap and AppImage in one catalog, with their updates, the firmware updates and the drivers of your hardware.</p>
+        <p xml:lang="es">Es el centro de software de Soplos Linux: aplicaciones de APT, Flatpak, Snap y AppImage en un solo catálogo, con sus actualizaciones, las del firmware y los controladores de tu hardware.</p>
+        <p xml:lang="de">Es ist das Softwarecenter von Soplos Linux: Anwendungen aus APT, Flatpak, Snap und AppImage in einem Katalog, mit ihren Updates, den Firmware-Updates und den Treibern Ihrer Hardware.</p>
+        <p xml:lang="fr">C'est la logithèque de Soplos Linux : les applications d'APT, Flatpak, Snap et AppImage dans un seul catalogue, avec leurs mises à jour, celles du firmware et les pilotes de votre matériel.</p>
+        <p xml:lang="it">È il centro software di Soplos Linux: applicazioni da APT, Flatpak, Snap e AppImage in un solo catalogo, con i loro aggiornamenti, quelli del firmware e i driver del tuo hardware.</p>
+        <p xml:lang="pt">É o centro de software do Soplos Linux: aplicações do APT, Flatpak, Snap e AppImage num só catálogo, com as suas atualizações, as do firmware e os controladores do seu hardware.</p>
+        <p xml:lang="ro">Este centrul de software al Soplos Linux: aplicații din APT, Flatpak, Snap și AppImage într-un singur catalog, cu actualizările lor, actualizările de firmware și driverele hardware-ului dumneavoastră.</p>
+        <p xml:lang="ru">Это центр приложений Soplos Linux: программы из APT, Flatpak, Snap и AppImage в одном каталоге, с их обновлениями, обновлениями прошивок и драйверами вашего оборудования.</p>
+        <ul>
+          <li>One catalog for every source: Debian, Flathub and the Snap Store in a single search. An application available from several sources appears once, and you choose the source on its page.</li>
+          <li xml:lang="es">Un catálogo para todas las fuentes: Debian, Flathub y Snap Store en una sola búsqueda. Una aplicación disponible en varias fuentes aparece una vez, y eliges la fuente en su página.</li>
+          <li xml:lang="de">Ein Katalog für alle Quellen: Debian, Flathub und der Snap Store in einer einzigen Suche. Eine Anwendung aus mehreren Quellen erscheint einmal, und Sie wählen die Quelle auf ihrer Seite.</li>
+          <li xml:lang="fr">Un catalogue pour toutes les sources: Debian, Flathub et le Snap Store dans une seule recherche. Une application disponible dans plusieurs sources apparaît une fois, et vous choisissez la source sur sa page.</li>
+          <li xml:lang="it">Un catalogo per tutte le fonti: Debian, Flathub e lo Snap Store in un'unica ricerca. Un'applicazione disponibile da più fonti compare una sola volta, e scegli la fonte nella sua pagina.</li>
+          <li xml:lang="pt">Um catálogo para todas as fontes: Debian, Flathub e Snap Store numa só pesquisa. Uma aplicação disponível em várias fontes aparece uma vez, e escolhe a fonte na sua página.</li>
+          <li xml:lang="ro">Un catalog pentru toate sursele: Debian, Flathub și Snap Store într-o singură căutare. O aplicație disponibilă din mai multe surse apare o singură dată, iar sursa o alegeți pe pagina ei.</li>
+          <li xml:lang="ru">Один каталог для всех источников: Debian, Flathub и Snap Store в одном поиске. Приложение, доступное из нескольких источников, показывается один раз, а источник выбирается на его странице.</li>
+          <li>Explore: Featured, Popular and Trending, with ratings from users of every distribution, and categories with their subcategories.</li>
+          <li xml:lang="es">Explorar: Destacadas, Populares y Tendencias, con valoraciones de usuarios de todas las distribuciones, y categorías con sus subcategorías.</li>
+          <li xml:lang="de">Entdecken: Empfohlen, Beliebt und Im Trend, mit Bewertungen von Nutzern aller Distributionen, und Kategorien mit ihren Unterkategorien.</li>
+          <li xml:lang="fr">Explorer: À la une, Populaires et Tendances, avec les notes d'utilisateurs de toutes les distributions, et des catégories avec leurs sous-catégories.</li>
+          <li xml:lang="it">Esplora: In evidenza, Popolari e Di tendenza, con le valutazioni degli utenti di tutte le distribuzioni, e categorie con le loro sottocategorie.</li>
+          <li xml:lang="pt">Explorar: Destaques, Populares e Tendências, com avaliações de utilizadores de todas as distribuições, e categorias com as suas subcategorias.</li>
+          <li xml:lang="ro">Explorare: Recomandate, Populare și În tendințe, cu evaluări de la utilizatorii tuturor distribuțiilor, și categorii cu subcategoriile lor.</li>
+          <li xml:lang="ru">Обзор: Рекомендуемые, Популярные и Набирающие популярность, с оценками пользователей всех дистрибутивов, и категории с подкатегориями.</li>
+          <li>A complete application page: Screenshots, ratings, details and project links. An installed application can be opened right from its page.</li>
+          <li xml:lang="es">Una página de aplicación completa: Capturas, valoraciones, detalles y enlaces del proyecto. Una aplicación instalada se puede abrir desde su propia página.</li>
+          <li xml:lang="de">Eine vollständige Anwendungsseite: Bildschirmfotos, Bewertungen, Details und Projektlinks. Eine installierte Anwendung lässt sich direkt von ihrer Seite aus öffnen.</li>
+          <li xml:lang="fr">Une page d'application complète: Captures d'écran, notes, détails et liens du projet. Une application installée peut être ouverte directement depuis sa page.</li>
+          <li xml:lang="it">Una pagina dell'applicazione completa: Screenshot, valutazioni, dettagli e link del progetto. Un'applicazione installata si può aprire direttamente dalla sua pagina.</li>
+          <li xml:lang="pt">Uma página de aplicação completa: Capturas de ecrã, avaliações, detalhes e ligações do projeto. Uma aplicação instalada pode ser aberta diretamente a partir da sua página.</li>
+          <li xml:lang="ro">O pagină completă a aplicației: Capturi de ecran, evaluări, detalii și linkuri ale proiectului. O aplicație instalată poate fi deschisă direct de pe pagina ei.</li>
+          <li xml:lang="ru">Полная страница приложения: Снимки экрана, оценки, подробности и ссылки проекта. Установленное приложение можно открыть прямо с его страницы.</li>
+          <li>All the updates in one place: APT, Flatpak, Snap, AppImages and firmware through fwupd, with a notice in the tray and the progress of each update. An update never removes what it should not.</li>
+          <li xml:lang="es">Todas las actualizaciones en un sitio: APT, Flatpak, Snap, AppImages y firmware mediante fwupd, con aviso en la bandeja y el progreso de cada actualización. Una actualización nunca quita lo que no debe.</li>
+          <li xml:lang="de">Alle Updates an einem Ort: APT, Flatpak, Snap, AppImages und Firmware über fwupd, mit einem Hinweis im Systembereich und dem Fortschritt jedes Updates. Ein Update entfernt nie, was es nicht soll.</li>
+          <li xml:lang="fr">Toutes les mises à jour au même endroit: APT, Flatpak, Snap, AppImages et firmware via fwupd, avec une notification dans la zone de notification et la progression de chaque mise à jour. Une mise à jour ne retire jamais ce qu'elle ne doit pas.</li>
+          <li xml:lang="it">Tutti gli aggiornamenti in un posto: APT, Flatpak, Snap, AppImage e firmware tramite fwupd, con un avviso nell'area di notifica e l'avanzamento di ogni aggiornamento. Un aggiornamento non rimuove mai ciò che non deve.</li>
+          <li xml:lang="pt">Todas as atualizações num só lugar: APT, Flatpak, Snap, AppImages e firmware através do fwupd, com aviso na área de notificação e o progresso de cada atualização. Uma atualização nunca remove o que não deve.</li>
+          <li xml:lang="ro">Toate actualizările într-un singur loc: APT, Flatpak, Snap, AppImage și firmware prin fwupd, cu o notificare în zona de sistem și progresul fiecărei actualizări. O actualizare nu elimină niciodată ce nu trebuie.</li>
+          <li xml:lang="ru">Все обновления в одном месте: APT, Flatpak, Snap, AppImage и прошивки через fwupd, с уведомлением в трее и ходом каждого обновления. Обновление никогда не удаляет то, что не должно.</li>
+          <li>Installed applications: Every application of every source in one list, removed one by one or several at once.</li>
+          <li xml:lang="es">Aplicaciones instaladas: Todas las aplicaciones de todas las fuentes en una lista, para quitarlas de una en una o varias a la vez.</li>
+          <li xml:lang="de">Installierte Anwendungen: Alle Anwendungen aller Quellen in einer Liste, einzeln oder mehrere auf einmal zu entfernen.</li>
+          <li xml:lang="fr">Applications installées: Toutes les applications de toutes les sources dans une liste, à retirer une par une ou plusieurs à la fois.</li>
+          <li xml:lang="it">Applicazioni installate: Tutte le applicazioni di tutte le fonti in un elenco, da rimuovere una alla volta o più insieme.</li>
+          <li xml:lang="pt">Aplicações instaladas: Todas as aplicações de todas as fontes numa lista, para remover uma a uma ou várias de uma vez.</li>
+          <li xml:lang="ro">Aplicații instalate: Toate aplicațiile din toate sursele într-o listă, de eliminat una câte una sau mai multe deodată.</li>
+          <li xml:lang="ru">Установленные приложения: Все приложения из всех источников в одном списке, их можно удалять по одному или сразу несколько.</li>
+          <li>Package files: .deb, .flatpak, .flatpakref, .snap and .AppImage files open in the Store and are installed from it; an AppImage is copied to ~/AppImages with a launcher in the menu.</li>
+          <li xml:lang="es">Archivos de paquete: Los archivos .deb, .flatpak, .flatpakref, .snap y .AppImage se abren en la Store y se instalan desde ella; una AppImage se copia a ~/AppImages con un lanzador en el menú.</li>
+          <li xml:lang="de">Paketdateien: .deb-, .flatpak-, .flatpakref-, .snap- und .AppImage-Dateien öffnen sich im Store und werden von dort installiert; ein AppImage wird nach ~/AppImages kopiert und erhält einen Starter im Menü.</li>
+          <li xml:lang="fr">Fichiers de paquets : Les fichiers .deb, .flatpak, .flatpakref, .snap et .AppImage s'ouvrent dans le Store et s'installent depuis lui ; une AppImage est copiée dans ~/AppImages avec un lanceur dans le menu.</li>
+          <li xml:lang="it">File dei pacchetti: I file .deb, .flatpak, .flatpakref, .snap e .AppImage si aprono nello Store e si installano da lì; una AppImage viene copiata in ~/AppImages con un lanciatore nel menu.</li>
+          <li xml:lang="pt">Ficheiros de pacotes: Os ficheiros .deb, .flatpak, .flatpakref, .snap e .AppImage abrem na Store e são instalados a partir dela; uma AppImage é copiada para ~/AppImages com um lançador no menu.</li>
+          <li xml:lang="ro">Fișiere de pachete: Fișierele .deb, .flatpak, .flatpakref, .snap și .AppImage se deschid în Store și se instalează din el; un AppImage este copiat în ~/AppImages cu un lansator în meniu.</li>
+          <li xml:lang="ru">Файлы пакетов: Файлы .deb, .flatpak, .flatpakref, .snap и .AppImage открываются в Store и устанавливаются из него; AppImage копируется в ~/AppImages с ярлыком в меню.</li>
+          <li>Drivers, in preview: Pages for graphics, printers, scanners, tablets, laptops, Wi-Fi, pro audio and more, starting from your own hardware, with the official page of each maker. Turned on from Settings.</li>
+          <li xml:lang="es">Controladores, en vista previa: Páginas de gráficos, impresoras, escáneres, tabletas, portátiles, Wi-Fi, audio profesional y más, partiendo de tu propio hardware, con la página oficial de cada fabricante. Se activan en Ajustes.</li>
+          <li xml:lang="de">Treiber, als Vorschau: Seiten für Grafik, Drucker, Scanner, Grafiktabletts, Laptops, WLAN, Pro-Audio und mehr, ausgehend von Ihrer eigenen Hardware, mit der offiziellen Seite jedes Herstellers. Wird in den Einstellungen eingeschaltet.</li>
+          <li xml:lang="fr">Pilotes, en aperçu: Des pages pour les cartes graphiques, imprimantes, scanners, tablettes, portables, Wi-Fi, audio professionnel et plus, à partir de votre propre matériel, avec la page officielle de chaque fabricant. À activer dans les Paramètres.</li>
+          <li xml:lang="it">Driver, in anteprima: Pagine per grafica, stampanti, scanner, tavolette, portatili, Wi-Fi, audio professionale e altro, partendo dal tuo hardware, con la pagina ufficiale di ogni produttore. Si attivano nelle Impostazioni.</li>
+          <li xml:lang="pt">Controladores, em pré-visualização: Páginas de gráficos, impressoras, digitalizadores, mesas digitalizadoras, portáteis, Wi-Fi, áudio profissional e mais, a partir do seu próprio hardware, com a página oficial de cada fabricante. Ativam-se nas Definições.</li>
+          <li xml:lang="ro">Drivere, în previzualizare: Pagini pentru grafică, imprimante, scanere, tablete, laptopuri, Wi-Fi, audio profesional și altele, pornind de la propriul hardware, cu pagina oficială a fiecărui producător. Se activează din Setări.</li>
+          <li xml:lang="ru">Драйверы, предварительная версия: Страницы графики, принтеров, сканеров, графических планшетов, ноутбуков, Wi-Fi, профессионального звука и другого, начиная с вашего собственного оборудования, со ссылкой на официальную страницу каждого производителя. Включаются в настройках.</li>
+          <li>The Store your way: Settings chooses which sources the Store shows and which sections appear on the home page.</li>
+          <li xml:lang="es">La Store a tu manera: En Ajustes eliges qué fuentes muestra la Store y qué secciones aparecen en la página de inicio.</li>
+          <li xml:lang="de">Der Store nach Ihren Wünschen: In den Einstellungen wählen Sie, welche Quellen der Store zeigt und welche Bereiche auf der Startseite erscheinen.</li>
+          <li xml:lang="fr">Le Store à votre façon: Dans les Paramètres, vous choisissez les sources que le Store affiche et les sections de la page d'accueil.</li>
+          <li xml:lang="it">Lo Store a modo tuo: Nelle Impostazioni scegli quali fonti mostra lo Store e quali sezioni compaiono nella pagina iniziale.</li>
+          <li xml:lang="pt">A Store à sua maneira: Nas Definições escolhe que fontes a Store mostra e que secções aparecem na página inicial.</li>
+          <li xml:lang="ro">Store-ul așa cum doriți: În Setări alegeți ce surse afișează Store-ul și ce secțiuni apar pe pagina de start.</li>
+          <li xml:lang="ru">Store под вас: В настройках вы выбираете, какие источники показывает Store и какие разделы появляются на главной странице.</li>
+        </ul>
       </description>
     </release>
     <release version="3.0.1-5-beta" date="2026-11-14">
