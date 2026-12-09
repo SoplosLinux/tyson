@@ -821,20 +821,20 @@ Description: System cleaner and maintenance tool for Soplos Linux
  Scans and cleans APT cache, old kernels, unused drivers and firmware, orphaned packages, logs, temporary files, Flatpak/Snap leftovers and more, with a clear preview before anything is removed.
 
 Package: soplos-system-service
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 7757
+Installed-Size: 7712
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, systemd, apt, dpkg, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: logcheck-database
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-system-service/soplos-system-service_3.0.0_amd64.deb
-Size: 4398404
-SHA256: 9a76ec3864df854160d6e8abe2baa730e0a98327bec77d47f67985c52e340088
-SHA1: 1626194b3c801f5b2feb218bca4d3759bb206248
-MD5sum: bee2d6576e341019cf3836d7a746f92d
+Filename: pool/main/s/soplos-system-service/soplos-system-service_3.0.0-1_amd64.deb
+Size: 4359676
+SHA256: 5dfb7b83fd9d7d09e77307703cf1f237cea9109cc31010792e7b0cbf926b0ff7
+SHA1: a1799e6ac70953ec04a0b466d89a39a7660b380c
+MD5sum: 4a7ead0cda10db141c5780ab0dacd828
 Description: Systemd service manager for Soplos Linux
  Control, enable and inspect the systemd services and timers of the computer, read the system and per-service logs, see what slows the boot down, and diagnose and repair what is broken, with a history of every change that can be undone.
 
