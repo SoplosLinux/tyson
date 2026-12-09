@@ -581,6 +581,24 @@ Description: Soplos Icons, the original icon theme of Soplos Linux
  Artwork by Sergi Perich and Juanjo Menent.
  Build date: 2026-12-08
 
+Package: soplos-layout-switcher
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 7809
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: gnome-shell, pkexec, curl, dconf-cli, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: gnome-shell-extension-dashtodock, gnome-shell-extension-dash-to-panel, gnome-shell-extension-arc-menu, gnome-shell-extension-appindicator, gnome-shell-extension-desktop-icons-ng, gnome-tweaks, flatpak
+Priority: optional
+Section: gnome
+Filename: pool/main/s/soplos-layout-switcher/soplos-layout-switcher_3.0.0_amd64.deb
+Size: 3385026
+SHA256: 8c6204b0cf939eb6b4d0178a39472f483ef82aecdf1f4b0149fc430d9c48d38e
+SHA1: e7bd0f3df080aa1763db6b2c5e279fa7be9ced61
+MD5sum: 151e5f0bb69fe0acc9fe8c1db5e59940
+Description: GNOME Shell layout presets for Soplos Linux
+ Switches the GNOME Shell desktop between predefined layouts (Soplos, Dock, Tiling and GNOME) by turning the shell extensions each one needs on and off and applying the matching settings.
+
 Package: soplos-limine-theme
 Version: 2.0.1
 Architecture: all

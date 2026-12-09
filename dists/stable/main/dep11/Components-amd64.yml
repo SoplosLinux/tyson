@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261209T024256
+Time: 20261209T032227
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1149,6 +1149,159 @@ Releases:
     unix-timestamp: 1792800000
     description:
       C: "<p>Full rewrite of Soplos GRUB Editor, from Python 3 and GTK3 to Tauri 2 with a Rust backend and a Svelte frontend. The window no longer runs as root.</p>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.layoutswitcher"
+Package: "soplos-layout-switcher"
+Name:
+  C: "Soplos Layout Switcher"
+Summary:
+  C: "Switch between predefined GNOME Shell layouts on Soplos Linux"
+  de: "Wechseln Sie zwischen vordefinierten GNOME-Shell-Layouts auf Soplos Linux"
+  es: "Cambia entre diseños predefinidos de GNOME Shell en Soplos Linux"
+  fr: "Basculez entre des dispositions GNOME Shell prédéfinies sur Soplos Linux"
+  it: "Passa tra layout predefiniti di GNOME Shell su Soplos Linux"
+  pt: "Alterne entre layouts predefinidos do GNOME Shell no Soplos Linux"
+  ro: "Comută între aspecte predefinite ale GNOME Shell pe Soplos Linux"
+  ru: "Переключение между предустановленными макетами GNOME Shell в Soplos Linux"
+Description:
+  C: "<p>Soplos Layout Switcher lets you switch the GNOME Shell desktop between predefined layouts (Soplos, Dock, Tiling, GNOME) by enabling and disabling the required shell extensions and applying the matching settings.</p><ul><li>Four layout presets: Soplos, Dock, Tiling and GNOME</li><li>Quick access to GNOME Tweaks, GNOME Extensions, GDM Settings and Firefox theming</li><li>Multi-language support (ES, EN, FR, PT, DE, IT, RU, RO)</li></ul>"
+  de: "<p>Mit Soplos Layout Switcher können Sie den GNOME-Shell-Desktop zwischen vordefinierten Layouts (Soplos, Dock, Kachelung, GNOME) wechseln, indem die erforderlichen Shell-Erweiterungen aktiviert/deaktiviert und die passenden Einstellungen angewendet werden.</p><ul><li>Vier vordefinierte Layouts: Soplos, Dock, Kachelung und GNOME</li><li>Schnellzugriff auf GNOME Tweaks, GNOME-Erweiterungen, GDM-Einstellungen und Firefox-Thema</li><li>Mehrsprachige Unterstützung (ES, EN, FR, PT, DE, IT, RU, RO)</li></ul>"
+  es: "<p>Soplos Layout Switcher permite cambiar el escritorio de GNOME Shell entre diseños predefinidos (Soplos, Dock, Mosaico, GNOME), activando y desactivando las extensiones necesarias y aplicando los ajustes correspondientes.</p><ul><li>Cuatro diseños predefinidos: Soplos, Dock, Mosaico y GNOME</li><li>Acceso rápido a GNOME Tweaks, GNOME Extensions, ajustes de GDM y tema de Firefox</li><li>Soporte multiidioma (ES, EN, FR, PT, DE, IT, RU, RO)</li></ul>"
+  fr: "<p>Soplos Layout Switcher permet de basculer le bureau GNOME Shell entre des dispositions prédéfinies (Soplos, Dock, Mosaïque, GNOME), en activant et désactivant les extensions nécessaires et en appliquant les paramètres correspondants.</p><ul><li>Quatre dispositions prédéfinies : Soplos, Dock, Mosaïque et GNOME</li><li>Accès rapide à GNOME Tweaks, GNOME Extensions, paramètres GDM et thème Firefox</li><li>Support multilingue (ES, EN, FR, PT, DE, IT, RU, RO)</li></ul>"
+  it: "<p>Soplos Layout Switcher consente di cambiare il desktop di GNOME Shell tra layout predefiniti (Soplos, Dock, Mosaico, GNOME), abilitando e disabilitando le estensioni necessarie e applicando le impostazioni corrispondenti.</p><ul><li>Quattro layout predefiniti: Soplos, Dock, Mosaico e GNOME</li><li>Accesso rapido a GNOME Tweaks, GNOME Extensions, impostazioni GDM e tema di Firefox</li><li>Supporto multilingue (ES, EN, FR, PT, DE, IT, RU, RO)</li></ul>"
+  pt: "<p>O Soplos Layout Switcher permite alternar a área de trabalho do GNOME Shell entre layouts predefinidos (Soplos, Dock, Mosaico, GNOME), ativando e desativando as extensões necessárias e aplicando as configurações correspondentes.</p><ul><li>Quatro layouts predefinidos: Soplos, Dock, Mosaico e GNOME</li><li>Acesso rápido ao GNOME Tweaks, GNOME Extensions, configurações do GDM e tema do Firefox</li><li>Suporte multilíngue (ES, EN, FR, PT, DE, IT, RU, RO)</li></ul>"
+  ro: "<p>Soplos Layout Switcher vă permite să comutați desktopul GNOME Shell între aspecte predefinite (Soplos, Dock, Mozaic, GNOME), activând și dezactivând extensiile necesare și aplicând setările corespunzătoare.</p><ul><li>Patru aspecte predefinite: Soplos, Dock, Mozaic și GNOME</li><li>Acces rapid la GNOME Tweaks, GNOME Extensions, setări GDM și temă Firefox</li><li>Suport multilingv (ES, EN, FR, PT, DE, IT, RU, RO)</li></ul>"
+  ru: "<p>Soplos Layout Switcher позволяет переключать рабочий стол GNOME Shell между предустановленными макетами (Soplos, Dock, Плитка, GNOME), включая и отключая необходимые расширения оболочки и применяя соответствующие настройки.</p><ul><li>Четыре предустановленных макета: Soplos, Dock, Плитка и GNOME</li><li>Быстрый доступ к GNOME Tweaks, GNOME Extensions, настройкам GDM и теме Firefox</li><li>Многоязычная поддержка (ES, EN, FR, PT, DE, IT, RU, RO)</li></ul>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+  bugtracker: "https://github.com/SoplosLinux/soplos-layout-switcher-3.0/issues"
+  donation: "https://paypal.me/soploslinux"
+  contact: "https://soplos.org/wiki/contact/"
+Categories:
+  - "Settings"
+  - "System"
+  - "Utility"
+Keywords:
+  C:
+    - "gnome"
+    - "layout"
+    - "shell"
+    - "extensions"
+    - "soplos"
+    - "dock"
+    - "panel"
+  es:
+    - "diseño"
+    - "extensiones"
+    - "escritorio"
+Icon:
+  cached:
+    - name: "soplos-layout-switcher.png"
+      width: 48
+      height: 48
+    - name: "soplos-layout-switcher.png"
+      width: 64
+      height: 64
+    - name: "soplos-layout-switcher.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-layout-switcher/icons/48x48/soplos-layout-switcher.png"
+      width: 48
+      height: 48
+    - url: "soplos-layout-switcher/icons/64x64/soplos-layout-switcher.png"
+      width: 64
+      height: 64
+    - url: "soplos-layout-switcher/icons/128x128/soplos-layout-switcher.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-layout-switcher.desktop"
+Provides:
+  binaries:
+    - "soplos-layout-switcher"
+    - "soplos-layout-switcher-cli"
+Screenshots:
+  - default: true
+    caption:
+      C: "The four layouts, one chosen, with Apply and Reload Desktop"
+      de: "Die vier Layouts, eines ausgewählt, mit Anwenden und Desktop neu laden"
+      es: "Los cuatro diseños, uno elegido, con Aplicar y Recargar escritorio"
+      fr: "Les quatre dispositions, une choisie, avec Appliquer et Recharger le bureau"
+      it: "I quattro layout, uno scelto, con Applica e Ricarica desktop"
+      pt: "Os quatro desenhos, um escolhido, com Aplicar e Recarregar ambiente de trabalho"
+      ro: "Cele patru aspecte, unul ales, cu Aplică și Reîncarcă desktopul"
+      ru: "Четыре раскладки, одна выбрана, с кнопками Применить и Перезагрузить рабочий стол"
+    source-image:
+      url: "soplos-layout-switcher/screenshots/screenshot01.png"
+      width: 700
+      height: 664
+  - caption:
+      C: "Settings: the switches and the tools of the desktop"
+      de: "Einstellungen: die Schalter und die Werkzeuge des Desktops"
+      es: "Ajustes: los interruptores y las herramientas del escritorio"
+      fr: "Paramètres : les interrupteurs et les outils du bureau"
+      it: "Impostazioni: gli interruttori e gli strumenti del desktop"
+      pt: "Definições: os interruptores e as ferramentas do ambiente de trabalho"
+      ro: "Setări: comutatoarele și instrumentele desktopului"
+      ru: "Настройки: переключатели и инструменты рабочего стола"
+    source-image:
+      url: "soplos-layout-switcher/screenshots/screenshot02.png"
+      width: 1000
+      height: 664
+  - caption:
+      C: "Saving the desktop as it is now as a layout of your own"
+      de: "Den Desktop, wie er jetzt ist, als eigenes Layout speichern"
+      es: "Guardar el escritorio tal como está ahora como un diseño propio"
+      fr: "Enregistrer le bureau tel qu'il est maintenant comme disposition personnelle"
+      it: "Salvare il desktop com'è ora come layout personale"
+      pt: "Guardar o ambiente de trabalho como está agora como um desenho próprio"
+      ro: "Salvarea desktopului așa cum este acum ca aspect propriu"
+      ru: "Сохранение рабочего стола в его текущем виде как собственной раскладки"
+    source-image:
+      url: "soplos-layout-switcher/screenshots/screenshot03.png"
+      width: 700
+      height: 664
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1794873600
+    description:
+      C: "<p>First stable release.</p>"
+  - version: "3.0.0-3-beta"
+    type: stable
+    unix-timestamp: 1793750400
+    description:
+      C: "<p>New screenshots, installed with the package, a revised manual page and application metadata that points to the installed launcher.</p>"
+  - version: "3.0.0-2-beta"
+    type: stable
+    unix-timestamp: 1793404800
+    description:
+      C: "<p>The Settings page is now a sidebar that opens at the left of the layouts from a gear in the banner, and the window is shorter. Reload Desktop works on a Wayland session where no application uses Xwayland, and the arrow of the language selector no longer covers the language.</p>"
+  - version: "3.0.0-1-beta"
+    type: stable
+    unix-timestamp: 1793232000
+    description:
+      C: "<p>The window no longer has the frame of the system: it is a card with rounded corners and its own minimize, maximize and close buttons.</p>"
+  - version: "3.0.0-beta"
+    type: stable
+    unix-timestamp: 1793232000
+    description:
+      C: "<p>First beta. The layouts you save are drawn in the style of the four of the program, from the extensions and settings they keep, and the layouts fill the width of the window: two rows of two as it opens, more columns when it is made bigger.</p>"
+  - version: "3.0.0-alpha"
+    type: stable
+    unix-timestamp: 1793145600
+    description:
+      C: "<p>First alpha of the rewrite of Soplos Layout Switcher, from Python 3 and GTK3 to Tauri 2 with a Rust backend and a Svelte frontend. The four layouts, the Settings page and the command line are those of the 2.x program. It has not yet been tested on real hardware.</p>"
 ContentRating:
   oars-1.1: {}
 ---
