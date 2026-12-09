@@ -212,6 +212,46 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-09">
+      <description>
+        <p>This release fixes the window that showed only in pieces with WebKitGTK 2.54 in virtual machines, renews the header and updates the screenshots.</p>
+        <p xml:lang="es">Esta versión corrige la ventana que se veía a trozos con WebKitGTK 2.54 en máquinas virtuales, renueva la cabecera y actualiza las capturas de pantalla.</p>
+        <p xml:lang="fr">Cette version corrige la fenêtre qui ne s’affichait que par morceaux avec WebKitGTK 2.54 dans les machines virtuelles, renouvelle l’en-tête et met à jour les captures d’écran.</p>
+        <p xml:lang="pt">Esta versão corrige a janela que aparecia aos bocados com o WebKitGTK 2.54 em máquinas virtuais, renova o cabeçalho e atualiza as capturas de ecrã.</p>
+        <p xml:lang="de">Diese Version behebt das Fenster, das mit WebKitGTK 2.54 in virtuellen Maschinen nur stückweise angezeigt wurde, erneuert die Kopfzeile und aktualisiert die Bildschirmfotos.</p>
+        <p xml:lang="it">Questa versione corregge la finestra che si vedeva a pezzi con WebKitGTK 2.54 nelle macchine virtuali, rinnova l’intestazione e aggiorna gli screenshot.</p>
+        <p xml:lang="ru">В этой версии исправлено окно, которое в виртуальных машинах с WebKitGTK 2.54 отображалось кусками, обновлены заголовок и снимки экрана.</p>
+        <p xml:lang="ro">Această versiune corectează fereastra care se vedea pe bucăți cu WebKitGTK 2.54 în mașinile virtuale, reînnoiește antetul și actualizează capturile de ecran.</p>
+        <ul>
+          <li>Fixed: in virtual machines, with WebKitGTK 2.54 the window showed only the parts that changed, in pieces and flickering. The renderer of WebKitGTK now stays on and uses shared memory instead of the graphics card.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, con WebKitGTK 2.54 la ventana solo mostraba las partes que cambiaban, a trozos y con parpadeo. El renderizador de WebKitGTK sigue activo y usa memoria compartida en lugar de la tarjeta gráfica.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, avec WebKitGTK 2.54, la fenêtre n’affichait que les parties qui changeaient, par morceaux et en scintillant. Le moteur de rendu de WebKitGTK reste actif et utilise la mémoire partagée au lieu de la carte graphique.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, com o WebKitGTK 2.54 a janela só mostrava as partes que mudavam, aos bocados e a piscar. O renderizador do WebKitGTK continua ativo e usa memória partilhada em vez da placa gráfica.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen zeigte das Fenster mit WebKitGTK 2.54 nur die Teile, die sich änderten, stückweise und flackernd. Der Renderer von WebKitGTK bleibt aktiv und nutzt gemeinsamen Speicher statt der Grafikkarte.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, con WebKitGTK 2.54 la finestra mostrava solo le parti che cambiavano, a pezzi e con sfarfallio. Il renderer di WebKitGTK resta attivo e usa la memoria condivisa invece della scheda grafica.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах с WebKitGTK 2.54 окно показывало только изменявшиеся части, кусками и с мерцанием. Отрисовщик WebKitGTK остаётся включённым и использует общую память вместо видеокарты.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, cu WebKitGTK 2.54 fereastra arăta doar părțile care se schimbau, pe bucăți și cu pâlpâire. Motorul de randare WebKitGTK rămâne activ și folosește memorie partajată în locul plăcii grafice.</li>
+
+          <li>Changed: new fixed header across the top of the window, under the window buttons, in the style of Soplos ISO Builder 3.0 and Soplos Kernel Installer 3.0, with the language, add and check all controls.</li>
+          <li xml:lang="es">Cambiado: nueva cabecera fija en la parte superior de la ventana, bajo los botones de la ventana, al estilo de Soplos ISO Builder 3.0 y Soplos Kernel Installer 3.0, con los controles de idioma, añadir y comprobar todo.</li>
+          <li xml:lang="fr">Modifié : nouvel en-tête fixe en haut de la fenêtre, sous les boutons de la fenêtre, dans le style de Soplos ISO Builder 3.0 et Soplos Kernel Installer 3.0, avec les commandes de langue, d’ajout et de vérification de tout.</li>
+          <li xml:lang="pt">Alterado: novo cabeçalho fixo no topo da janela, sob os botões da janela, no estilo do Soplos ISO Builder 3.0 e do Soplos Kernel Installer 3.0, com os controlos de idioma, adicionar e verificar tudo.</li>
+          <li xml:lang="de">Geändert: neue feste Kopfzeile oben im Fenster, unter den Fensterschaltflächen, im Stil von Soplos ISO Builder 3.0 und Soplos Kernel Installer 3.0, mit den Steuerelementen für Sprache, Hinzufügen und Alles prüfen.</li>
+          <li xml:lang="it">Modificato: nuova intestazione fissa in cima alla finestra, sotto i pulsanti della finestra, nello stile di Soplos ISO Builder 3.0 e Soplos Kernel Installer 3.0, con i controlli di lingua, aggiunta e controllo di tutto.</li>
+          <li xml:lang="ru">Изменено: новый фиксированный заголовок вверху окна, под кнопками окна, в стиле Soplos ISO Builder 3.0 и Soplos Kernel Installer 3.0, с элементами выбора языка, добавления и проверки всего.</li>
+          <li xml:lang="ro">Modificat: antet nou fix în partea de sus a ferestrei, sub butoanele ferestrei, în stilul Soplos ISO Builder 3.0 și Soplos Kernel Installer 3.0, cu controalele de limbă, adăugare și verificare a tuturor.</li>
+
+          <li>Changed: new screenshots.</li>
+          <li xml:lang="es">Cambiado: capturas de pantalla nuevas.</li>
+          <li xml:lang="fr">Modifié : nouvelles captures d’écran.</li>
+          <li xml:lang="pt">Alterado: novas capturas de ecrã.</li>
+          <li xml:lang="de">Geändert: neue Bildschirmfotos.</li>
+          <li xml:lang="it">Modificato: nuovi screenshot.</li>
+          <li xml:lang="ru">Изменено: новые снимки экрана.</li>
+          <li xml:lang="ro">Modificat: capturi de ecran noi.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-11-17">
       <description>
         <p>First stable release.</p>

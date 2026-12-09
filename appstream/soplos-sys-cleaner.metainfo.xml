@@ -213,6 +213,46 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-09">
+      <description>
+        <p>Advanced and basic programs share a new hero banner. Window controls float in the top-right corner, the basic footer shows the environment and cleaned version, and virtual machines use shared-memory WebKitGTK rendering to avoid blank or partially painted windows.</p>
+        <p xml:lang="es">Los programas avanzado y básico comparten una nueva cabecera. Los controles flotan arriba a la derecha, el pie básico muestra el entorno y la versión limpia, y las máquinas virtuales usan renderizado WebKitGTK con memoria compartida para evitar ventanas vacías o dibujadas a medias.</p>
+        <p xml:lang="fr">Les programmes avancé et de base utilisent une nouvelle bannière. Les boutons restent dans le coin supérieur droit, le pied de page du mode de base indique l'environnement et la version nettoyée, et les machines virtuelles utilisent le rendu WebKitGTK en mémoire partagée pour éviter les fenêtres vides ou incomplètes.</p>
+        <p xml:lang="de">Erweitertes und Basisprogramm erhalten denselben neuen Hero-Bereich. Die Fensterknöpfe schweben oben rechts, die Basisfußzeile zeigt Umgebung und bereinigte Version, und virtuelle Maschinen verwenden WebKitGTK-Rendering im gemeinsamen Speicher, um leere oder teilweise gezeichnete Fenster zu vermeiden.</p>
+        <p xml:lang="pt">Os programas avançado e básico passam a partilhar uma nova faixa principal. Os controles ficam no canto superior direito, o rodapé básico mostra o ambiente e a versão limpa, e as máquinas virtuais usam renderização WebKitGTK em memória partilhada para evitar janelas vazias ou parcialmente pintadas.</p>
+        <p xml:lang="it">Il programma avanzato e quello base condividono una nuova intestazione. I controlli restano in alto a destra, il piè di pagina base mostra ambiente e versione pulita e le macchine virtuali usano il rendering WebKitGTK in memoria condivisa per evitare finestre vuote o dipinte a metà.</p>
+        <p xml:lang="ro">Programele avansat și de bază folosesc o nouă zonă principală. Butoanele ferestrei rămân în colțul din dreapta sus, subsolul modului de bază afișează mediul și versiunea curățată, iar mașinile virtuale folosesc randarea WebKitGTK în memorie partajată pentru a evita ferestrele goale sau desenate parțial.</p>
+        <p xml:lang="ru">Расширенная и базовая программы получают новую общую верхнюю панель. Кнопки окна остаются в правом верхнем углу, нижний колонтитул базовой программы показывает окружение и очищенную версию, а виртуальные машины используют общий буфер WebKitGTK для избежания пустых или частично отрисованных окон.</p>
+        <ul>
+          <li>Fixed: in virtual machines, WebKitGTK 2.54 now keeps the renderer active and uses shared memory instead of disabling DMA-BUF, avoiding blank or partially painted windows.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mantiene el renderizador activo y usa memoria compartida en lugar de desactivar DMA-BUF, evitando ventanas vacías o dibujadas a medias.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 garde le moteur de rendu actif et utilise la mémoire partagée au lieu de désactiver DMA-BUF, évitant les fenêtres vides ou incomplètes.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen hält WebKitGTK 2.54 den Renderer aktiv und verwendet gemeinsamen Speicher statt DMA-BUF zu deaktivieren, sodass leere oder teilweise gezeichnete Fenster vermieden werden.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mantém o renderizador ativo e usa memória partilhada em vez de desativar DMA-BUF, evitando janelas vazias ou parcialmente pintadas.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mantiene il renderer attivo e usa memoria condivisa invece di disattivare DMA-BUF, evitando finestre vuote o dipinte a metà.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 păstrează motorul de randare activ și folosește memorie partajată în loc să dezactiveze DMA-BUF, evitând ferestrele goale sau desenate parțial.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 оставляет отрисовщик активным и использует общую память вместо отключения DMA-BUF, предотвращая пустые или частично отрисованные окна.</li>
+
+          <li>Changed: advanced and basic programs share the new hero banner, and the window controls float above it. The basic footer shows desktop, display protocol and version without the Debian revision.</li>
+          <li xml:lang="es">Cambiado: los programas avanzado y básico comparten la nueva cabecera y los controles flotan sobre ella. El pie básico muestra escritorio, protocolo de pantalla y versión sin la revisión Debian.</li>
+          <li xml:lang="fr">Modifié : les programmes avancé et de base partagent la nouvelle bannière et les boutons de fenêtre flottent au-dessus. Le pied du mode de base indique le bureau, le protocole d'affichage et la version sans la révision Debian.</li>
+          <li xml:lang="de">Geändert: Erweitertes und Basisprogramm teilen sich den neuen Hero-Bereich; die Fensterschaltflächen schweben darüber. Die Basisfußzeile zeigt Desktop, Anzeigeprotokoll und Version ohne Debian-Revisionsangabe.</li>
+          <li xml:lang="pt">Alterado: os programas avançado e básico partilham a nova faixa superior e os controles da janela ficam acima dela. O rodapé básico mostra ambiente de trabalho, protocolo de apresentação e versão sem a revisão Debian.</li>
+          <li xml:lang="it">Modificato: i programmi avanzato e base condividono la nuova intestazione e i controlli della finestra restano sopra di essa. Il piè di pagina base mostra desktop, protocollo di visualizzazione e versione senza revisione Debian.</li>
+          <li xml:lang="ro">Modificat: programele avansat și de bază folosesc noua zonă principală, iar butoanele ferestrei plutesc deasupra ei. Subsolul modului de bază afișează desktopul, protocolul de afișare și versiunea fără revizia Debian.</li>
+          <li xml:lang="ru">Изменено: расширенная и базовая программы используют общую новую верхнюю панель, а кнопки окна находятся над ней. Нижний колонтитул базовой программы показывает рабочий стол, протокол вывода и версию без ревизии Debian.</li>
+
+          <li>Changed: the screenshot set has been updated.</li>
+          <li xml:lang="es">Cambiado: el conjunto de capturas de pantalla se ha actualizado.</li>
+          <li xml:lang="fr">Modifié : les captures d'écran ont été mises à jour.</li>
+          <li xml:lang="de">Geändert: Die Bildschirmfotos wurden aktualisiert.</li>
+          <li xml:lang="pt">Alterado: o conjunto de capturas de ecrã foi atualizado.</li>
+          <li xml:lang="it">Modificato: la raccolta di screenshot è stata aggiornata.</li>
+          <li xml:lang="ro">Modificat: setul de capturi de ecran a fost actualizat.</li>
+          <li xml:lang="ru">Изменено: набор снимков экрана обновлён.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-11-17">
       <description>
         <p>First stable release.</p>

@@ -433,20 +433,20 @@ Description: sched_ext schedulers and tools
  Gaming Panel uses.
 
 Package: soplos-appimage-manager
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 8238
+Installed-Size: 8275
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: p7zip-full, binutils, desktop-file-utils, libgtk-3-bin
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-appimage-manager/soplos-appimage-manager_3.0.0_amd64.deb
-Size: 4069810
-SHA256: ded2fc82aa8de8dc97713afa679fd373ade1e3d67515267a7f94ae21c4173b28
-SHA1: f1188ffdd0237c83550238128722e8f5a84ef529
-MD5sum: cda5f214a0727918fc6225edfa3c2f0e
+Filename: pool/main/s/soplos-appimage-manager/soplos-appimage-manager_3.0.0-1_amd64.deb
+Size: 4107964
+SHA256: 13f9294e6ca413a66218ca7908819990b696593a411ab5f752354a15b09bf3fe
+SHA1: 0bdb92a328fe8e94daec9144b2d6ba11db267521
+MD5sum: 102551fbf10dd3dc070302fcd6c0ffc0
 Description: Manage and integrate AppImage applications
  Integrates AppImage applications into the Soplos Linux desktop. Moves AppImages to ~/AppImages/, extracts icons and metadata, creates .desktop entries, and checks GitHub, GitLab and Codeberg for updates.
 
@@ -804,19 +804,19 @@ Description: Software store for Soplos Linux
  Find, install, update and remove applications from APT, Flatpak, Snap and AppImages in one place.
 
 Package: soplos-sys-cleaner
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 15316
+Installed-Size: 15301
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, apt, dpkg, systemd, pciutils, usbutils, kmod, dracut | initramfs-tools, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-sys-cleaner/soplos-sys-cleaner_3.0.0_amd64.deb
-Size: 7399928
-SHA256: 15e8a0a6c081e50ef3f7400ab4e521341a9de666d4614899e9c0b68ba6027778
-SHA1: 696d9edc9dc75e8cf0ca03c27c540c7955c68e78
-MD5sum: f8daf1750e6dbb2456997b9cf0d42551
+Filename: pool/main/s/soplos-sys-cleaner/soplos-sys-cleaner_3.0.0-1_amd64.deb
+Size: 7391476
+SHA256: 4d19cd5ac2ba53a28fc58d59d72437d86133664a10ceeab11d972a98e5e1abc1
+SHA1: 99635570526b6ac01f960f2dd7910ead88beb19e
+MD5sum: 83e666d20123d3fbf9e149a9f744a703
 Description: System cleaner and maintenance tool for Soplos Linux
  Scans and cleans APT cache, old kernels, unused drivers and firmware, orphaned packages, logs, temporary files, Flatpak/Snap leftovers and more, with a clear preview before anything is removed.
 
