@@ -158,7 +158,6 @@ usr/bin/soplos-store	    admin/soplos-store
 usr/bin/soplos-sys-cleaner	    utils/soplos-sys-cleaner
 usr/bin/soplos-sys-cleaner-basic	    utils/soplos-sys-cleaner
 usr/bin/soplos-system-service	    admin/soplos-system-service
-usr/bin/soplos-theme-manager	    x11/soplos-theme-manager
 usr/bin/soplos-webapp-manager	    utils/soplos-webapp-manager
 usr/bin/soplos-welcome	    utils/soplos-welcome
 usr/bin/soplos-welcome-live	    utils/soplos-welcome-live
@@ -234,7 +233,6 @@ usr/share/applications/soplos-repo-selector.desktop	    utils/soplos-repo-select
 usr/share/applications/soplos-store.desktop	    admin/soplos-store
 usr/share/applications/soplos-sys-cleaner.desktop	    utils/soplos-sys-cleaner
 usr/share/applications/soplos-system-service.desktop	    admin/soplos-system-service
-usr/share/applications/soplos-theme-manager.desktop	    x11/soplos-theme-manager
 usr/share/applications/soplos-webapp-manager.desktop	    utils/soplos-webapp-manager
 usr/share/applications/soplos-welcome-live.desktop	    utils/soplos-welcome-live
 usr/share/applications/soplos-welcome.desktop	    utils/soplos-welcome
@@ -385,17 +383,6 @@ usr/share/doc/soplos-system-service/screenshots/screenshot05.png	    admin/soplo
 usr/share/doc/soplos-system-service/screenshots/screenshot06.png	    admin/soplos-system-service
 usr/share/doc/soplos-system-service/screenshots/screenshot07.png	    admin/soplos-system-service
 usr/share/doc/soplos-system-service/screenshots/screenshot08.png	    admin/soplos-system-service
-usr/share/doc/soplos-theme-manager/changelog.gz	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/copyright	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/screenshots/screenshot01.png	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/screenshots/screenshot02.png	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/screenshots/screenshot03.png	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/screenshots/screenshot04.png	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/screenshots/screenshot05.png	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/screenshots/screenshot06.png	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/screenshots/screenshot07.png	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/screenshots/screenshot08.png	    x11/soplos-theme-manager
-usr/share/doc/soplos-theme-manager/screenshots/screenshot09.png	    x11/soplos-theme-manager
 usr/share/doc/soplos-vmware-modules/changelog.gz	    misc/soplos-vmware-modules
 usr/share/doc/soplos-webapp-manager/changelog.gz	    utils/soplos-webapp-manager
 usr/share/doc/soplos-webapp-manager/copyright	    utils/soplos-webapp-manager
@@ -6819,7 +6806,6 @@ usr/share/icons/hicolor/128x128/apps/soplos-repo-selector.png	    utils/soplos-r
 usr/share/icons/hicolor/128x128/apps/soplos-store.png	    admin/soplos-store
 usr/share/icons/hicolor/128x128/apps/soplos-sys-cleaner.png	    utils/soplos-sys-cleaner
 usr/share/icons/hicolor/128x128/apps/soplos-system-service.png	    admin/soplos-system-service
-usr/share/icons/hicolor/128x128/apps/soplos-theme-manager.png	    x11/soplos-theme-manager
 usr/share/icons/hicolor/128x128/apps/soplos-webapp-manager.png	    utils/soplos-webapp-manager
 usr/share/icons/hicolor/128x128/apps/soplos-welcome-live.png	    utils/soplos-welcome-live
 usr/share/icons/hicolor/128x128/apps/soplos-welcome.png	    utils/soplos-welcome
@@ -6845,7 +6831,6 @@ usr/share/icons/hicolor/256x256@2/apps/soplos-repo-selector.png	    utils/soplos
 usr/share/icons/hicolor/256x256@2/apps/soplos-store.png	    admin/soplos-store
 usr/share/icons/hicolor/256x256@2/apps/soplos-sys-cleaner.png	    utils/soplos-sys-cleaner
 usr/share/icons/hicolor/256x256@2/apps/soplos-system-service.png	    admin/soplos-system-service
-usr/share/icons/hicolor/256x256@2/apps/soplos-theme-manager.png	    x11/soplos-theme-manager
 usr/share/icons/hicolor/256x256@2/apps/soplos-webapp-manager.png	    utils/soplos-webapp-manager
 usr/share/icons/hicolor/256x256@2/apps/soplos-welcome-live.png	    utils/soplos-welcome-live
 usr/share/icons/hicolor/256x256@2/apps/soplos-welcome.png	    utils/soplos-welcome
@@ -6863,7 +6848,6 @@ usr/share/icons/hicolor/32x32/apps/soplos-repo-selector.png	    utils/soplos-rep
 usr/share/icons/hicolor/32x32/apps/soplos-store.png	    admin/soplos-store
 usr/share/icons/hicolor/32x32/apps/soplos-sys-cleaner.png	    utils/soplos-sys-cleaner
 usr/share/icons/hicolor/32x32/apps/soplos-system-service.png	    admin/soplos-system-service
-usr/share/icons/hicolor/32x32/apps/soplos-theme-manager.png	    x11/soplos-theme-manager
 usr/share/icons/hicolor/32x32/apps/soplos-webapp-manager.png	    utils/soplos-webapp-manager
 usr/share/icons/hicolor/32x32/apps/soplos-welcome-live.png	    utils/soplos-welcome-live
 usr/share/icons/hicolor/32x32/apps/soplos-welcome.png	    utils/soplos-welcome
@@ -6882,14 +6866,12 @@ usr/share/icons/hicolor/512x512/apps/soplos-repo-selector.png	    utils/soplos-r
 usr/share/icons/hicolor/512x512/apps/soplos-store.png	    admin/soplos-store
 usr/share/icons/hicolor/512x512/apps/soplos-sys-cleaner.png	    utils/soplos-sys-cleaner
 usr/share/icons/hicolor/512x512/apps/soplos-system-service.png	    admin/soplos-system-service
-usr/share/icons/hicolor/512x512/apps/soplos-theme-manager.png	    x11/soplos-theme-manager
 usr/share/icons/hicolor/512x512/apps/soplos-webapp-manager.png	    utils/soplos-webapp-manager
 usr/share/icons/hicolor/512x512/apps/soplos-welcome-live.png	    utils/soplos-welcome-live
 usr/share/icons/hicolor/512x512/apps/soplos-welcome.png	    utils/soplos-welcome
 usr/share/icons/hicolor/64x64/apps/com.soplos.msi-keyboard.png	    utils/msi-keyboard-gui
 usr/share/icons/hicolor/64x64/apps/org.telegram.desktop.png	    net/telegram-desktop
 usr/share/icons/hicolor/scalable/apps/kuteditor.svg	    sound/kuteditor
-usr/share/icons/hicolor/scalable/mimetypes/application-x-soplos-theme.svg	    x11/soplos-theme-manager
 usr/share/icons/hicolor/symbolic/apps/org.telegram.desktop-attention-symbolic.svg	    net/telegram-desktop
 usr/share/icons/hicolor/symbolic/apps/org.telegram.desktop-mute-symbolic.svg	    net/telegram-desktop
 usr/share/icons/hicolor/symbolic/apps/org.telegram.desktop-symbolic.svg	    net/telegram-desktop
@@ -98300,7 +98282,6 @@ usr/share/man/man1/soplos-repo-selector.1.gz	    utils/soplos-repo-selector
 usr/share/man/man1/soplos-store.1.gz	    admin/soplos-store
 usr/share/man/man1/soplos-sys-cleaner.1.gz	    utils/soplos-sys-cleaner
 usr/share/man/man1/soplos-system-service.1.gz	    admin/soplos-system-service
-usr/share/man/man1/soplos-theme-manager.1.gz	    x11/soplos-theme-manager
 usr/share/man/man1/soplos-webapp-manager.1.gz	    utils/soplos-webapp-manager
 usr/share/man/man1/soplos-welcome-live.1.gz	    utils/soplos-welcome-live
 usr/share/man/man1/soplos-welcome.1.gz	    utils/soplos-welcome
@@ -98321,12 +98302,10 @@ usr/share/metainfo/org.soplos.reposelector.metainfo.xml	    utils/soplos-repo-se
 usr/share/metainfo/org.soplos.store.metainfo.xml	    admin/soplos-store
 usr/share/metainfo/org.soplos.syscleaner.metainfo.xml	    utils/soplos-sys-cleaner
 usr/share/metainfo/org.soplos.systemservice.metainfo.xml	    admin/soplos-system-service
-usr/share/metainfo/org.soplos.thememanager.metainfo.xml	    x11/soplos-theme-manager
 usr/share/metainfo/org.soplos.webappmanager.metainfo.xml	    utils/soplos-webapp-manager
 usr/share/metainfo/org.soplos.welcome.metainfo.xml	    utils/soplos-welcome
 usr/share/metainfo/org.soplos.welcomelive.metainfo.xml	    utils/soplos-welcome-live
 usr/share/metainfo/org.soploslinux.soplos.metainfo.xml	    admin/soplos-release
-usr/share/mime/packages/org.soplos.thememanager.xml	    x11/soplos-theme-manager
 usr/share/msi-keyboard-gui/LICENSE	    utils/msi-keyboard-gui
 usr/share/msi-keyboard-gui/README.md	    utils/msi-keyboard-gui
 usr/share/msi-keyboard-gui/changelog	    utils/msi-keyboard-gui
@@ -98964,7 +98943,6 @@ usr/share/polkit-1/actions/org.soplos.reposelector.policy	    utils/soplos-repo-
 usr/share/polkit-1/actions/org.soplos.store.policy	    admin/soplos-store
 usr/share/polkit-1/actions/org.soplos.syscleaner.policy	    utils/soplos-sys-cleaner
 usr/share/polkit-1/actions/org.soplos.systemservice.policy	    admin/soplos-system-service
-usr/share/polkit-1/actions/org.soplos.thememanager.policy	    x11/soplos-theme-manager
 usr/share/polkit-1/actions/org.soplos.welcome.policy	    utils/soplos-welcome
 usr/share/polkit-1/rules.d/10-soplos-packagekit.rules	    admin/soplos-release
 usr/share/scx_loader/config.toml	    admin/scx-loader
@@ -98972,11 +98950,6 @@ usr/share/soplos-limine-theme/background.png	    admin/soplos-limine-theme
 usr/share/soplos-linux-installer/editions/boro.json	    admin/soplos-linux-installer
 usr/share/soplos-linux-installer/editions/tyron.json	    admin/soplos-linux-installer
 usr/share/soplos-linux-installer/editions/tyson.json	    admin/soplos-linux-installer
-usr/share/soplos-theme-manager/base-themes/2027-classic-black.sth	    x11/soplos-theme-manager
-usr/share/soplos-theme-manager/base-themes/2027-classic-white.sth	    x11/soplos-theme-manager
-usr/share/soplos-theme-manager/base-themes/2027-modern-black.sth	    x11/soplos-theme-manager
-usr/share/soplos-theme-manager/base-themes/2027-modern-white.sth	    x11/soplos-theme-manager
-usr/share/soplos-theme-manager/base-themes/2027-unity.sth	    x11/soplos-theme-manager
 usr/share/soplos-welcome-live/installer.json	    utils/soplos-welcome-live
 usr/share/terminfo/x/xterm-ghostty	    utils/ghostty,utils/ghostty-tip
 usr/share/vim/vimfiles/compiler/ghostty.vim	    utils/ghostty,utils/ghostty-tip
