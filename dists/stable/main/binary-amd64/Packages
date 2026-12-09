@@ -716,19 +716,19 @@ Description: Soplos Modern White global theme for KDE Plasma 6.
  Build date: 2026-12-07
 
 Package: soplos-plymouth-manager
-Version: 3.0.0
+Version: 3.0.0-1
 Architecture: amd64
-Installed-Size: 6853
+Installed-Size: 6838
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, plymouth, plymouth-x11, dracut | initramfs-tools, xserver-xephyr, xterm, xdotool, x11-xserver-utils, scrot | imagemagick, tar, unzip, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-plymouth-manager/soplos-plymouth-manager_3.0.0_amd64.deb
-Size: 3256952
-SHA256: 9091bd72747566de02b2fa78a96848c5f3e3dd9d3dd8fc8cd2638190119108f6
-SHA1: a379bd8b113083d4d96811817e43d6dfb8d2cf07
-MD5sum: a0baac313181e66d57708ae29c7c9674
+Filename: pool/main/s/soplos-plymouth-manager/soplos-plymouth-manager_3.0.0-1_amd64.deb
+Size: 3239816
+SHA256: c705c7c26a16f82d721c32e12eadd3cc5b31893dab3436e428b5c8fabb4537c0
+SHA1: fdf5abf79e35140da49e83bd091a0b8c9df27e9f
+MD5sum: 383966be42e619b5a5fd40a5ba094f43
 Description: Plymouth boot splash theme manager for Soplos Linux
  Choose, preview, install and remove the Plymouth boot splash themes of Soplos Linux, on Xfce, Plasma and GNOME, with X11 or Wayland, with dracut or initramfs-tools.
 
