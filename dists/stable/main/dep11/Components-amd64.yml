@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261209T114654
+Time: 20261209T130701
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -946,6 +946,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-3"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>Fixes the images that showed as black squares on real hardware.</p><ul><li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li></ul>"
+      de: "<p>Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p><ul><li>Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li></ul>"
+      es: "<p>Corrige las imágenes que se veían como cuadrados negros en hardware real.</p><ul><li>Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li></ul>"
+      fr: "<p>Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p><ul><li>Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li></ul>"
+      it: "<p>Risolve le immagini mostrate come quadrati neri su hardware reale.</p><ul><li>Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li></ul>"
+      pt: "<p>Corrige as imagens que apareciam como quadrados pretos em hardware real.</p><ul><li>Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li></ul>"
+      ro: "<p>Remediază imaginile afișate ca pătrate negre pe hardware real.</p><ul><li>Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li></ul>"
+      ru: "<p>Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p><ul><li>Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li></ul>"
   - version: "3.0.0-2"
     type: stable
     unix-timestamp: 1796774400
@@ -1133,6 +1145,18 @@ Screenshots:
       width: 1000
       height: 712
 Releases:
+  - version: "3.0.0-2"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>Fixes the images that showed as black squares on real hardware.</p><ul><li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li></ul>"
+      de: "<p>Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p><ul><li>Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li></ul>"
+      es: "<p>Corrige las imágenes que se veían como cuadrados negros en hardware real.</p><ul><li>Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li></ul>"
+      fr: "<p>Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p><ul><li>Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li></ul>"
+      it: "<p>Risolve le immagini mostrate come quadrati neri su hardware reale.</p><ul><li>Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li></ul>"
+      pt: "<p>Corrige as imagens que apareciam como quadrados pretos em hardware real.</p><ul><li>Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li></ul>"
+      ro: "<p>Remediază imaginile afișate ca pătrate negre pe hardware real.</p><ul><li>Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li></ul>"
+      ru: "<p>Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p><ul><li>Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li></ul>"
   - version: "3.0.0-1"
     type: stable
     unix-timestamp: 1796774400
@@ -1287,6 +1311,18 @@ Provides:
   binaries:
     - "soplos-kernel-installer"
 Releases:
+  - version: "3.0.0-5"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>Fixes the images that showed as black squares on real hardware.</p><ul><li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li></ul>"
+      de: "<p>Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p><ul><li>Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li></ul>"
+      es: "<p>Corrige las imágenes que se veían como cuadrados negros en hardware real.</p><ul><li>Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li></ul>"
+      fr: "<p>Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p><ul><li>Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li></ul>"
+      it: "<p>Risolve le immagini mostrate come quadrati neri su hardware reale.</p><ul><li>Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li></ul>"
+      pt: "<p>Corrige as imagens que apareciam como quadrados pretos em hardware real.</p><ul><li>Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li></ul>"
+      ro: "<p>Remediază imaginile afișate ca pătrate negre pe hardware real.</p><ul><li>Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li></ul>"
+      ru: "<p>Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p><ul><li>Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li></ul>"
   - version: "3.0.0-4"
     type: stable
     unix-timestamp: 1796774400
@@ -1503,6 +1539,18 @@ Provides:
   binaries:
     - "soplos-linux-installer"
 Releases:
+  - version: "3.0.0-8"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>Fixes the images that showed as black squares on real hardware.</p><ul><li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li></ul>"
+      de: "<p>Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p><ul><li>Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li></ul>"
+      es: "<p>Corrige las imágenes que se veían como cuadrados negros en hardware real.</p><ul><li>Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li></ul>"
+      fr: "<p>Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p><ul><li>Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li></ul>"
+      it: "<p>Risolve le immagini mostrate come quadrati neri su hardware reale.</p><ul><li>Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li></ul>"
+      pt: "<p>Corrige as imagens que apareciam como quadrados pretos em hardware real.</p><ul><li>Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li></ul>"
+      ro: "<p>Remediază imaginile afișate ca pătrate negre pe hardware real.</p><ul><li>Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li></ul>"
+      ru: "<p>Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p><ul><li>Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li></ul>"
   - version: "3.0.0-7"
     type: stable
     unix-timestamp: 1796774400
@@ -2013,6 +2061,18 @@ Screenshots:
       width: 1920
       height: 1080
 Releases:
+  - version: "3.0.0-2"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>Fixes the images that showed as black squares on real hardware.</p><ul><li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li></ul>"
+      de: "<p>Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p><ul><li>Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li></ul>"
+      es: "<p>Corrige las imágenes que se veían como cuadrados negros en hardware real.</p><ul><li>Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li></ul>"
+      fr: "<p>Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p><ul><li>Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li></ul>"
+      it: "<p>Risolve le immagini mostrate come quadrati neri su hardware reale.</p><ul><li>Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li></ul>"
+      pt: "<p>Corrige as imagens que apareciam como quadrados pretos em hardware real.</p><ul><li>Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li></ul>"
+      ro: "<p>Remediază imaginile afișate ca pătrate negre pe hardware real.</p><ul><li>Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li></ul>"
+      ru: "<p>Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p><ul><li>Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li></ul>"
   - version: "3.0.0-1"
     type: stable
     unix-timestamp: 1796774400
@@ -3795,6 +3855,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-6"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>Fixes the images that showed as black squares on real hardware.</p><ul><li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li></ul>"
+      de: "<p>Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p><ul><li>Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li></ul>"
+      es: "<p>Corrige las imágenes que se veían como cuadrados negros en hardware real.</p><ul><li>Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li></ul>"
+      fr: "<p>Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p><ul><li>Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li></ul>"
+      it: "<p>Risolve le immagini mostrate come quadrati neri su hardware reale.</p><ul><li>Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li></ul>"
+      pt: "<p>Corrige as imagens que apareciam como quadrados pretos em hardware real.</p><ul><li>Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li></ul>"
+      ro: "<p>Remediază imaginile afișate ca pătrate negre pe hardware real.</p><ul><li>Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li></ul>"
+      ru: "<p>Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p><ul><li>Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li></ul>"
   - version: "3.0.0-5"
     type: stable
     unix-timestamp: 1796774400
@@ -4083,6 +4155,18 @@ Screenshots:
       width: 1000
       height: 760
 Releases:
+  - version: "3.0.0-2"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>Fixes the images that showed as black squares on real hardware.</p><ul><li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li></ul>"
+      de: "<p>Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p><ul><li>Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li></ul>"
+      es: "<p>Corrige las imágenes que se veían como cuadrados negros en hardware real.</p><ul><li>Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li></ul>"
+      fr: "<p>Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p><ul><li>Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li></ul>"
+      it: "<p>Risolve le immagini mostrate come quadrati neri su hardware reale.</p><ul><li>Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li></ul>"
+      pt: "<p>Corrige as imagens que apareciam como quadrados pretos em hardware real.</p><ul><li>Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li></ul>"
+      ro: "<p>Remediază imaginile afișate ca pătrate negre pe hardware real.</p><ul><li>Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li></ul>"
+      ru: "<p>Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p><ul><li>Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li></ul>"
   - version: "3.0.0-1"
     type: stable
     unix-timestamp: 1796774400

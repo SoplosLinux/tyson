@@ -510,38 +510,38 @@ Description: Reject WOFF/WOFF2 web fonts in fontconfig
  configuration, and restores Type1 fonts.
 
 Package: soplos-gaming-panel
-Version: 3.0.0-2
+Version: 3.0.0-3
 Architecture: amd64
-Installed-Size: 9877
+Installed-Size: 9882
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pciutils, x11-utils, xdotool, wmctrl, libgtk-layer-shell0, scx-loader, scx-scheds, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: gamemode, mangohud, pkexec
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-gaming-panel/soplos-gaming-panel_3.0.0-2_amd64.deb
-Size: 5220260
-SHA256: 66828cc067915263b5e7382e89587f352612c1eec5ec8efd9756c380d3c039f4
-SHA1: 782c22397e8563242a2b3041519f63768cfbe3ce
-MD5sum: 3cf079bf3a94b2b1f9a6b23eaa1443fc
+Filename: pool/main/s/soplos-gaming-panel/soplos-gaming-panel_3.0.0-3_amd64.deb
+Size: 5222830
+SHA256: e32c9b1dbc346f2eb6430e0eb945b86791cb2a93daa3de03b709db031094e3e6
+SHA1: 91dda8171def0f2e2421579716dbc51d63153a7b
+MD5sum: 3d494890cf503f8723a9c030e47b45c8
 Description: Live gaming companion for Soplos Linux
  Control GameMode while playing, read and write the configuration of MangoHud, watch the use of the machine and open the games of Steam, Lutris and Heroic, from a small overlay drawn over the game.
 
 Package: soplos-grub-editor
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 7408
+Installed-Size: 7413
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, grub-common | grub2-common, tar, unzip, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: os-prober
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-grub-editor/soplos-grub-editor_3.0.0-1_amd64.deb
-Size: 3827356
-SHA256: 85e2f872add7ecfb4be8708c6dad81fff387252cce96499e720c3b5dfec46db9
-SHA1: 129c3f5d5df250071ed828f9fd9aaf6cab264151
-MD5sum: e1e6ce86833c08c143c82519030ab29c
+Filename: pool/main/s/soplos-grub-editor/soplos-grub-editor_3.0.0-2_amd64.deb
+Size: 3829520
+SHA256: 266e5d3b103604f12c63d62d2985fa1cd60649e127701b086648e972a4799443
+SHA1: 473ed797bfb72f01c2ca37a3ba4e101f7014cbdc
+MD5sum: 568b5918f2dda7a18852c90af0d0de7e
 Description: Graphical editor for the GRUB boot loader of Soplos Linux
  Configure the GRUB2 boot loader of Soplos Linux: default entry and timeout, kernel parameters, custom boot entries, themes, backgrounds, colors and fonts.
 
@@ -582,20 +582,20 @@ Description: Soplos Icons, the original icon theme of Soplos Linux
  Build date: 2026-12-08
 
 Package: soplos-kernel-installer
-Version: 3.0.0-4
+Version: 3.0.0-5
 Architecture: amd64
-Installed-Size: 7512
+Installed-Size: 7518
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, apt, curl, gpg, pciutils, util-linux, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: mokutil, openssl, sbsigntool, efibootmgr
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-kernel-installer/soplos-kernel-installer_3.0.0-4_amd64.deb
-Size: 3544108
-SHA256: c6a4532d2e79a502d77272e900d12487b8b0377d372cd83c05cf6d7da40b4bf3
-SHA1: d4c41754d775c5560e4e0b67dfb4368436dda273
-MD5sum: 5fa48ce849ea4a0723b0d1cd47164aab
+Filename: pool/main/s/soplos-kernel-installer/soplos-kernel-installer_3.0.0-5_amd64.deb
+Size: 3546806
+SHA256: 2fa850d12d4965b0862f41b1111e7ce27084b47ab43b8ef7cbd9ca4d12f084f3
+SHA1: 9540710ce646cb324d6e97914d22b6856daa9583
+MD5sum: 1d3ebf66253b483ce49052da112666fa
 Description: Build and install Linux kernels on Soplos Linux
  Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
 
@@ -617,19 +617,19 @@ Description: Soplos Linux look for the Limine boot menu
  and copies the background to the FAT partition Limine boots from.
 
 Package: soplos-linux-installer
-Version: 3.0.0-7
+Version: 3.0.0-8
 Architecture: amd64
-Installed-Size: 15531
+Installed-Size: 15536
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: sudo, curl, util-linux, parted, dosfstools, e2fsprogs, btrfs-progs, xfsprogs, f2fs-tools, jfsutils, exfatprogs, squashfs-tools, cryptsetup, ntfs-3g, efibootmgr, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.0-7_amd64.deb
-Size: 11735886
-SHA256: 68022a67d67cd35dcfff2db42debc961455d8784588a4e0d540a4d0ee7d4328d
-SHA1: c8229399f34339939363f048286e18952e7d416e
-MD5sum: 3faea4ac0ad2ec71e282ec4710c66a2a
+Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.0-8_amd64.deb
+Size: 11738088
+SHA256: 32ed01658c80c8f509e60c3da838265775a5dfc3922fae243171141c1f768029
+SHA1: ca6fa4ac898e1923a63ec4894d4d0fbe03f7536a
+MD5sum: 2e9c7404ac1dde1c893e848d64801cdb
 Description: Installer of Soplos Linux
  The installer of Soplos Linux. It copies the system to the disk, lets you choose GRUB, systemd-boot or Limine as the boot loader, and installs the drivers the hardware needs.
 
@@ -716,19 +716,19 @@ Description: Soplos Modern White global theme for KDE Plasma 6.
  Build date: 2026-12-07
 
 Package: soplos-plymouth-manager
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 6838
+Installed-Size: 6844
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, plymouth, plymouth-x11, dracut | initramfs-tools, xserver-xephyr, xterm, xdotool, x11-xserver-utils, scrot | imagemagick, tar, unzip, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-plymouth-manager/soplos-plymouth-manager_3.0.0-1_amd64.deb
-Size: 3239816
-SHA256: c705c7c26a16f82d721c32e12eadd3cc5b31893dab3436e428b5c8fabb4537c0
-SHA1: fdf5abf79e35140da49e83bd091a0b8c9df27e9f
-MD5sum: 383966be42e619b5a5fd40a5ba094f43
+Filename: pool/main/s/soplos-plymouth-manager/soplos-plymouth-manager_3.0.0-2_amd64.deb
+Size: 3241944
+SHA256: c38d5a3d20b1cb0032f59ec7a01f35cb67d53e99fc96f7daa82c2b4249888b38
+SHA1: d0591f77bacaf564346bdfc840a032ce3f6bc12c
+MD5sum: ca81756b5be1b485dce4d90b0d2bf7ad
 Description: Plymouth boot splash theme manager for Soplos Linux
  Choose, preview, install and remove the Plymouth boot splash themes of Soplos Linux, on Xfce, Plasma and GNOME, with X11 or Wayland, with dracut or initramfs-tools.
 
@@ -929,37 +929,37 @@ Description: Create and manage isolated Web Applications
  A lightweight Site Specific Browser (SSB) manager for Soplos Linux. Creates isolated, desktop-integrated web applications with support for multiple browsers.
 
 Package: soplos-welcome
-Version: 3.0.0-5
+Version: 3.0.0-6
 Architecture: amd64
-Installed-Size: 65853
+Installed-Size: 65858
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: curl, wget, pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-welcome/soplos-welcome_3.0.0-5_amd64.deb
-Size: 62004996
-SHA256: 4e84ae4fbb0e2a23f981ad0c77b3497b5097bd7a385973279acba71141cd4c3f
-SHA1: 9319364e3ccd3b6f97df8043382c4f26c641ea98
-MD5sum: 1cc1deec049d4591e15f1722133bce29
+Filename: pool/main/s/soplos-welcome/soplos-welcome_3.0.0-6_amd64.deb
+Size: 62007676
+SHA256: 0f273aad73a151cc0bd8bc6e961602c93e78f7608c9715e7d2f1cf26f36e3301
+SHA1: fae02ccf5961f001e463bb6e2140d29c0f9082bb
+MD5sum: d88a7fc0316c7ca04bebd4af4d294687
 Description: Welcome screen for Soplos Linux
  A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks.
 
 Package: soplos-welcome-live
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 7567
+Installed-Size: 7572
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: sudo, pkexec | policykit-1, util-linux, locales, x11-xkb-utils, xdg-user-dirs, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: gparted, soplos-linux-installer, numlockx
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-welcome-live/soplos-welcome-live_3.0.0-1_amd64.deb
-Size: 4039600
-SHA256: cf21bc148416150ebcea3d244f24da8af42bfeae82c093ee915f3b86398b8a8d
-SHA1: 6cf41e1b5e93b385bebdd5aa8bc3f8f1cc484ee8
-MD5sum: 40f5a2d7c703c00ff586b671d8f5a346
+Filename: pool/main/s/soplos-welcome-live/soplos-welcome-live_3.0.0-2_amd64.deb
+Size: 4041464
+SHA256: efb9fc74c9e4972e9fa171786925529ce4a67250f56d5a4015d8f4a4f5ac1c63
+SHA1: 0bd00429c1bf039cbf1e92a802ebdcefac1734a0
+MD5sum: 7a46c0aedef4650cbdaf2231b801a141
 Description: Welcome screen for Soplos Linux live sessions
  The welcome screen of the Soplos Linux live session. Install Soplos Linux, repair an installed system, partition disks, and change the language and keyboard of the live session.
 

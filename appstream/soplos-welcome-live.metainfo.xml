@@ -220,6 +220,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-2" date="2026-12-09">
+      <description>
+        <p>Fixes the images that showed as black squares on real hardware.</p>
+        <p xml:lang="es">Corrige las imágenes que se veían como cuadrados negros en hardware real.</p>
+        <p xml:lang="fr">Corrige les images qui s'affichaient comme des carrés noirs sur le matériel réel.</p>
+        <p xml:lang="pt">Corrige as imagens que apareciam como quadrados pretos em hardware real.</p>
+        <p xml:lang="de">Behebt Bilder, die auf echter Hardware als schwarze Quadrate erschienen.</p>
+        <p xml:lang="it">Risolve le immagini mostrate come quadrati neri su hardware reale.</p>
+        <p xml:lang="ru">Исправляет изображения, которые на реальном оборудовании отображались чёрными квадратами.</p>
+        <p xml:lang="ro">Remediază imaginile afișate ca pătrate negre pe hardware real.</p>
+        <ul>
+          <li>Fixed: images no longer show as black squares on real hardware. The shared-memory rendering of WebKitGTK is now used only in virtual machines.</li>
+          <li xml:lang="es">Corregido: las imágenes ya no se ven como cuadrados negros en hardware real. El renderizado con memoria compartida de WebKitGTK se usa ahora solo en máquinas virtuales.</li>
+          <li xml:lang="fr">Corrigé : les images ne s'affichent plus comme des carrés noirs sur le matériel réel. Le rendu en mémoire partagée de WebKitGTK n'est plus utilisé que dans les machines virtuelles.</li>
+          <li xml:lang="pt">Corrigido: as imagens já não aparecem como quadrados pretos em hardware real. A renderização com memória partilhada do WebKitGTK passa a usar-se apenas em máquinas virtuais.</li>
+          <li xml:lang="de">Behoben: Bilder erscheinen auf echter Hardware nicht mehr als schwarze Quadrate. Das Rendering von WebKitGTK im gemeinsamen Speicher wird jetzt nur noch in virtuellen Maschinen verwendet.</li>
+          <li xml:lang="it">Risolto: le immagini non appaiono più come quadrati neri su hardware reale. Il rendering di WebKitGTK in memoria condivisa è ora usato solo nelle macchine virtuali.</li>
+          <li xml:lang="ru">Исправлено: изображения больше не отображаются чёрными квадратами на реальном оборудовании. Отрисовка WebKitGTK через общую память теперь используется только в виртуальных машинах.</li>
+          <li xml:lang="ro">Corectat: imaginile nu mai apar ca pătrate negre pe hardware real. Randarea WebKitGTK prin memorie partajată este acum folosită doar în mașinile virtuale.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-12-09">
       <description>
         <p>The Home page has a thick banner across the top of the window, as the cover of Soplos ISO Builder 3.0, and the other pages have a thin banner with the image centered.</p>
