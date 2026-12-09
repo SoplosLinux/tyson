@@ -276,6 +276,44 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-7" date="2026-12-09">
+      <description>
+        <p>Fixes the window showing in pieces in virtual machines with WebKitGTK 2.54, and a new fixed header in the style of the other Soplos 3.0 programs.</p>
+        <p xml:lang="es">Corrige la ventana que se veía a trozos en máquinas virtuales con WebKitGTK 2.54, y una nueva cabecera fija con el estilo de los demás programas 3.0 de Soplos.</p>
+        <p xml:lang="fr">Corrige la fenêtre qui s'affichait par morceaux dans les machines virtuelles avec WebKitGTK 2.54, et une nouvelle en-tête fixe dans le style des autres programmes 3.0 de Soplos.</p>
+        <p xml:lang="de">Behebt das stückweise dargestellte Fenster in virtuellen Maschinen mit WebKitGTK 2.54 und bringt eine neue feste Kopfzeile im Stil der anderen Soplos-3.0-Programme.</p>
+        <p xml:lang="pt">Corrige a janela que aparecia aos pedaços em máquinas virtuais com WebKitGTK 2.54, e um novo cabeçalho fixo no estilo dos outros programas 3.0 do Soplos.</p>
+        <p xml:lang="it">Risolve la finestra mostrata a pezzi nelle macchine virtuali con WebKitGTK 2.54 e introduce una nuova intestazione fissa nello stile degli altri programmi 3.0 di Soplos.</p>
+        <p xml:lang="ro">Remediază fereastra afișată pe bucăți în mașinile virtuale cu WebKitGTK 2.54 și aduce un antet fix nou, în stilul celorlalte programe 3.0 Soplos.</p>
+        <p xml:lang="ru">Исправляет окно, которое отображалось кусками в виртуальных машинах с WebKitGTK 2.54, и добавляет новую фиксированную шапку в стиле других программ Soplos 3.0.</p>
+        <ul>
+          <li>Fixed: in virtual machines, WebKitGTK 2.54 showed the window in pieces and flickering. The renderer now stays on and uses shared memory instead of the graphics card.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mostraba la ventana a trozos y parpadeando. Ahora el renderizador sigue activo y usa memoria compartida en lugar de la tarjeta gráfica.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 affichait la fenêtre par morceaux en clignotant. Le moteur de rendu reste désormais actif et utilise la mémoire partagée au lieu de la carte graphique.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen zeigte WebKitGTK 2.54 das Fenster stückweise und flackernd. Der Renderer bleibt jetzt aktiv und verwendet gemeinsamen Speicher statt der Grafikkarte.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mostrava a janela aos pedaços e a piscar. Agora o renderizador continua ativo e usa memória partilhada em vez da placa gráfica.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mostrava la finestra a pezzi e con sfarfallio. Ora il renderer resta attivo e usa la memoria condivisa invece della scheda grafica.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 afișa fereastra pe bucăți și cu pâlpâiri. Acum motorul de randare rămâne activ și folosește memoria partajată în loc de placa grafică.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 показывал окно кусками и с мерцанием. Теперь отрисовщик остаётся включённым и использует общую память вместо видеокарты.</li>
+          <li>Changed: new fixed header across the top of the window with the icon, the title and the subtitle of the step, which stays in place while the step scrolls. The location, disk, summary and installation steps keep having none.</li>
+          <li xml:lang="es">Cambiado: nueva cabecera fija en la parte superior de la ventana con el icono, el título y el subtítulo del paso, que se queda en su sitio mientras el paso se desplaza. Los pasos de ubicación, disco, resumen e instalación siguen sin ella.</li>
+          <li xml:lang="fr">Modifié : nouvelle en-tête fixe en haut de la fenêtre avec l'icône, le titre et le sous-titre de l'étape, qui reste en place pendant le défilement de l'étape. Les étapes d'emplacement, de disque, de résumé et d'installation n'en ont toujours pas.</li>
+          <li xml:lang="de">Geändert: neue feste Kopfzeile oben im Fenster mit dem Symbol, dem Titel und dem Untertitel des Schritts, die beim Scrollen des Schritts an Ort und Stelle bleibt. Die Schritte Standort, Datenträger, Zusammenfassung und Installation haben weiterhin keine.</li>
+          <li xml:lang="pt">Alterado: novo cabeçalho fixo no topo da janela com o ícone, o título e o subtítulo do passo, que fica no sítio enquanto o passo se desloca. Os passos de localização, disco, resumo e instalação continuam sem ele.</li>
+          <li xml:lang="it">Modificato: nuova intestazione fissa in cima alla finestra con l'icona, il titolo e il sottotitolo del passaggio, che resta ferma mentre il passaggio scorre. I passaggi di posizione, disco, riepilogo e installazione continuano a non averla.</li>
+          <li xml:lang="ro">Modificat: antet fix nou în partea de sus a ferestrei, cu pictograma, titlul și subtitlul pasului, care rămâne pe loc când pasul derulează. Pașii de locație, disc, rezumat și instalare nu îl au în continuare.</li>
+          <li xml:lang="ru">Изменено: новая фиксированная шапка вверху окна со значком, названием и подзаголовком шага, которая остаётся на месте при прокрутке шага. У шагов расположения, диска, сводки и установки её по-прежнему нет.</li>
+          <li>Changed: new screenshots.</li>
+          <li xml:lang="es">Cambiado: nuevas capturas de pantalla.</li>
+          <li xml:lang="fr">Modifié : nouvelles captures d'écran.</li>
+          <li xml:lang="de">Geändert: neue Bildschirmfotos.</li>
+          <li xml:lang="pt">Alterado: novas capturas de ecrã.</li>
+          <li xml:lang="it">Modificato: nuovi screenshot.</li>
+          <li xml:lang="ro">Modificat: capturi de ecran noi.</li>
+          <li xml:lang="ru">Изменено: новые снимки экрана.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-6" date="2026-12-08">
       <description>
         <p>The installer completes the progress bar fix and avoids recommended packages during edition package installation.</p>
