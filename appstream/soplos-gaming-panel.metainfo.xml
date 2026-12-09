@@ -99,6 +99,28 @@
     <category>Game</category>
   </categories>
   <releases>
+    <release version="3.0.0-2" date="2026-12-09">
+      <description>
+        <p>Fixes the window showing in pieces in virtual machines with WebKitGTK 2.54.</p>
+        <p xml:lang="es">Corrige la ventana que se veía a trozos en máquinas virtuales con WebKitGTK 2.54.</p>
+        <p xml:lang="fr">Corrige la fenêtre qui s'affichait par morceaux dans les machines virtuelles avec WebKitGTK 2.54.</p>
+        <p xml:lang="pt">Corrige a janela que aparecia aos pedaços em máquinas virtuais com WebKitGTK 2.54.</p>
+        <p xml:lang="de">Behebt das stückweise dargestellte Fenster in virtuellen Maschinen mit WebKitGTK 2.54.</p>
+        <p xml:lang="it">Risolve la finestra mostrata a pezzi nelle macchine virtuali con WebKitGTK 2.54.</p>
+        <p xml:lang="ru">Исправляет окно, которое отображалось кусками в виртуальных машинах с WebKitGTK 2.54.</p>
+        <p xml:lang="ro">Remediază fereastra afișată pe bucăți în mașinile virtuale cu WebKitGTK 2.54.</p>
+        <ul>
+          <li>Fixed: in virtual machines, WebKitGTK 2.54 showed the window in pieces and flickering. The renderer now stays on and uses shared memory instead of the graphics card.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mostraba la ventana a trozos y parpadeando. Ahora el renderizador sigue activo y usa memoria compartida en lugar de la tarjeta gráfica.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 affichait la fenêtre par morceaux en clignotant. Le moteur de rendu reste désormais actif et utilise la mémoire partagée au lieu de la carte graphique.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mostrava a janela aos pedaços e a piscar. Agora o renderizador continua ativo e usa memória partilhada em vez da placa gráfica.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen zeigte WebKitGTK 2.54 das Fenster stückweise und flackernd. Der Renderer bleibt jetzt aktiv und verwendet gemeinsamen Speicher statt der Grafikkarte.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mostrava la finestra a pezzi e con sfarfallio. Ora il renderer resta attivo e usa la memoria condivisa invece della scheda grafica.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 показывал окно кусками и с мерцанием. Теперь отрисовщик остаётся включённым и использует общую память вместо видеокарты.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 afișa fereastra pe bucăți și cu pâlpâiri. Acum motorul de randare rămâne activ și folosește memoria partajată în loc de placa grafică.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-11-27">
       <description>
         <p>The descriptions of the schedulers follow scx 1.1.5: scx_rburst, scx_reevdf, scx_rlocal and scx_rvtime are new and marked as experimental, scx_tickless is experimental now, and scx_rustland and scx_rlfifo are gone.</p>

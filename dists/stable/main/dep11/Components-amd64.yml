@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261209T113530
+Time: 20261209T114654
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -946,6 +946,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-2"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>Fixes the window showing in pieces in virtual machines with WebKitGTK 2.54.</p><ul><li>Fixed: in virtual machines, WebKitGTK 2.54 showed the window in pieces and flickering. The renderer now stays on and uses shared memory instead of the graphics card.</li></ul>"
+      de: "<p>Behebt das stückweise dargestellte Fenster in virtuellen Maschinen mit WebKitGTK 2.54.</p><ul><li>Behoben: In virtuellen Maschinen zeigte WebKitGTK 2.54 das Fenster stückweise und flackernd. Der Renderer bleibt jetzt aktiv und verwendet gemeinsamen Speicher statt der Grafikkarte.</li></ul>"
+      es: "<p>Corrige la ventana que se veía a trozos en máquinas virtuales con WebKitGTK 2.54.</p><ul><li>Corregido: en máquinas virtuales, WebKitGTK 2.54 mostraba la ventana a trozos y parpadeando. Ahora el renderizador sigue activo y usa memoria compartida en lugar de la tarjeta gráfica.</li></ul>"
+      fr: "<p>Corrige la fenêtre qui s'affichait par morceaux dans les machines virtuelles avec WebKitGTK 2.54.</p><ul><li>Corrigé : dans les machines virtuelles, WebKitGTK 2.54 affichait la fenêtre par morceaux en clignotant. Le moteur de rendu reste désormais actif et utilise la mémoire partagée au lieu de la carte graphique.</li></ul>"
+      it: "<p>Risolve la finestra mostrata a pezzi nelle macchine virtuali con WebKitGTK 2.54.</p><ul><li>Risolto: nelle macchine virtuali, WebKitGTK 2.54 mostrava la finestra a pezzi e con sfarfallio. Ora il renderer resta attivo e usa la memoria condivisa invece della scheda grafica.</li></ul>"
+      pt: "<p>Corrige a janela que aparecia aos pedaços em máquinas virtuais com WebKitGTK 2.54.</p><ul><li>Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mostrava a janela aos pedaços e a piscar. Agora o renderizador continua ativo e usa memória partilhada em vez da placa gráfica.</li></ul>"
+      ro: "<p>Remediază fereastra afișată pe bucăți în mașinile virtuale cu WebKitGTK 2.54.</p><ul><li>Corectat: în mașinile virtuale, WebKitGTK 2.54 afișa fereastra pe bucăți și cu pâlpâiri. Acum motorul de randare rămâne activ și folosește memoria partajată în loc de placa grafică.</li></ul>"
+      ru: "<p>Исправляет окно, которое отображалось кусками в виртуальных машинах с WebKitGTK 2.54.</p><ul><li>Исправлено: в виртуальных машинах WebKitGTK 2.54 показывал окно кусками и с мерцанием. Теперь отрисовщик остаётся включённым и использует общую память вместо видеокарты.</li></ul>"
   - version: "3.0.0-1"
     type: stable
     unix-timestamp: 1795737600
