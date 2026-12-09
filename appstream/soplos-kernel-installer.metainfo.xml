@@ -180,6 +180,102 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-3" date="2026-12-09">
+      <description>
+        <p>Added</p>
+        <p xml:lang="es">Añadido</p>
+        <p xml:lang="fr">Ajouté</p>
+        <p xml:lang="pt">Adicionado</p>
+        <p xml:lang="de">Hinzugefügt</p>
+        <p xml:lang="it">Aggiunto</p>
+        <p xml:lang="ru">Добавлено</p>
+        <p xml:lang="ro">Adăugat</p>
+        <ul>
+          <li>Provisional Easy Anti-Cheat tab with interactive setup for GRUB, systemd-boot and Limine using Debian's signed kernel, live 10-point checks, one-shot BootNext reboot and removal.</li>
+          <li xml:lang="es">Pestaña provisional Easy Anti-Cheat con configuración interactiva para GRUB, systemd-boot y Limine usando el kernel firmado de Debian, 10 comprobaciones en vivo, reinicio puntual BootNext y desinstalación.</li>
+          <li xml:lang="fr">Onglet provisoire Easy Anti-Cheat avec configuration interactive pour GRUB, systemd-boot et Limine via le noyau signé Debian, 10 vérifications en direct, redémarrage ponctuel BootNext et suppression.</li>
+          <li xml:lang="pt">Separador provisório Easy Anti-Cheat com configuração interativa para GRUB, systemd-boot e Limine usando o kernel assinado do Debian, 10 verificações em tempo real, reinício pontual BootNext e remoção.</li>
+          <li xml:lang="de">Vorläufiger Tab Easy Anti-Cheat mit interaktiver Einrichtung für GRUB, systemd-boot und Limine mit signiertem Debian-Kernel, 10 Live-Prüfungen, einmaligem BootNext-Neustart und Entfernung.</li>
+          <li xml:lang="it">Scheda provvisoria Easy Anti-Cheat con configurazione interattiva per GRUB, systemd-boot e Limine tramite kernel firmato Debian, 10 verifiche in tempo reale, riavvio singolo BootNext e rimozione.</li>
+          <li xml:lang="ru">Временная вкладка Easy Anti-Cheat с интерактивной настройкой для GRUB, systemd-boot и Limine на базе подписанного ядра Debian, 10 проверками в реальном времени, одноразовой перезагрузкой BootNext и удалением.</li>
+          <li xml:lang="ro">Filă provizorie Easy Anti-Cheat cu configurare interactivă pentru GRUB, systemd-boot și Limine folosind kernelul semnat Debian, 10 verificări live, repornire punctuală BootNext și eliminare.</li>
+
+          <li>Option to revert Limine hardening directly from the Secure Boot page, stripping hashes from limine.conf and restoring clean EFI binaries.</li>
+          <li xml:lang="es">Opción para quitar el refuerzo de Limine directamente desde la página de Secure Boot, limpiando los hashes de limine.conf y restaurando los binarios EFI limpios.</li>
+          <li xml:lang="fr">Option pour retirer le durcissement de Limine directement depuis la page Secure Boot, en nettoyant les hachages de limine.conf et en restaurant les binaires EFI propres.</li>
+          <li xml:lang="pt">Opção para remover o reforço do Limine diretamente na página Secure Boot, limpando os hashes de limine.conf e restaurando os binários EFI limpos.</li>
+          <li xml:lang="de">Option zum Entfernen der Limine-Absicherung direkt auf der Secure-Boot-Seite, inklusive Bereinigung von limine.conf und Wiederherstellung sauberer EFI-Binaries.</li>
+          <li xml:lang="it">Opzione per rimuovere il rafforzamento di Limine direttamente dalla pagina Secure Boot, ripulendo gli hash da limine.conf e ripristinando i binari EFI puliti.</li>
+          <li xml:lang="ru">Возможность отключить защиту Limine прямо со страницы Secure Boot с очисткой хешей в limine.conf и восстановлением чистых EFI-файлов.</li>
+          <li xml:lang="ro">Opțiune de eliminare a protecției Limine direct din pagina Secure Boot, curățând hash-urile din limine.conf și restaurând binarele EFI curate.</li>
+        </ul>
+
+        <p>Fixed</p>
+        <p xml:lang="es">Corregido</p>
+        <p xml:lang="fr">Corrigé</p>
+        <p xml:lang="pt">Corrigido</p>
+        <p xml:lang="de">Behoben</p>
+        <p xml:lang="it">Risolto</p>
+        <p xml:lang="ru">Исправлено</p>
+        <p xml:lang="ro">Corectat</p>
+        <ul>
+          <li>Limine Secure Boot hardening now updates, enrolls and signs every Limine EFI binary on the ESP (including EFI/BOOT/BOOTX64.EFI), checks limine --print-datadir exit status, and parses +/... submenu headers in limine.conf.</li>
+          <li xml:lang="es">El refuerzo de Limine en Secure Boot ahora actualiza, registra y firma todos los binarios EFI de Limine en la ESP (incluido EFI/BOOT/BOOTX64.EFI), comprueba el código de salida de limine --print-datadir y analiza cabeceras de submenú +/... en limine.conf.</li>
+          <li xml:lang="fr">Le durcissement de Limine pour Secure Boot met désormais à jour, enregistre et signe chaque binaire EFI Limine sur l'ESP (y compris EFI/BOOT/BOOTX64.EFI), vérifie le code de retour de limine --print-datadir et analyse les sous-menus +/... dans limine.conf.</li>
+          <li xml:lang="pt">O reforço do Limine no Secure Boot agora atualiza, regista e assina todos os binários EFI do Limine na ESP (incluindo EFI/BOOT/BOOTX64.EFI), verifica o estado de saída de limine --print-datadir e analisa cabeçalhos de submenu +/... em limine.conf.</li>
+          <li xml:lang="de">Die Limine-Absicherung für Secure Boot aktualisiert, registriert und signiert nun jedes Limine-EFI-Binary auf der ESP (einschließlich EFI/BOOT/BOOTX64.EFI), prüft den Exit-Status von limine --print-datadir und parst +/...-Untermenüs in limine.conf.</li>
+          <li xml:lang="it">Il rafforzamento di Limine per Secure Boot ora aggiorna, registra e firma tutti i binari EFI di Limine nella ESP (incluso EFI/BOOT/BOOTX64.EFI), verifica lo stato di uscita di limine --print-datadir e analizza i sottomenu +/... in limine.conf.</li>
+          <li xml:lang="ru">Усиление защиты Limine для Secure Boot теперь обновляет, регистрирует и подписывает все EFI-файлы Limine на ESP (включая EFI/BOOT/BOOTX64.EFI), проверяет код возврата limine --print-datadir и распознаёт подменю +/... в limine.conf.</li>
+          <li xml:lang="ro">Întărirea Limine pentru Secure Boot actualizează, înregistrează și semnează acum toate binarele EFI Limine de pe ESP (inclusiv EFI/BOOT/BOOTX64.EFI), verifică codul de ieșire al limine --print-datadir și analizează submeniurile +/... din limine.conf.</li>
+
+          <li>sign_boot_files skips Limine binaries when hardening is active and refreshes Limine at the end so BLAKE2b hashes stay in sync after signing kernels; remove_installed_kernel also refreshes Limine when hardening is enabled.</li>
+          <li xml:lang="es">sign_boot_files omite los binarios de Limine cuando el refuerzo está activo y refresca Limine al final para que los hashes BLAKE2b sigan sincronizados tras firmar kernels; remove_installed_kernel también refresca Limine con el refuerzo activo.</li>
+          <li xml:lang="fr">sign_boot_files ignore les binaires Limine lorsque le durcissement est actif et actualise Limine à la fin afin que les hachages BLAKE2b restent synchronisés après la signature des noyaux ; remove_installed_kernel actualise aussi Limine.</li>
+          <li xml:lang="pt">sign_boot_files ignora os binários do Limine quando o reforço está ativo e atualiza o Limine no final para manter os hashes BLAKE2b sincronizados após assinar kernels; remove_installed_kernel também atualiza o Limine.</li>
+          <li xml:lang="de">sign_boot_files überspringt Limine-Binaries bei aktiver Absicherung und aktualisiert Limine am Ende, damit BLAKE2b-Hashes nach dem Signieren von Kerneln synchron bleiben; remove_installed_kernel aktualisiert Limine ebenfalls.</li>
+          <li xml:lang="it">sign_boot_files salta i binari Limine quando il rafforzamento è attivo e aggiorna Limine alla fine affinché gli hash BLAKE2b restino sincronizzati dopo la firma dei kernel; remove_installed_kernel aggiorna anche Limine.</li>
+          <li xml:lang="ru">sign_boot_files пропускает файлы Limine при активной защите и обновляет Limine в конце, чтобы хеши BLAKE2b оставались актуальными после подписи ядер; remove_installed_kernel также обновляет Limine.</li>
+          <li xml:lang="ro">sign_boot_files omite binarele Limine când protecția este activă și reîmprospătează Limine la final pentru ca hash-urile BLAKE2b să rămână sincronizate după semnarea kernelurilor; remove_installed_kernel reîmprospătează și el Limine.</li>
+
+          <li>Adapted step 3 of the Secure Boot guide for bootloaders without shim (Limine and direct systemd-boot) to export the certificate for firmware db enrollment instead of mokutil --import, and hid the redundant generic sign button when Limine handles signing.</li>
+          <li xml:lang="es">Adaptado el paso 3 del asistente de Secure Boot para cargadores sin shim (Limine y systemd-boot directo) para exportar el certificado a la base db del firmware en lugar de mokutil --import, y ocultado el botón genérico redundante cuando Limine gestiona la firma.</li>
+          <li xml:lang="fr">Adaptation de l'étape 3 de l'assistant Secure Boot pour les chargeurs sans shim (Limine et systemd-boot direct) afin d'exporter le certificat vers la base db du firmware au lieu de mokutil --import, et masquage du bouton générique redondant avec Limine.</li>
+          <li xml:lang="pt">Adaptado o passo 3 do assistente de Secure Boot para gestores de arranque sem shim (Limine e systemd-boot direto) para exportar o certificado para a base db do firmware em vez de mokutil --import, e ocultado o botão genérico redundante com o Limine.</li>
+          <li xml:lang="de">Schritt 3 des Secure-Boot-Assistenten für Bootloader ohne shim (Limine und direktes systemd-boot) angepasst, um das Zertifikat für die Firmware-db statt mokutil --import zu exportieren, und redundante Schaltfläche bei Limine ausgeblendet.</li>
+          <li xml:lang="it">Adattato il passaggio 3 della guida Secure Boot per i bootloader senza shim (Limine e systemd-boot diretto) per esportare il certificato nel database db del firmware invece di mokutil --import, e nascosto il pulsante generico ridondante con Limine.</li>
+          <li xml:lang="ru">Шаг 3 мастера Secure Boot адаптирован для загрузчиков без shim (Limine и прямой systemd-boot): экспорт сертификата для базы db прошивки вместо mokutil --import, а лишняя общая кнопка подписи скрыта для Limine.</li>
+          <li xml:lang="ro">Pasul 3 al ghidului Secure Boot a fost adaptat pentru încărcătoarele fără shim (Limine și systemd-boot direct) pentru a exporta certificatul în baza db a firmware-ului în loc de mokutil --import, iar butonul generic redundant este ascuns pentru Limine.</li>
+
+          <li>Fixed Ctrl+Shift+Tab tab switching on X11/WebKitGTK (ISO_Left_Tab and capture phase).</li>
+          <li xml:lang="es">Corregido el cambio de pestaña con Ctrl+Shift+Tab en X11/WebKitGTK (ISO_Left_Tab y fase de captura).</li>
+          <li xml:lang="fr">Correction du changement d'onglet avec Ctrl+Shift+Tab sous X11/WebKitGTK (ISO_Left_Tab et phase de capture).</li>
+          <li xml:lang="pt">Corrigida a mudança de separador com Ctrl+Shift+Tab em X11/WebKitGTK (ISO_Left_Tab e fase de captura).</li>
+          <li xml:lang="de">Tab-Wechsel mit Ctrl+Shift+Tab unter X11/WebKitGTK behoben (ISO_Left_Tab und Capture-Phase).</li>
+          <li xml:lang="it">Corretto il cambio scheda con Ctrl+Shift+Tab su X11/WebKitGTK (ISO_Left_Tab e fase di cattura).</li>
+          <li xml:lang="ru">Исправлено переключение вкладок по Ctrl+Shift+Tab в X11/WebKitGTK (ISO_Left_Tab и фаза захвата).</li>
+          <li xml:lang="ro">Corectată schimbarea filelor cu Ctrl+Shift+Tab pe X11/WebKitGTK (ISO_Left_Tab și faza de captură).</li>
+        </ul>
+
+        <p>Changed</p>
+        <p xml:lang="es">Cambiado</p>
+        <p xml:lang="fr">Modifié</p>
+        <p xml:lang="pt">Alterado</p>
+        <p xml:lang="de">Geändert</p>
+        <p xml:lang="it">Modificato</p>
+        <p xml:lang="ru">Изменено</p>
+        <p xml:lang="ro">Modificat</p>
+        <ul>
+          <li>Redesigned the top Hero banner as a fixed header matching Soplos ISO Builder 3.0, and added desktop environment and display protocol detection to the sidebar footer.</li>
+          <li xml:lang="es">Rediseñado el banner Hero superior como cabecera fija al estilo de Soplos ISO Builder 3.0, y añadido el indicador de entorno de escritorio y protocolo gráfico en el pie de la barra lateral.</li>
+          <li xml:lang="fr">Refonte de la bannière Hero supérieure en en-tête fixe dans le style de Soplos ISO Builder 3.0, et ajout de l'indicateur d'environnement de bureau et de protocole d'affichage dans le pied de la barre latérale.</li>
+          <li xml:lang="pt">Redesenho do banner Hero superior como cabeçalho fixo no estilo do Soplos ISO Builder 3.0, e adicionado o indicador do ambiente de trabalho e protocolo gráfico no rodapé da barra lateral.</li>
+          <li xml:lang="de">Das obere Hero-Banner als fixierte Kopfzeile im Stil von Soplos ISO Builder 3.0 neu gestaltet und Desktop-Umgebung sowie Anzeigeprotokoll in der Fußzeile der Seitenleiste ergänzt.</li>
+          <li xml:lang="it">Ridisegnato il banner Hero superiore come intestazione fissa nello stile di Soplos ISO Builder 3.0 e aggiunto l'indicatore dell'ambiente desktop e del protocollo grafico nel piè di pagina della barra laterale.</li>
+          <li xml:lang="ru">Верхний баннер Hero переработан в фиксированную шапку в стиле Soplos ISO Builder 3.0, а в нижнюю часть боковой панели добавлено отображение окружения рабочего стола и протокола вывода.</li>
+          <li xml:lang="ro">Bannerul Hero superior a fost reproiectat ca antet fix în stilul Soplos ISO Builder 3.0, iar în subsolul barei laterale a fost adăugat indicatorul pentru mediul desktop și protocolul grafic.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-2" date="2026-12-02">
       <description>
         <p>The Secure Boot page now recognises the bootloader entry the computer started from, also when efibootmgr writes its path after the partition, and no longer warns that shim is missing in the EFI/BOOT folder, where it is named BOOTX64.EFI.</p>
