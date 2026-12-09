@@ -180,6 +180,36 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-4" date="2026-12-09">
+      <description>
+        <p>On virtual machines, this release keeps WebKitGTK 2.54 rendering active and uses shared memory instead of disabling DMA-BUF, avoiding blank or partially painted windows. Application metadata and screenshots have been refreshed.</p>
+        <p xml:lang="es">En máquinas virtuales, esta versión mantiene activo el renderizado de WebKitGTK 2.54 y usa memoria compartida en lugar de desactivar DMA-BUF, evitando ventanas vacías o dibujadas a medias. Los metadatos y las capturas se han actualizado.</p>
+        <p xml:lang="fr">Dans les machines virtuelles, cette version garde le rendu WebKitGTK 2.54 actif et utilise la mémoire partagée au lieu de désactiver DMA-BUF, évitant les fenêtres vides ou incomplètes. Les métadonnées et captures d'écran ont été actualisées.</p>
+        <p xml:lang="pt">Em máquinas virtuais, esta versão mantém ativo o renderizador do WebKitGTK 2.54 e usa memória partilhada em vez de desativar DMA-BUF, evitando janelas vazias ou parcialmente pintadas. Os metadados e as capturas foram atualizados.</p>
+        <p xml:lang="de">In virtuellen Maschinen hält diese Version das Rendering von WebKitGTK 2.54 aktiv und verwendet gemeinsamen Speicher statt DMA-BUF zu deaktivieren. Metadaten und Screenshots wurden aktualisiert.</p>
+        <p xml:lang="it">Nelle macchine virtuali, questa versione mantiene attivo il rendering WebKitGTK 2.54 e usa memoria condivisa invece di disattivare DMA-BUF. Metadati e screenshot sono stati aggiornati.</p>
+        <p xml:lang="ro">În mașinile virtuale, această versiune păstrează randarea WebKitGTK 2.54 activă și folosește memorie partajată în loc să dezactiveze DMA-BUF. Metadatele și capturile au fost actualizate.</p>
+        <p xml:lang="ru">В виртуальных машинах эта версия оставляет отрисовку WebKitGTK 2.54 активной и использует общую память вместо отключения DMA-BUF. Метаданные и снимки экрана обновлены.</p>
+        <ul>
+          <li>Fixed: virtual machines keep WebKitGTK rendering active and use shared-memory DMA-BUF with WebKitGTK 2.54.</li>
+          <li xml:lang="es">Corregido: las máquinas virtuales mantienen activo el renderizado de WebKitGTK y usan DMA-BUF con memoria compartida con WebKitGTK 2.54.</li>
+          <li xml:lang="fr">Corrigé : les machines virtuelles gardent le rendu WebKitGTK actif et utilisent DMA-BUF en mémoire partagée avec WebKitGTK 2.54.</li>
+          <li xml:lang="pt">Corrigido: as máquinas virtuais mantêm o renderizador WebKitGTK ativo e usam DMA-BUF em memória partilhada com WebKitGTK 2.54.</li>
+          <li xml:lang="de">Behoben: Virtuelle Maschinen halten das WebKitGTK-Rendering aktiv und verwenden DMA-BUF mit gemeinsamem Speicher unter WebKitGTK 2.54.</li>
+          <li xml:lang="it">Risolto: le macchine virtuali mantengono attivo il rendering WebKitGTK e usano DMA-BUF in memoria condivisa con WebKitGTK 2.54.</li>
+          <li xml:lang="ro">Corectat: mașinile virtuale păstrează randarea WebKitGTK activă și folosesc DMA-BUF în memorie partajată cu WebKitGTK 2.54.</li>
+          <li xml:lang="ru">Исправлено: виртуальные машины оставляют отрисовку WebKitGTK активной и используют DMA-BUF с общей памятью для WebKitGTK 2.54.</li>
+          <li>Changed: application metadata and screenshots have been refreshed.</li>
+          <li xml:lang="es">Cambiado: los metadatos y las capturas de pantalla se han actualizado.</li>
+          <li xml:lang="fr">Modifié : les métadonnées et les captures d'écran ont été actualisées.</li>
+          <li xml:lang="pt">Alterado: os metadados e as capturas de ecrã foram atualizados.</li>
+          <li xml:lang="de">Geändert: Metadaten und Screenshots wurden aktualisiert.</li>
+          <li xml:lang="it">Modificato: metadati e screenshot sono stati aggiornati.</li>
+          <li xml:lang="ro">Modificat: metadatele și capturile de ecran au fost actualizate.</li>
+          <li xml:lang="ru">Изменено: метаданные и снимки экрана обновлены.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-3" date="2026-12-09">
       <description>
         <p>This release adds provisional Easy Anti-Cheat setup and Limine hardening controls, improves Secure Boot handling, fixes Limine signing and tab switching, and refreshes the interface.</p>
