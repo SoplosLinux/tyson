@@ -149,6 +149,7 @@ usr/bin/soplos-appimage-manager	    utils/soplos-appimage-manager
 usr/bin/soplos-debug	    admin/soplos-debug
 usr/bin/soplos-gaming-panel	    utils/soplos-gaming-panel
 usr/bin/soplos-grub-editor	    admin/soplos-grub-editor
+usr/bin/soplos-kernel-installer	    utils/soplos-kernel-installer
 usr/bin/soplos-layout-switcher	    gnome/soplos-layout-switcher
 usr/bin/soplos-layout-switcher-cli	    gnome/soplos-layout-switcher
 usr/bin/soplos-linux-installer	    admin/soplos-linux-installer
@@ -170,6 +171,8 @@ usr/lib/kuteditor/kuteditor	    sound/kuteditor
 usr/lib/kuteditor/libdeepfilter.so.0.5	    sound/kuteditor
 usr/lib/limine-soplos/common.sh	    admin/limine-soplos
 usr/lib/linux-boot-probes/mounted/40grub2	    admin/btrfs-os-prober
+usr/lib/soplos-kernel-installer/00-soplos-nvidia-patches	    utils/soplos-kernel-installer
+usr/lib/soplos-kernel-installer/soplos-eac.sh	    utils/soplos-kernel-installer
 usr/lib/soplos-linux-installer/resources/vbox/VBoxLinuxAdditions.run	    admin/soplos-linux-installer
 usr/lib/soplos-look-manager/soplos-look-manager-style-preview	    utils/soplos-look-manager
 usr/lib/soplos-vmware-modules/build-modules.sh	    misc/soplos-vmware-modules
@@ -224,6 +227,7 @@ usr/share/applications/soplos-appimage-manager.desktop	    utils/soplos-appimage
 usr/share/applications/soplos-debug.desktop	    admin/soplos-debug
 usr/share/applications/soplos-gaming-panel.desktop	    utils/soplos-gaming-panel
 usr/share/applications/soplos-grub-editor.desktop	    admin/soplos-grub-editor
+usr/share/applications/soplos-kernel-installer.desktop	    utils/soplos-kernel-installer
 usr/share/applications/soplos-layout-switcher.desktop	    gnome/soplos-layout-switcher
 usr/share/applications/soplos-linux-installer.desktop	    admin/soplos-linux-installer
 usr/share/applications/soplos-look-manager.desktop	    utils/soplos-look-manager
@@ -324,6 +328,8 @@ usr/share/doc/soplos-grub-editor/screenshots/screenshot07.png	    admin/soplos-g
 usr/share/doc/soplos-icons/README.md.gz	    x11/soplos-icons
 usr/share/doc/soplos-icons/changelog.gz	    x11/soplos-icons
 usr/share/doc/soplos-icons/copyright	    x11/soplos-icons
+usr/share/doc/soplos-kernel-installer/changelog.gz	    utils/soplos-kernel-installer
+usr/share/doc/soplos-kernel-installer/copyright	    utils/soplos-kernel-installer
 usr/share/doc/soplos-layout-switcher/changelog.gz	    gnome/soplos-layout-switcher
 usr/share/doc/soplos-layout-switcher/copyright	    gnome/soplos-layout-switcher
 usr/share/doc/soplos-layout-switcher/screenshots/screenshot01.png	    gnome/soplos-layout-switcher
@@ -6800,6 +6806,7 @@ usr/share/icons/hicolor/128x128/apps/org.telegram.desktop.png	    net/telegram-d
 usr/share/icons/hicolor/128x128/apps/soplos-appimage-manager.png	    utils/soplos-appimage-manager
 usr/share/icons/hicolor/128x128/apps/soplos-gaming-panel.png	    utils/soplos-gaming-panel
 usr/share/icons/hicolor/128x128/apps/soplos-grub-editor.png	    admin/soplos-grub-editor
+usr/share/icons/hicolor/128x128/apps/soplos-kernel-installer.png	    utils/soplos-kernel-installer
 usr/share/icons/hicolor/128x128/apps/soplos-layout-switcher.png	    gnome/soplos-layout-switcher
 usr/share/icons/hicolor/128x128/apps/soplos-linux-installer.png	    admin/soplos-linux-installer
 usr/share/icons/hicolor/128x128/apps/soplos-look-manager.png	    utils/soplos-look-manager
@@ -6825,6 +6832,7 @@ usr/share/icons/hicolor/256x256@2/apps/com.mitchellh.ghostty.png	    utils/ghost
 usr/share/icons/hicolor/256x256@2/apps/soplos-appimage-manager.png	    utils/soplos-appimage-manager
 usr/share/icons/hicolor/256x256@2/apps/soplos-gaming-panel.png	    utils/soplos-gaming-panel
 usr/share/icons/hicolor/256x256@2/apps/soplos-grub-editor.png	    admin/soplos-grub-editor
+usr/share/icons/hicolor/256x256@2/apps/soplos-kernel-installer.png	    utils/soplos-kernel-installer
 usr/share/icons/hicolor/256x256@2/apps/soplos-layout-switcher.png	    gnome/soplos-layout-switcher
 usr/share/icons/hicolor/256x256@2/apps/soplos-linux-installer.png	    admin/soplos-linux-installer
 usr/share/icons/hicolor/256x256@2/apps/soplos-look-manager.png	    utils/soplos-look-manager
@@ -6842,6 +6850,7 @@ usr/share/icons/hicolor/32x32/apps/org.telegram.desktop.png	    net/telegram-des
 usr/share/icons/hicolor/32x32/apps/soplos-appimage-manager.png	    utils/soplos-appimage-manager
 usr/share/icons/hicolor/32x32/apps/soplos-gaming-panel.png	    utils/soplos-gaming-panel
 usr/share/icons/hicolor/32x32/apps/soplos-grub-editor.png	    admin/soplos-grub-editor
+usr/share/icons/hicolor/32x32/apps/soplos-kernel-installer.png	    utils/soplos-kernel-installer
 usr/share/icons/hicolor/32x32/apps/soplos-layout-switcher.png	    gnome/soplos-layout-switcher
 usr/share/icons/hicolor/32x32/apps/soplos-linux-installer.png	    admin/soplos-linux-installer
 usr/share/icons/hicolor/32x32/apps/soplos-look-manager.png	    utils/soplos-look-manager
@@ -6860,6 +6869,7 @@ usr/share/icons/hicolor/512x512/apps/com.mitchellh.ghostty.png	    utils/ghostty
 usr/share/icons/hicolor/512x512/apps/org.telegram.desktop.png	    net/telegram-desktop
 usr/share/icons/hicolor/512x512/apps/soplos-appimage-manager.png	    utils/soplos-appimage-manager
 usr/share/icons/hicolor/512x512/apps/soplos-grub-editor.png	    admin/soplos-grub-editor
+usr/share/icons/hicolor/512x512/apps/soplos-kernel-installer.png	    utils/soplos-kernel-installer
 usr/share/icons/hicolor/512x512/apps/soplos-layout-switcher.png	    gnome/soplos-layout-switcher
 usr/share/icons/hicolor/512x512/apps/soplos-linux-installer.png	    admin/soplos-linux-installer
 usr/share/icons/hicolor/512x512/apps/soplos-look-manager.png	    utils/soplos-look-manager
@@ -98277,6 +98287,7 @@ usr/share/man/man1/limine.1.gz	    admin/limine
 usr/share/man/man1/soplos-appimage-manager.1.gz	    utils/soplos-appimage-manager
 usr/share/man/man1/soplos-gaming-panel.1.gz	    utils/soplos-gaming-panel
 usr/share/man/man1/soplos-grub-editor.1.gz	    admin/soplos-grub-editor
+usr/share/man/man1/soplos-kernel-installer.1.gz	    utils/soplos-kernel-installer
 usr/share/man/man1/soplos-layout-switcher.1.gz	    gnome/soplos-layout-switcher
 usr/share/man/man1/soplos-look-manager.1.gz	    utils/soplos-look-manager
 usr/share/man/man1/soplos-plymouth-manager.1.gz	    admin/soplos-plymouth-manager
@@ -98296,6 +98307,7 @@ usr/share/metainfo/io.github.ernestoacostame.kuteditor.metainfo.xml	    sound/ku
 usr/share/metainfo/org.soplos.appimagemanager.metainfo.xml	    utils/soplos-appimage-manager
 usr/share/metainfo/org.soplos.gamingpanel.metainfo.xml	    utils/soplos-gaming-panel
 usr/share/metainfo/org.soplos.grubeditor.metainfo.xml	    admin/soplos-grub-editor
+usr/share/metainfo/org.soplos.kernelinstaller.metainfo.xml	    utils/soplos-kernel-installer
 usr/share/metainfo/org.soplos.layoutswitcher.metainfo.xml	    gnome/soplos-layout-switcher
 usr/share/metainfo/org.soplos.linuxinstaller.metainfo.xml	    admin/soplos-linux-installer
 usr/share/metainfo/org.soplos.lookmanager.metainfo.xml	    utils/soplos-look-manager
@@ -98938,6 +98950,7 @@ usr/share/polkit-1/actions/org.kde.kcontrol.kcmplasmalogin.policy	    kde/plasma
 usr/share/polkit-1/actions/org.scx.Loader.policy	    admin/scx-loader
 usr/share/polkit-1/actions/org.soplos.gamingpanel.policy	    utils/soplos-gaming-panel
 usr/share/polkit-1/actions/org.soplos.grubeditor.policy	    admin/soplos-grub-editor
+usr/share/polkit-1/actions/org.soplos.kernelinstaller.policy	    utils/soplos-kernel-installer
 usr/share/polkit-1/actions/org.soplos.layoutswitcher.policy	    gnome/soplos-layout-switcher
 usr/share/polkit-1/actions/org.soplos.lookmanager.policy	    utils/soplos-look-manager
 usr/share/polkit-1/actions/org.soplos.plymouthmanager.policy	    admin/soplos-plymouth-manager
