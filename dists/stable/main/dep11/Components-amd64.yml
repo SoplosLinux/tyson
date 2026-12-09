@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261209T091133
+Time: 20261209T092039
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3249,6 +3249,294 @@ Releases:
     unix-timestamp: 1792022400
     description:
       C: "<p>The Diagnosis page was rebuilt from scratch: it starts from what systemd and the package system report, not from the text of the log.</p><ul><li>Diagnosis says the system is working when no service has failed and no package is half-installed or has broken dependencies</li><li>Errors in the log with nothing wrong behind them are only counted, in a folded block</li><li>What is broken is explained with data measured on the computer: unit state, whether the program it starts exists, and whether the package that owns it is damaged</li><li>Repairs use Debian's own tools: reinstall a package, finish configuring packages, fix broken dependencies, restart or disable a unit</li><li>Messages Debian's logcheck lists as normal are recognized when logcheck-database is installed</li></ul>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.thememanager"
+Package: "soplos-theme-manager"
+Name:
+  C: "Soplos Theme Manager"
+  de: "Soplos Theme-Manager"
+  es: "Gestor de Temas Soplos"
+  fr: "Gestionnaire de Thèmes Soplos"
+  it: "Gestore Temi Soplos"
+  pt: "Gerenciador de Temas Soplos"
+  ro: "Manager de Teme Soplos"
+  ru: "Менеджер Тем Soplos"
+Summary:
+  C: "Desktop theme manager for Soplos Linux Tyron (Xfce)"
+  de: "Desktop-Theme-Manager für Soplos Linux Tyron (Xfce)"
+  es: "Gestor de temas de escritorio para Soplos Linux Tyron (Xfce)"
+  fr: "Gestionnaire de thèmes de bureau pour Soplos Linux Tyron (Xfce)"
+  it: "Gestore dei temi del desktop per Soplos Linux Tyron (Xfce)"
+  pt: "Gerenciador de temas de área de trabalho para Soplos Linux Tyron (Xfce)"
+  ro: "Manager de teme desktop pentru Soplos Linux Tyron (Xfce)"
+  ru: "Менеджер тем рабочего стола для Soplos Linux Tyron (Xfce)"
+Description:
+  C: "<p>Soplos Theme Manager manages the look of Soplos Linux Tyron (Xfce): complete desktop themes with their GTK theme, icons, cursor, fonts, window borders, wallpaper and panel, which can be saved, applied, exported and imported as .sth files. It also has a wallpaper browser, cards for the installed GTK themes, icon themes and cursor themes that apply with a click, an editor for the Xfce panels and for the dock, and the settings of the login screen.</p>"
+  de: "<p>Der Soplos Theme-Manager verwaltet das Erscheinungsbild von Soplos Linux Tyron (Xfce): vollständige Desktop-Themes mit GTK-Theme, Symbolen, Cursor, Schriften, Fensterrändern, Hintergrundbild und Panel, die als .sth-Dateien gespeichert, angewendet, exportiert und importiert werden können. Außerdem gibt es einen Hintergrundbild-Browser, Karten für die installierten GTK-, Symbol- und Cursor-Themes, die per Klick angewendet werden, einen Editor für die Xfce-Panels und das Dock sowie die Einstellungen des Anmeldebildschirms.</p>"
+  es: "<p>El Gestor de Temas Soplos gestiona el aspecto de Soplos Linux Tyron (Xfce): temas de escritorio completos con su tema GTK, iconos, cursor, fuentes, bordes de ventana, fondo de pantalla y panel, que se pueden guardar, aplicar, exportar e importar como archivos .sth. También tiene un explorador de fondos, tarjetas para los temas GTK, de iconos y de cursores instalados que se aplican con un clic, un editor de los paneles de Xfce y del dock, y los ajustes de la pantalla de inicio de sesión.</p>"
+  fr: "<p>Le Gestionnaire de Thèmes Soplos gère l'apparence de Soplos Linux Tyron (Xfce) : des thèmes de bureau complets avec leur thème GTK, leurs icônes, leur curseur, leurs polices, les bordures de fenêtre, le fond d'écran et le panneau, qui peuvent être enregistrés, appliqués, exportés et importés sous forme de fichiers .sth. Il comprend aussi un navigateur de fonds d'écran, des cartes pour les thèmes GTK, d'icônes et de curseurs installés qui s'appliquent d'un clic, un éditeur des panneaux Xfce et du dock, et les réglages de l'écran de connexion.</p>"
+  it: "<p>Il Gestore Temi Soplos gestisce l'aspetto di Soplos Linux Tyron (Xfce): temi del desktop completi con il loro tema GTK, icone, cursore, font, bordi delle finestre, sfondo e pannello, che si possono salvare, applicare, esportare e importare come file .sth. Ha anche un browser di sfondi, schede per i temi GTK, di icone e di cursori installati che si applicano con un clic, un editor dei pannelli di Xfce e del dock, e le impostazioni della schermata di accesso.</p>"
+  pt: "<p>O Gerenciador de Temas Soplos gerencia a aparência do Soplos Linux Tyron (Xfce): temas de área de trabalho completos com o seu tema GTK, ícones, cursor, fontes, bordas de janela, papel de parede e painel, que podem ser guardados, aplicados, exportados e importados como ficheiros .sth. Também tem um navegador de papéis de parede, cartões para os temas GTK, de ícones e de cursores instalados que se aplicam com um clique, um editor dos painéis do Xfce e do dock, e as definições do ecrã de início de sessão.</p>"
+  ro: "<p>Managerul de Teme Soplos gestionează aspectul Soplos Linux Tyron (Xfce): teme desktop complete cu tema GTK, pictogramele, cursorul, fonturile, marginile ferestrelor, fundalul și panoul, care se pot salva, aplica, exporta și importa ca fișiere .sth. Are și un browser de fundaluri, carduri pentru temele GTK, de pictograme și de cursor instalate, care se aplică cu un clic, un editor pentru panourile Xfce și pentru dock, și setările ecranului de autentificare.</p>"
+  ru: "<p>Менеджер тем Soplos управляет внешним видом Soplos Linux Tyron (Xfce): полные темы рабочего стола с темой GTK, значками, курсором, шрифтами, рамками окон, обоями и панелью, которые можно сохранять, применять, экспортировать и импортировать в виде файлов .sth. Также есть обозреватель обоев, карточки установленных тем GTK, значков и курсоров, которые применяются щелчком, редактор панелей Xfce и дока, а также настройки экрана входа.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+  bugtracker: "https://github.com/SoplosLinux/soplos-theme-manager-3.0/issues"
+  help: "https://soplos.org/wiki/applications/soplos-theme-manager/"
+  donation: "https://soplos.org/community/donate/"
+  contact: "https://soplos.org/wiki/contact/"
+Categories:
+  - "System"
+  - "Settings"
+  - "DesktopSettings"
+  - "Utility"
+Keywords:
+  C:
+    - "theme"
+    - "themes"
+    - "xfce"
+    - "desktop"
+    - "wallpaper"
+    - "customize"
+    - "soplos"
+  de:
+    - "Thema"
+    - "Desktop"
+    - "Hintergrundbild"
+    - "anpassen"
+  es:
+    - "tema"
+    - "temas"
+    - "escritorio"
+    - "fondo"
+    - "personalizar"
+  fr:
+    - "thème"
+    - "bureau"
+    - "fond d'écran"
+    - "personnaliser"
+  it:
+    - "tema"
+    - "desktop"
+    - "sfondo"
+    - "personalizzare"
+  pt:
+    - "tema"
+    - "área de trabalho"
+    - "papel de parede"
+    - "personalizar"
+  ro:
+    - "temă"
+    - "desktop"
+    - "fundal"
+    - "personalizare"
+  ru:
+    - "тема"
+    - "рабочий стол"
+    - "обои"
+    - "настройка"
+Icon:
+  cached:
+    - name: "soplos-theme-manager.png"
+      width: 48
+      height: 48
+    - name: "soplos-theme-manager.png"
+      width: 64
+      height: 64
+    - name: "soplos-theme-manager.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-theme-manager/icons/48x48/soplos-theme-manager.png"
+      width: 48
+      height: 48
+    - url: "soplos-theme-manager/icons/64x64/soplos-theme-manager.png"
+      width: 64
+      height: 64
+    - url: "soplos-theme-manager/icons/128x128/soplos-theme-manager.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-theme-manager.desktop"
+Provides:
+  binaries:
+    - "soplos-theme-manager"
+Screenshots:
+  - default: true
+    caption:
+      C: "Themes: the complete desktop themes you have saved"
+      de: "Themes: die vollständigen Desktop-Themes, die du gespeichert hast"
+      es: "Temas: los temas de escritorio completos que has guardado"
+      fr: "Thèmes : les thèmes de bureau complets que vous avez enregistrés"
+      it: "Temi: i temi del desktop completi che hai salvato"
+      pt: "Temas: os temas de área de trabalho completos que você guardou"
+      ro: "Teme: temele desktop complete pe care le-ați salvat"
+      ru: "Темы: полные темы рабочего стола, которые вы сохранили"
+    source-image:
+      url: "soplos-theme-manager/screenshots/screenshot01.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Wallpapers: the wallpapers of a folder, set as the wallpaper of every screen"
+      de: "Hintergrundbilder: die Bilder eines Ordners, als Hintergrund auf jedem Bildschirm gesetzt"
+      es: "Fondos: los fondos de una carpeta, aplicados como fondo en todas las pantallas"
+      fr: "Fonds d'écran : les images d'un dossier, définies comme fond d'écran sur chaque écran"
+      it: "Sfondi: le immagini di una cartella, impostate come sfondo su ogni schermo"
+      pt: "Papéis de parede: as imagens de uma pasta, definidas como fundo em todos os ecrãs"
+      ro: "Fundaluri: imaginile dintr-un dosar, setate ca fundal pe fiecare ecran"
+      ru: "Обои: изображения из папки, устанавливаемые фоном на все экраны"
+    source-image:
+      url: "soplos-theme-manager/screenshots/screenshot02.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "GTK Themes: the installed themes drawn with their colors, applied with a click"
+      de: "GTK-Themes: die installierten Themes mit ihren Farben dargestellt, per Klick angewendet"
+      es: "Temas GTK: los temas instalados dibujados con sus colores, aplicados con un clic"
+      fr: "Thèmes GTK : les thèmes installés dessinés avec leurs couleurs, appliqués d'un clic"
+      it: "Temi GTK: i temi installati disegnati con i loro colori, applicati con un clic"
+      pt: "Temas GTK: os temas instalados desenhados com as suas cores, aplicados com um clique"
+      ro: "Teme GTK: temele instalate desenate cu culorile lor, aplicate cu un clic"
+      ru: "Темы GTK: установленные темы, показанные с их цветами, применяются в один клик"
+    source-image:
+      url: "soplos-theme-manager/screenshots/screenshot03.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Icons: the installed icon themes, each with six of its icons"
+      de: "Symbole: die installierten Symbol-Themes, jeweils mit sechs ihrer Symbole"
+      es: "Iconos: los temas de iconos instalados, cada uno con seis de sus iconos"
+      fr: "Icônes : les thèmes d'icônes installés, chacun avec six de ses icônes"
+      it: "Icone: i temi di icone installati, ciascuno con sei delle sue icone"
+      pt: "Ícones: os temas de ícones instalados, cada um com seis dos seus ícones"
+      ro: "Pictograme: temele de pictograme instalate, fiecare cu șase dintre pictogramele sale"
+      ru: "Значки: установленные темы значков, каждая с шестью своими значками"
+    source-image:
+      url: "soplos-theme-manager/screenshots/screenshot04.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Cursors: the installed cursor themes, each with four of its cursors"
+      de: "Cursor: die installierten Cursor-Themes, jeweils mit vier ihrer Cursor"
+      es: "Cursores: los temas de cursores instalados, cada uno con cuatro de sus cursores"
+      fr: "Curseurs : les thèmes de curseurs installés, chacun avec quatre de ses curseurs"
+      it: "Cursori: i temi di cursori installati, ciascuno con quattro dei suoi cursori"
+      pt: "Cursores: os temas de cursores instalados, cada um com quatro dos seus cursores"
+      ro: "Cursoare: temele de cursoare instalate, fiecare cu patru dintre cursoarele sale"
+      ru: "Курсоры: установленные темы курсоров, каждая с четырьмя своими курсорами"
+    source-image:
+      url: "soplos-theme-manager/screenshots/screenshot05.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Panel: the position, appearance and behavior of the Xfce panels"
+      de: "Panel: Position, Erscheinungsbild und Verhalten der Xfce-Panels"
+      es: "Panel: la posición, apariencia y comportamiento de los paneles de Xfce"
+      fr: "Panneau : la position, l'apparence et le comportement des panneaux Xfce"
+      it: "Pannello: la posizione, l'aspetto e il comportamento dei pannelli di Xfce"
+      pt: "Painel: a posição, aparência e comportamento dos painéis do Xfce"
+      ro: "Panou: poziția, aspectul și comportamentul panourilor Xfce"
+      ru: "Панель: расположение, внешний вид и поведение панелей Xfce"
+    source-image:
+      url: "soplos-theme-manager/screenshots/screenshot06.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Panel Plugins: the active and available plugins of each Xfce panel"
+      de: "Panel-Plugins: die aktiven und verfügbaren Plugins jedes Xfce-Panels"
+      es: "Complementos del panel: los complementos activos y disponibles de cada panel de Xfce"
+      fr: "Greffons du panneau : les greffons actifs et disponibles de chaque panneau Xfce"
+      it: "Plugin del pannello: i plugin attivi e disponibili di ciascun pannello di Xfce"
+      pt: "Plugins do painel: os plugins ativos e disponíveis de cada painel do Xfce"
+      ro: "Pluginuri de panou: pluginurile active și disponibile ale fiecărui panou Xfce"
+      ru: "Модули панели: активные и доступные модули каждой панели Xfce"
+    source-image:
+      url: "soplos-theme-manager/screenshots/screenshot07.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Dock: the applications are dragged into the strip of the dock"
+      de: "Dock: die Anwendungen werden in die Leiste des Docks gezogen"
+      es: "Dock: las aplicaciones se arrastran a la barra del dock"
+      fr: "Dock : les applications sont glissées dans la barre du dock"
+      it: "Dock: le applicazioni vengono trascinate nella barra del dock"
+      pt: "Dock: as aplicações são arrastadas para a barra do dock"
+      ro: "Dock: aplicațiile sunt trase în bara dock-ului"
+      ru: "Док: приложения перетаскиваются в полосу дока"
+    source-image:
+      url: "soplos-theme-manager/screenshots/screenshot08.png"
+      width: 1000
+      height: 700
+  - caption:
+      C: "Login Screen: the background, themes, font and where the login box goes"
+      de: "Anmeldebildschirm: Hintergrund, Themes, Schriftart und Position des Anmeldefelds"
+      es: "Pantalla de inicio de sesión: el fondo, los temas, la fuente y la posición del cuadro de acceso"
+      fr: "Écran de connexion : l'arrière-plan, les thèmes, la police et la position de la boîte de connexion"
+      it: "Schermata di accesso: lo sfondo, i temi, il carattere e la posizione del riquadro di accesso"
+      pt: "Ecrã de início de sessão: o fundo, os temas, o tipo de letra e a posição da caixa de início de sessão"
+      ro: "Ecran de autentificare: fundalul, temele, fontul și poziția casetei de autentificare"
+      ru: "Экран входа: фон, темы, шрифт и расположение окна входа"
+    source-image:
+      url: "soplos-theme-manager/screenshots/screenshot09.png"
+      width: 1000
+      height: 700
+Releases:
+  - version: "3.0.0-2"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>Updated the base desktop themes to the 2027 collection and refreshed the application screenshots.</p><ul><li>Base themes: replaced the six previous themes with the five 2027 themes (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white and 2027-unity).</li><li>Screenshots: updated to nine screenshots covering Themes, Wallpapers, GTK Themes, Icons, Cursors, Panel, Panel Plugins, Dock and Login Screen.</li><li>Footer version: stripped the trailing Debian revision so 3.0.0-1 continues to display as 3.0.0.</li></ul>"
+      de: "<p>Die Basis-Desktop-Themes wurden auf die 2027-Kollektion aktualisiert und die Screenshots der Anwendung erneuert.</p><ul><li>Basis-Themes: die sechs bisherigen Themes durch die fünf 2027-Themes ersetzt (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white und 2027-unity).</li><li>Screenshots: auf neun Screenshots aktualisiert, die Themes, Hintergrundbilder, GTK-Themes, Symbole, Cursor, Panel, Panel-Plugins, Dock und Anmeldebildschirm zeigen.</li><li>Version in der Fußzeile: die abschließende Debian-Revision wird entfernt, sodass 3.0.0-1 weiterhin als 3.0.0 angezeigt wird.</li></ul>"
+      es: "<p>Se han actualizado los temas de escritorio base a la colección 2027 y se han renovado las capturas de pantalla de la aplicación.</p><ul><li>Temas base: sustituidos los seis temas anteriores por los cinco temas 2027 (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white y 2027-unity).</li><li>Capturas de pantalla: actualizadas a nueve capturas que muestran Temas, Fondos, Temas GTK, Iconos, Cursores, Panel, Complementos del panel, Dock y Pantalla de inicio de sesión.</li><li>Versión en el pie de página: se elimina la revisión final de Debian para que 3.0.0-1 siga mostrándose como 3.0.0.</li></ul>"
+      fr: "<p>Mise à jour des thèmes de bureau de base vers la collection 2027 et renouvellement des captures d'écran de l'application.</p><ul><li>Thèmes de base : remplacement des six thèmes précédents par les cinq thèmes 2027 (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white et 2027-unity).</li><li>Captures d'écran : mises à jour avec neuf captures couvrant Thèmes, Fonds d'écran, Thèmes GTK, Icônes, Curseurs, Panneau, Greffons du panneau, Dock et Écran de connexion.</li><li>Version dans le pied de page : suppression de la révision Debian finale afin que 3.0.0-1 continue de s'afficher comme 3.0.0.</li></ul>"
+      it: "<p>Aggiornati i temi desktop di base alla collezione 2027 e rinnovate le schermate dell'applicazione.</p><ul><li>Temi di base: sostituiti i sei temi precedenti con i cinque temi 2027 (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white e 2027-unity).</li><li>Schermate: aggiornate a nove schermate che mostrano Temi, Sfondi, Temi GTK, Icone, Cursori, Pannello, Plugin del pannello, Dock e Schermata di accesso.</li><li>Versione nel piè di pagina: rimossa la revisione Debian finale in modo che 3.0.0-1 continui a essere mostrato come 3.0.0.</li></ul>"
+      pt: "<p>Atualizados os temas de área de trabalho base para a coleção 2027 e renovadas as capturas de ecrã da aplicação.</p><ul><li>Temas base: substituídos os seis temas anteriores pelos cinco temas 2027 (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white e 2027-unity).</li><li>Capturas de ecrã: atualizadas para nove capturas que abrangem Temas, Papéis de parede, Temas GTK, Ícones, Cursores, Painel, Plugins do painel, Dock e Ecrã de início de sessão.</li><li>Versão no rodapé: removida a revisão final do Debian para que 3.0.0-1 continue a ser apresentada como 3.0.0.</li></ul>"
+      ro: "<p>Temele desktop de bază au fost actualizate la colecția 2027, iar capturile de ecran ale aplicației au fost reînnoite.</p><ul><li>Teme de bază: cele șase teme anterioare au fost înlocuite cu cele cinci teme 2027 (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white și 2027-unity).</li><li>Capturi de ecran: actualizate la nouă capturi care acoperă Teme, Fundaluri, Teme GTK, Pictograme, Cursoare, Panou, Pluginuri de panou, Dock și Ecran de autentificare.</li><li>Versiunea din subsol: a fost eliminată revizia Debian de la final, astfel încât 3.0.0-1 să se afișeze în continuare ca 3.0.0.</li></ul>"
+      ru: "<p>Базовые темы рабочего стола обновлены до коллекции 2027 года, а также обновлены снимки экрана приложения.</p><ul><li>Базовые темы: шесть прежних тем заменены пятью темами 2027 года (2027-classic-black, 2027-classic-white, 2027-modern-black, 2027-modern-white и 2027-unity).</li><li>Снимки экрана: обновлены до девяти снимков, показывающих Темы, Обои, Темы GTK, Значки, Курсоры, Панель, Модули панели, Док и Экран входа.</li><li>Версия в нижней панели: убрана конечная ревизия Debian, чтобы 3.0.0-1 по-прежнему отображалась как 3.0.0.</li></ul>"
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1794787200
+    description:
+      C: "<p>First stable release of the 3.0 rewrite. The GTK Themes, Icons and Cursors pages are grids of cards, as in Look Manager, and a click applies the theme. The six base themes are new, with the Tela Soplos icons and the Status Tray in the panel, and they no longer carry the Breeze icons, so the package is about half the size. The wallpaper cards are drawn as soon as each small copy is ready, the copies of pictures with transparency keep their colors, the Panel page applies the changes of every panel at once, and the text of the interface cannot be selected.</p>"
+  - version: "3.0.0-4-beta"
+    type: stable
+    unix-timestamp: 1794441600
+    description:
+      C: "<p>The Dock page finds the Docklike of every panel, and setting a wallpaper works on computers whose monitors never had one set from Xfce. The wallpaper cards show small copies kept in the cache, installing wallpapers asks where to put them, and a new Docklike starts as a copy of the dock that already exists.</p>"
+  - version: "3.0.0-3-beta"
+    type: stable
+    unix-timestamp: 1794009600
+    description:
+      C: "<p>The Login Screen page has a new option to choose where the login background comes from, and the login screen no longer stops following the wallpaper after the page is saved.</p>"
+  - version: "3.0.0-2-beta"
+    type: stable
+    unix-timestamp: 1793923200
+    description:
+      C: "<p>When a wallpaper cannot be set, the status line shows the real error and not a generic message.</p>"
+  - version: "3.0.0-1-beta"
+    type: stable
+    unix-timestamp: 1793923200
+    description:
+      C: "<p>A panel on the left or the right edge is drawn in the right place and set to the vertical mode. Choosing a wallpaper applies it at once, and the Login Screen page gains the picture of the user and the wallpaper for each user.</p>"
+  - version: "3.0.0-beta"
+    type: stable
+    unix-timestamp: 1793836800
+    description:
+      C: "<p>First beta: all the pages of 2.x are ported. New base themes, new screenshots taken with the interface in English, a faster export, and a faster restart of the panel when a theme is applied.</p>"
+  - version: "3.0.0-alpha"
+    type: stable
+    unix-timestamp: 1793836800
+    description:
+      C: "<p>Full rewrite of Soplos Theme Manager, from Python 3 and GTK3 to Tauri 2 with a Rust backend and a Svelte frontend, with a window that has no frame of the system, a light and dark theme that follows Xfce, and the interface in eight languages.</p>"
 ContentRating:
   oars-1.1: {}
 ---
