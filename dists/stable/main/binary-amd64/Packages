@@ -634,20 +634,20 @@ Description: Installer of Soplos Linux
  The installer of Soplos Linux. It copies the system to the disk, lets you choose GRUB, systemd-boot or Limine as the boot loader, and installs the drivers the hardware needs.
 
 Package: soplos-look-manager
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 9735
+Installed-Size: 9740
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec | policykit-1, libqt6widgets6, libqt6quick6, libkf6svg6, libkf6colorscheme6, libkf6package6, libkf6configcore6, libkf6coreaddons6, libkdecorations3-6, libkdecorations3private2, kpackagetool6, knewstuff-dialog6, kdialog | zenity, unzip, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: plasma-desktop
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-look-manager/soplos-look-manager_3.0.0-1_amd64.deb
-Size: 5885022
-SHA256: 4ff657bb46c6eb9537ca9d144f80ad8f222eaf767a551ad45795e1f8f0a026a3
-SHA1: c40e3a816dd0ee4786e22c5fd9a8c16849cc86e9
-MD5sum: fe96d868dde698ac8258d13e02d707b0
+Filename: pool/main/s/soplos-look-manager/soplos-look-manager_3.0.0-2_amd64.deb
+Size: 5887278
+SHA256: 8117ffa8999fbcee2d561445f4660f7f1402ddcbb07d4a9051e75639355d0bb8
+SHA1: fc30e0e8d5ea4e1b8854472af94d5947dd51f84f
+MD5sum: 854814407a5c1a0edf6328899ad306d5
 Description: Themes and layout manager for Soplos Linux Plasma
  Soplos Look Manager changes how Soplos Linux Tyson looks: global themes, wallpapers, icons, cursors, the panel layout, the start-up screen and the Plasma Login Manager.
 
