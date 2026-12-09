@@ -220,6 +220,52 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-1" date="2026-12-09">
+      <description>
+        <p>The Home page has a thick banner across the top of the window, as the cover of Soplos ISO Builder 3.0, and the other pages have a thin banner with the image centered.</p>
+        <p xml:lang="es">La página de inicio tiene una cabecera gruesa en la parte superior de la ventana, como la portada de Soplos ISO Builder 3.0, y las demás páginas tienen una cabecera fina con la imagen centrada.</p>
+        <p xml:lang="fr">La page d'accueil a une bannière épaisse en haut de la fenêtre, comme la couverture de Soplos ISO Builder 3.0, et les autres pages ont une bannière fine avec l'image centrée.</p>
+        <p xml:lang="pt">A página inicial tem uma faixa grossa no topo da janela, como a capa do Soplos ISO Builder 3.0, e as outras páginas têm uma faixa fina com a imagem centrada.</p>
+        <p xml:lang="de">Die Startseite hat oben im Fenster ein dickes Banner wie das Titelbild von Soplos ISO Builder 3.0, und die übrigen Seiten haben ein dünnes Banner mit zentriertem Bild.</p>
+        <p xml:lang="it">La pagina iniziale ha un banner spesso in cima alla finestra, come la copertina di Soplos ISO Builder 3.0, e le altre pagine hanno un banner sottile con l'immagine centrata.</p>
+        <p xml:lang="ru">На главной странице вверху окна толстый баннер, как на обложке Soplos ISO Builder 3.0, а на остальных страницах тонкий баннер с изображением по центру.</p>
+        <p xml:lang="ro">Pagina de start are un banner gros în partea de sus a ferestrei, ca prima pagină din Soplos ISO Builder 3.0, iar celelalte pagini au un banner subțire cu imaginea centrată.</p>
+        <ul>
+          <li>Fixed: in virtual machines, WebKitGTK 2.54 showed the window in pieces and flickering. The renderer now stays on and uses shared memory instead of the graphics card.</li>
+          <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mostraba la ventana a trozos y parpadeando. Ahora el renderizador sigue activo y usa memoria compartida en lugar de la tarjeta gráfica.</li>
+          <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 affichait la fenêtre par morceaux en clignotant. Le moteur de rendu reste désormais actif et utilise la mémoire partagée au lieu de la carte graphique.</li>
+          <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mostrava a janela aos pedaços e a piscar. Agora o renderizador continua ativo e usa memória partilhada em vez da placa gráfica.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen zeigte WebKitGTK 2.54 das Fenster stückweise und flackernd. Der Renderer bleibt jetzt aktiv und verwendet gemeinsamen Speicher statt der Grafikkarte.</li>
+          <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mostrava la finestra a pezzi e con sfarfallio. Ora il renderer resta attivo e usa la memoria condivisa invece della scheda grafica.</li>
+          <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 показывал окно кусками и с мерцанием. Теперь отрисовщик остаётся включённым и использует общую память вместо видеокарты.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 afișa fereastra pe bucăți și cu pâlpâiri. Acum motorul de randare rămâne activ și folosește memoria partajată în loc de placa grafică.</li>
+          <li>Changed: the Home page has a thick banner with the logo, the title, the edition, the text and the buttons inside it, and the cards of the system and the links below.</li>
+          <li xml:lang="es">Cambiado: la página de inicio tiene una cabecera gruesa con el logotipo, el título, la edición, el texto y los botones dentro, y debajo las tarjetas del sistema y los enlaces.</li>
+          <li xml:lang="fr">Modifié : la page d'accueil a une bannière épaisse contenant le logo, le titre, l'édition, le texte et les boutons, avec les cartes du système et les liens en dessous.</li>
+          <li xml:lang="pt">Alterado: a página inicial tem uma faixa grossa com o logótipo, o título, a edição, o texto e os botões dentro, e por baixo os cartões do sistema e as ligações.</li>
+          <li xml:lang="de">Geändert: Die Startseite hat ein dickes Banner mit Logo, Titel, Edition, Text und Schaltflächen darin, darunter die Karten des Systems und die Links.</li>
+          <li xml:lang="it">Modificato: la pagina iniziale ha un banner spesso con il logo, il titolo, l'edizione, il testo e i pulsanti al suo interno, e sotto le schede del sistema e i link.</li>
+          <li xml:lang="ru">Изменено: на главной странице толстый баннер с логотипом, заголовком, редакцией, текстом и кнопками внутри, а ниже карточки системы и ссылки.</li>
+          <li xml:lang="ro">Modificat: pagina de start are un banner gros cu sigla, titlul, ediția, textul și butoanele înăuntru, iar dedesubt cardurile sistemului și linkurile.</li>
+          <li>Changed: the other pages have a thin banner, and the image of the banners is centered.</li>
+          <li xml:lang="es">Cambiado: las demás páginas tienen una cabecera fina y la imagen de las cabeceras está centrada.</li>
+          <li xml:lang="fr">Modifié : les autres pages ont une bannière fine et l'image des bannières est centrée.</li>
+          <li xml:lang="pt">Alterado: as outras páginas têm uma faixa fina e a imagem das faixas está centrada.</li>
+          <li xml:lang="de">Geändert: Die übrigen Seiten haben ein dünnes Banner, und das Bild der Banner ist zentriert.</li>
+          <li xml:lang="it">Modificato: le altre pagine hanno un banner sottile e l'immagine dei banner è centrata.</li>
+          <li xml:lang="ru">Изменено: на остальных страницах тонкий баннер, а изображение баннеров расположено по центру.</li>
+          <li xml:lang="ro">Modificat: celelalte pagini au un banner subțire, iar imaginea bannerelor este centrată.</li>
+          <li>Changed: new screenshots.</li>
+          <li xml:lang="es">Cambiado: nuevas capturas de pantalla.</li>
+          <li xml:lang="fr">Modifié : nouvelles captures d'écran.</li>
+          <li xml:lang="pt">Alterado: novas capturas de ecrã.</li>
+          <li xml:lang="de">Geändert: neue Bildschirmfotos.</li>
+          <li xml:lang="it">Modificato: nuovi screenshot.</li>
+          <li xml:lang="ru">Изменено: новые снимки экрана.</li>
+          <li xml:lang="ro">Modificat: capturi de ecran noi.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-11-17">
       <description>
         <p>First stable release. The Language page comes right after Home in the sidebar.</p>
