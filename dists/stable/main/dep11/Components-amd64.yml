@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261209T072918
+Time: 20261209T073950
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3687,6 +3687,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-5"
+    type: stable
+    unix-timestamp: 1796774400
+    description:
+      C: "<p>In virtual machines, Soplos Welcome keeps WebKitGTK 2.54 rendering active and uses shared memory instead of disabling DMA-BUF, avoiding blank or partially painted windows.</p><ul><li>Fixed: virtual machines keep WebKitGTK rendering active and use shared-memory DMA-BUF with WebKitGTK 2.54.</li></ul>"
+      de: "<p>In virtuellen Maschinen hält Soplos Welcome das Rendering von WebKitGTK 2.54 aktiv und verwendet gemeinsamen Speicher statt DMA-BUF zu deaktivieren, sodass leere oder teilweise gezeichnete Fenster vermieden werden.</p><ul><li>Behoben: Virtuelle Maschinen halten das WebKitGTK-Rendering aktiv und verwenden DMA-BUF mit gemeinsamem Speicher unter WebKitGTK 2.54.</li></ul>"
+      es: "<p>En máquinas virtuales, Soplos Welcome mantiene activo el renderizado de WebKitGTK 2.54 y usa memoria compartida en lugar de desactivar DMA-BUF, evitando ventanas vacías o dibujadas a medias.</p><ul><li>Corregido: las máquinas virtuales mantienen activo el renderizado de WebKitGTK y usan DMA-BUF con memoria compartida con WebKitGTK 2.54.</li></ul>"
+      fr: "<p>Dans les machines virtuelles, Soplos Welcome garde le rendu de WebKitGTK 2.54 actif et utilise la mémoire partagée au lieu de désactiver DMA-BUF, évitant les fenêtres vides ou incomplètes.</p><ul><li>Corrigé : les machines virtuelles gardent le rendu WebKitGTK actif et utilisent DMA-BUF en mémoire partagée avec WebKitGTK 2.54.</li></ul>"
+      it: "<p>Nelle macchine virtuali, Soplos Welcome mantiene attivo il rendering di WebKitGTK 2.54 e usa memoria condivisa invece di disattivare DMA-BUF, evitando finestre vuote o dipinte a metà.</p><ul><li>Risolto: le macchine virtuali mantengono attivo il rendering WebKitGTK e usano DMA-BUF in memoria condivisa con WebKitGTK 2.54.</li></ul>"
+      pt: "<p>Em máquinas virtuais, o Soplos Welcome mantém ativo o renderizador do WebKitGTK 2.54 e usa memória partilhada em vez de desativar DMA-BUF, evitando janelas vazias ou parcialmente pintadas.</p><ul><li>Corrigido: as máquinas virtuais mantêm o renderizador WebKitGTK ativo e usam DMA-BUF em memória partilhada com WebKitGTK 2.54.</li></ul>"
+      ro: "<p>În mașinile virtuale, Soplos Welcome păstrează randarea WebKitGTK 2.54 activă și folosește memorie partajată în loc să dezactiveze DMA-BUF, evitând ferestrele goale sau desenate parțial.</p><ul><li>Corectat: mașinile virtuale păstrează randarea WebKitGTK activă și folosesc DMA-BUF în memorie partajată cu WebKitGTK 2.54.</li></ul>"
+      ru: "<p>В виртуальных машинах Soplos Welcome оставляет отрисовку WebKitGTK 2.54 активной и использует общую память вместо отключения DMA-BUF, предотвращая пустые или частично отрисованные окна.</p><ul><li>Исправлено: виртуальные машины оставляют отрисовку WebKitGTK активной и используют DMA-BUF с общей памятью для WebKitGTK 2.54.</li></ul>"
   - version: "3.0.0-4"
     type: stable
     unix-timestamp: 1796688000
