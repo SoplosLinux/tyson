@@ -581,24 +581,6 @@ Description: Soplos Icons, the original icon theme of Soplos Linux
  Artwork by Sergi Perich and Juanjo Menent.
  Build date: 2026-12-08
 
-Package: soplos-kernel-installer
-Version: 3.0.0-3
-Architecture: amd64
-Installed-Size: 7506
-Maintainer: Sergi Perich <info@soploslinux.com>
-Homepage: https://soplos.org
-Depends: pkexec, apt, curl, gpg, pciutils, util-linux, libwebkit2gtk-4.1-0, libgtk-3-0
-Recommends: mokutil, openssl, sbsigntool, efibootmgr
-Priority: optional
-Section: utils
-Filename: pool/main/s/soplos-kernel-installer/soplos-kernel-installer_3.0.0-3_amd64.deb
-Size: 3541020
-SHA256: 985f18f53abb860adf05eb8980f995a8d01d0a96c440e4c00d9c5a99c50d9603
-SHA1: 95a1d8dde433be726a1e3b74589b3d243731e21c
-MD5sum: 6b29356c01556dabafe9a9d5586f77ae
-Description: Build and install Linux kernels on Soplos Linux
- Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
-
 Package: soplos-limine-theme
 Version: 2.0.1
 Architecture: all
