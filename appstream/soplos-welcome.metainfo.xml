@@ -254,6 +254,28 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-7" date="2026-12-10">
+      <description>
+        <p>DaVinci Resolve can be uninstalled again from Recommended.</p>
+        <p xml:lang="es">DaVinci Resolve vuelve a poder desinstalarse desde Recomendados.</p>
+        <p xml:lang="fr">DaVinci Resolve peut de nouveau être désinstallé depuis Recommandés.</p>
+        <p xml:lang="pt">O DaVinci Resolve volta a poder ser desinstalado em Recomendados.</p>
+        <p xml:lang="de">DaVinci Resolve lässt sich wieder unter Empfohlen deinstallieren.</p>
+        <p xml:lang="it">DaVinci Resolve può di nuovo essere disinstallato da Consigliati.</p>
+        <p xml:lang="ru">DaVinci Resolve снова можно удалить в разделе «Рекомендуемое».</p>
+        <p xml:lang="ro">DaVinci Resolve poate fi dezinstalat din nou din Recomandate.</p>
+        <ul>
+          <li>Fixed: uninstalling DaVinci Resolve found no package. It now removes the packages that MakeResolveDeb installs, for both the free and the Studio edition.</li>
+          <li xml:lang="es">Corregido: al desinstalar DaVinci Resolve no se encontraba ningún paquete. Ahora se quitan los paquetes que instala MakeResolveDeb, tanto en la edición gratuita como en Studio.</li>
+          <li xml:lang="fr">Corrigé : la désinstallation de DaVinci Resolve ne trouvait aucun paquet. Elle supprime désormais les paquets installés par MakeResolveDeb, pour l'édition gratuite comme pour Studio.</li>
+          <li xml:lang="pt">Corrigido: a desinstalação do DaVinci Resolve não encontrava nenhum pacote. Agora remove os pacotes que o MakeResolveDeb instala, tanto na edição gratuita como na Studio.</li>
+          <li xml:lang="de">Behoben: Beim Deinstallieren von DaVinci Resolve wurde kein Paket gefunden. Jetzt werden die von MakeResolveDeb installierten Pakete entfernt, bei der kostenlosen wie bei der Studio-Edition.</li>
+          <li xml:lang="it">Risolto: la disinstallazione di DaVinci Resolve non trovava alcun pacchetto. Ora rimuove i pacchetti installati da MakeResolveDeb, sia per l'edizione gratuita sia per Studio.</li>
+          <li xml:lang="ru">Исправлено: при удалении DaVinci Resolve не находился ни один пакет. Теперь удаляются пакеты, которые устанавливает MakeResolveDeb, как для бесплатной редакции, так и для Studio.</li>
+          <li xml:lang="ro">Corectat: la dezinstalarea DaVinci Resolve nu se găsea niciun pachet. Acum sunt eliminate pachetele instalate de MakeResolveDeb, atât pentru ediția gratuită, cât și pentru Studio.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-6" date="2026-12-09">
       <description>
         <p>Fixes the images that showed as black squares on real hardware.</p>

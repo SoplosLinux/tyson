@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261209T130909
+Time: 20261210T085202
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3867,6 +3867,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-7"
+    type: stable
+    unix-timestamp: 1796860800
+    description:
+      C: "<p>DaVinci Resolve can be uninstalled again from Recommended.</p><ul><li>Fixed: uninstalling DaVinci Resolve found no package. It now removes the packages that MakeResolveDeb installs, for both the free and the Studio edition.</li></ul>"
+      de: "<p>DaVinci Resolve lässt sich wieder unter Empfohlen deinstallieren.</p><ul><li>Behoben: Beim Deinstallieren von DaVinci Resolve wurde kein Paket gefunden. Jetzt werden die von MakeResolveDeb installierten Pakete entfernt, bei der kostenlosen wie bei der Studio-Edition.</li></ul>"
+      es: "<p>DaVinci Resolve vuelve a poder desinstalarse desde Recomendados.</p><ul><li>Corregido: al desinstalar DaVinci Resolve no se encontraba ningún paquete. Ahora se quitan los paquetes que instala MakeResolveDeb, tanto en la edición gratuita como en Studio.</li></ul>"
+      fr: "<p>DaVinci Resolve peut de nouveau être désinstallé depuis Recommandés.</p><ul><li>Corrigé : la désinstallation de DaVinci Resolve ne trouvait aucun paquet. Elle supprime désormais les paquets installés par MakeResolveDeb, pour l'édition gratuite comme pour Studio.</li></ul>"
+      it: "<p>DaVinci Resolve può di nuovo essere disinstallato da Consigliati.</p><ul><li>Risolto: la disinstallazione di DaVinci Resolve non trovava alcun pacchetto. Ora rimuove i pacchetti installati da MakeResolveDeb, sia per l'edizione gratuita sia per Studio.</li></ul>"
+      pt: "<p>O DaVinci Resolve volta a poder ser desinstalado em Recomendados.</p><ul><li>Corrigido: a desinstalação do DaVinci Resolve não encontrava nenhum pacote. Agora remove os pacotes que o MakeResolveDeb instala, tanto na edição gratuita como na Studio.</li></ul>"
+      ro: "<p>DaVinci Resolve poate fi dezinstalat din nou din Recomandate.</p><ul><li>Corectat: la dezinstalarea DaVinci Resolve nu se găsea niciun pachet. Acum sunt eliminate pachetele instalate de MakeResolveDeb, atât pentru ediția gratuită, cât și pentru Studio.</li></ul>"
+      ru: "<p>DaVinci Resolve снова можно удалить в разделе «Рекомендуемое».</p><ul><li>Исправлено: при удалении DaVinci Resolve не находился ни один пакет. Теперь удаляются пакеты, которые устанавливает MakeResolveDeb, как для бесплатной редакции, так и для Studio.</li></ul>"
   - version: "3.0.0-6"
     type: stable
     unix-timestamp: 1796774400
