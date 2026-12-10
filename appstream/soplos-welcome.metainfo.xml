@@ -254,6 +254,44 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-8" date="2026-12-10">
+      <description>
+        <p>Soplos Panel and the editors for Limine and systemd-boot join Welcome.</p>
+        <p xml:lang="es">Soplos Panel y los editores de Limine y systemd-boot llegan a Welcome.</p>
+        <p xml:lang="fr">Soplos Panel et les éditeurs de Limine et de systemd-boot arrivent dans Welcome.</p>
+        <p xml:lang="pt">O Soplos Panel e os editores do Limine e do systemd-boot chegam ao Welcome.</p>
+        <p xml:lang="de">Soplos Panel und die Editoren für Limine und systemd-boot kommen zu Welcome.</p>
+        <p xml:lang="it">Soplos Panel e gli editor di Limine e systemd-boot arrivano in Welcome.</p>
+        <p xml:lang="ru">В Welcome появились Soplos Panel и редакторы Limine и systemd-boot.</p>
+        <p xml:lang="ro">Soplos Panel și editoarele pentru Limine și systemd-boot ajung în Welcome.</p>
+        <ul>
+          <li>New in Software: Soplos Panel, the catalog of the Soplos Linux applications.</li>
+          <li>New in Customization: Limine Editor and systemd-boot Editor. Each boot editor is only active with its own boot loader.</li>
+          <li>Warehouse is no longer listed in Software. It is still available in Recommended.</li>
+          <li xml:lang="es">Nuevo en Software: Soplos Panel, el catálogo de las aplicaciones de Soplos Linux.</li>
+          <li xml:lang="es">Nuevo en Personalización: Limine Editor y systemd-boot Editor. Cada editor de arranque solo se activa con su propio gestor de arranque.</li>
+          <li xml:lang="es">Warehouse ya no aparece en Software. Sigue disponible en Recomendados.</li>
+          <li xml:lang="fr">Nouveau dans Logiciels : Soplos Panel, le catalogue des applications de Soplos Linux.</li>
+          <li xml:lang="fr">Nouveau dans Personnalisation : Limine Editor et systemd-boot Editor. Chaque éditeur de démarrage n'est actif qu'avec son propre chargeur d'amorçage.</li>
+          <li xml:lang="fr">Warehouse ne figure plus dans Logiciels. Il reste disponible dans Recommandés.</li>
+          <li xml:lang="pt">Novo em Software: Soplos Panel, o catálogo das aplicações do Soplos Linux.</li>
+          <li xml:lang="pt">Novo em Personalização: Limine Editor e systemd-boot Editor. Cada editor de arranque só fica ativo com o seu próprio gestor de arranque.</li>
+          <li xml:lang="pt">O Warehouse já não aparece em Software. Continua disponível em Recomendados.</li>
+          <li xml:lang="de">Neu unter Software: Soplos Panel, der Katalog der Anwendungen von Soplos Linux.</li>
+          <li xml:lang="de">Neu unter Anpassung: Limine Editor und systemd-boot Editor. Jeder Boot-Editor ist nur mit seinem eigenen Bootloader aktiv.</li>
+          <li xml:lang="de">Warehouse wird nicht mehr unter Software aufgeführt. Es ist weiterhin unter Empfohlen verfügbar.</li>
+          <li xml:lang="it">Novità in Software: Soplos Panel, il catalogo delle applicazioni di Soplos Linux.</li>
+          <li xml:lang="it">Novità in Personalizzazione: Limine Editor e systemd-boot Editor. Ogni editor di avvio è attivo solo con il proprio boot loader.</li>
+          <li xml:lang="it">Warehouse non compare più in Software. Resta disponibile in Consigliati.</li>
+          <li xml:lang="ru">Новое в разделе «Программы»: Soplos Panel, каталог приложений Soplos Linux.</li>
+          <li xml:lang="ru">Новое в разделе «Персонализация»: Limine Editor и systemd-boot Editor. Каждый редактор загрузки активен только со своим загрузчиком.</li>
+          <li xml:lang="ru">Warehouse больше не отображается в разделе «Программы». Он по-прежнему доступен в разделе «Рекомендуемое».</li>
+          <li xml:lang="ro">Nou în Software: Soplos Panel, catalogul aplicațiilor Soplos Linux.</li>
+          <li xml:lang="ro">Nou în Personalizare: Limine Editor și systemd-boot Editor. Fiecare editor de pornire este activ doar cu propriul încărcător de sistem.</li>
+          <li xml:lang="ro">Warehouse nu mai apare în Software. Este disponibil în continuare în Recomandate.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-7" date="2026-12-10">
       <description>
         <p>DaVinci Resolve can be uninstalled again from Recommended.</p>

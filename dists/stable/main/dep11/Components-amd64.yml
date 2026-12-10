@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261210T120713
+Time: 20261210T122525
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4299,6 +4299,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-8"
+    type: stable
+    unix-timestamp: 1796860800
+    description:
+      C: "<p>Soplos Panel and the editors for Limine and systemd-boot join Welcome.</p><ul><li>New in Software: Soplos Panel, the catalog of the Soplos Linux applications.</li><li>New in Customization: Limine Editor and systemd-boot Editor. Each boot editor is only active with its own boot loader.</li><li>Warehouse is no longer listed in Software. It is still available in Recommended.</li></ul>"
+      de: "<p>Soplos Panel und die Editoren für Limine und systemd-boot kommen zu Welcome.</p><ul><li>Neu unter Software: Soplos Panel, der Katalog der Anwendungen von Soplos Linux.</li><li>Neu unter Anpassung: Limine Editor und systemd-boot Editor. Jeder Boot-Editor ist nur mit seinem eigenen Bootloader aktiv.</li><li>Warehouse wird nicht mehr unter Software aufgeführt. Es ist weiterhin unter Empfohlen verfügbar.</li></ul>"
+      es: "<p>Soplos Panel y los editores de Limine y systemd-boot llegan a Welcome.</p><ul><li>Nuevo en Software: Soplos Panel, el catálogo de las aplicaciones de Soplos Linux.</li><li>Nuevo en Personalización: Limine Editor y systemd-boot Editor. Cada editor de arranque solo se activa con su propio gestor de arranque.</li><li>Warehouse ya no aparece en Software. Sigue disponible en Recomendados.</li></ul>"
+      fr: "<p>Soplos Panel et les éditeurs de Limine et de systemd-boot arrivent dans Welcome.</p><ul><li>Nouveau dans Logiciels : Soplos Panel, le catalogue des applications de Soplos Linux.</li><li>Nouveau dans Personnalisation : Limine Editor et systemd-boot Editor. Chaque éditeur de démarrage n'est actif qu'avec son propre chargeur d'amorçage.</li><li>Warehouse ne figure plus dans Logiciels. Il reste disponible dans Recommandés.</li></ul>"
+      it: "<p>Soplos Panel e gli editor di Limine e systemd-boot arrivano in Welcome.</p><ul><li>Novità in Software: Soplos Panel, il catalogo delle applicazioni di Soplos Linux.</li><li>Novità in Personalizzazione: Limine Editor e systemd-boot Editor. Ogni editor di avvio è attivo solo con il proprio boot loader.</li><li>Warehouse non compare più in Software. Resta disponibile in Consigliati.</li></ul>"
+      pt: "<p>O Soplos Panel e os editores do Limine e do systemd-boot chegam ao Welcome.</p><ul><li>Novo em Software: Soplos Panel, o catálogo das aplicações do Soplos Linux.</li><li>Novo em Personalização: Limine Editor e systemd-boot Editor. Cada editor de arranque só fica ativo com o seu próprio gestor de arranque.</li><li>O Warehouse já não aparece em Software. Continua disponível em Recomendados.</li></ul>"
+      ro: "<p>Soplos Panel și editoarele pentru Limine și systemd-boot ajung în Welcome.</p><ul><li>Nou în Software: Soplos Panel, catalogul aplicațiilor Soplos Linux.</li><li>Nou în Personalizare: Limine Editor și systemd-boot Editor. Fiecare editor de pornire este activ doar cu propriul încărcător de sistem.</li><li>Warehouse nu mai apare în Software. Este disponibil în continuare în Recomandate.</li></ul>"
+      ru: "<p>В Welcome появились Soplos Panel и редакторы Limine и systemd-boot.</p><ul><li>Новое в разделе «Программы»: Soplos Panel, каталог приложений Soplos Linux.</li><li>Новое в разделе «Персонализация»: Limine Editor и systemd-boot Editor. Каждый редактор загрузки активен только со своим загрузчиком.</li><li>Warehouse больше не отображается в разделе «Программы». Он по-прежнему доступен в разделе «Рекомендуемое».</li></ul>"
   - version: "3.0.0-7"
     type: stable
     unix-timestamp: 1796860800
