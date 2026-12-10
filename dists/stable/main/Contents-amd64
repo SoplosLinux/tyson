@@ -71,6 +71,7 @@ etc/default/limine	    admin/limine-soplos
 etc/default/limine-btrfs	    admin/limine-btrfs
 etc/default/systemd-boot-btrfs	    admin/systemd-boot-btrfs
 etc/default/grub-btrfs/config	    admin/grub-btrfs
+etc/default/grub.d/soplos-grub-editor.cfg	    admin/soplos-grub-editor
 etc/dpkg/origins/soplos	    admin/soplos-release
 etc/dracut.conf.d/i18n.conf	    admin/soplos-release
 etc/dracut.conf.d/local.conf	    admin/soplos-release

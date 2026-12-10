@@ -127,31 +127,80 @@
   <screenshots>
     <screenshot type="default">
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-grub-editor-3.0/main/src-tauri/resources/screenshots/screenshot01.png</image>
-      <caption>General settings: the default boot mode, the timeout and the screen resolution</caption>
+      <caption>General settings: boot mode, timeout, resolution and kernel video mode</caption>
+      <caption xml:lang="es">Ajustes generales: modo de arranque por defecto, tiempo de espera, resolución de pantalla y modo de vídeo del kernel</caption>
+      <caption xml:lang="fr">Réglages généraux : mode de démarrage par défaut, délai, résolution de l'écran et mode vidéo du noyau</caption>
+      <caption xml:lang="pt">Definições gerais: modo de arranque por defeito, tempo de espera, resolução do ecrã e modo de vídeo do kernel</caption>
+      <caption xml:lang="de">Allgemeine Einstellungen: Standard-Startmodus, Wartezeit, Bildschirmauflösung und Videomodus des Kernels</caption>
+      <caption xml:lang="it">Impostazioni generali: modalità di avvio predefinita, timeout, risoluzione dello schermo e modalità video del kernel</caption>
+      <caption xml:lang="ru">Общие настройки: режим загрузки по умолчанию, время ожидания, разрешение экрана и видеорежим ядра</caption>
+      <caption xml:lang="ro">Setări generale: modul implicit de pornire, timpul de așteptare, rezoluția ecranului și modul video al kernelului</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-grub-editor-3.0/main/src-tauri/resources/screenshots/screenshot02.png</image>
       <caption>General settings: menu options and kernel parameters</caption>
+      <caption xml:lang="es">Ajustes generales: opciones del menú y parámetros del kernel</caption>
+      <caption xml:lang="fr">Réglages généraux : options du menu et paramètres du noyau</caption>
+      <caption xml:lang="pt">Definições gerais: opções do menu e parâmetros do kernel</caption>
+      <caption xml:lang="de">Allgemeine Einstellungen: Menüoptionen und Kernel-Parameter</caption>
+      <caption xml:lang="it">Impostazioni generali: opzioni del menu e parametri del kernel</caption>
+      <caption xml:lang="ru">Общие настройки: параметры меню и параметры ядра</caption>
+      <caption xml:lang="ro">Setări generale: opțiunile meniului și parametrii kernelului</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-grub-editor-3.0/main/src-tauri/resources/screenshots/screenshot03.png</image>
       <caption>Boot entries: kernels, memtest and firmware, with a switch for each one that can be changed</caption>
+      <caption xml:lang="es">Entradas de arranque: kernels, memtest y firmware, con un interruptor en cada una que se puede cambiar</caption>
+      <caption xml:lang="fr">Entrées de démarrage : noyaux, memtest et micrologiciel, avec un interrupteur pour chacune de celles qui sont modifiables</caption>
+      <caption xml:lang="pt">Entradas de arranque: kernels, memtest e firmware, com um interruptor em cada uma que pode ser alterada</caption>
+      <caption xml:lang="de">Booteinträge: Kernel, Memtest und Firmware, mit einem Schalter für jeden änderbaren Eintrag</caption>
+      <caption xml:lang="it">Voci di avvio: kernel, memtest e firmware, con un interruttore per ognuna di quelle modificabili</caption>
+      <caption xml:lang="ru">Пункты загрузки: ядра, memtest и прошивка, с переключателем у каждого изменяемого пункта</caption>
+      <caption xml:lang="ro">Intrări de boot: kerneluri, memtest și firmware, cu un comutator la fiecare care poate fi modificată</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-grub-editor-3.0/main/src-tauri/resources/screenshots/screenshot04.png</image>
       <caption>Appearance: the installed themes, with the one in use marked</caption>
+      <caption xml:lang="es">Apariencia: los temas instalados, con el que está en uso marcado</caption>
+      <caption xml:lang="fr">Apparence : les thèmes installés, avec celui utilisé mis en évidence</caption>
+      <caption xml:lang="pt">Aparência: os temas instalados, com o que está em uso assinalado</caption>
+      <caption xml:lang="de">Erscheinungsbild: die installierten Themen, das verwendete ist markiert</caption>
+      <caption xml:lang="it">Aspetto: i temi installati, con quello in uso evidenziato</caption>
+      <caption xml:lang="ru">Внешний вид: установленные темы с отметкой используемой</caption>
+      <caption xml:lang="ro">Aspect: temele instalate, cu cea folosită marcată</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-grub-editor-3.0/main/src-tauri/resources/screenshots/screenshot05.png</image>
       <caption>Appearance: how the menu will look with the chosen background and colors</caption>
+      <caption xml:lang="es">Apariencia: cómo quedará el menú con el fondo y los colores elegidos</caption>
+      <caption xml:lang="fr">Apparence : aperçu du menu avec le fond et les couleurs choisis</caption>
+      <caption xml:lang="pt">Aparência: como ficará o menu com o fundo e as cores escolhidos</caption>
+      <caption xml:lang="de">Erscheinungsbild: so sieht das Menü mit dem gewählten Hintergrund und den Farben aus</caption>
+      <caption xml:lang="it">Aspetto: come apparirà il menu con lo sfondo e i colori scelti</caption>
+      <caption xml:lang="ru">Внешний вид: как будет выглядеть меню с выбранными фоном и цветами</caption>
+      <caption xml:lang="ro">Aspect: cum va arăta meniul cu fundalul și culorile alese</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-grub-editor-3.0/main/src-tauri/resources/screenshots/screenshot06.png</image>
       <caption>Appearance: the background image and the colors of the menu</caption>
+      <caption xml:lang="es">Apariencia: la imagen de fondo y los colores del menú</caption>
+      <caption xml:lang="fr">Apparence : l'image de fond et les couleurs du menu</caption>
+      <caption xml:lang="pt">Aparência: a imagem de fundo e as cores do menu</caption>
+      <caption xml:lang="de">Erscheinungsbild: Hintergrundbild und Farben des Menüs</caption>
+      <caption xml:lang="it">Aspetto: l'immagine di sfondo e i colori del menu</caption>
+      <caption xml:lang="ru">Внешний вид: фоновое изображение и цвета меню</caption>
+      <caption xml:lang="ro">Aspect: imaginea de fundal și culorile meniului</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/SoplosLinux/soplos-grub-editor-3.0/main/src-tauri/resources/screenshots/screenshot07.png</image>
       <caption>Appearance: converting a font to GRUB's format and choosing the installed ones</caption>
+      <caption xml:lang="es">Apariencia: convertir una fuente al formato de GRUB y elegir entre las instaladas</caption>
+      <caption xml:lang="fr">Apparence : convertir une police au format de GRUB et choisir parmi celles installées</caption>
+      <caption xml:lang="pt">Aparência: converter um tipo de letra para o formato do GRUB e escolher entre os instalados</caption>
+      <caption xml:lang="de">Erscheinungsbild: eine Schrift in das GRUB-Format umwandeln und installierte Schriften auswählen</caption>
+      <caption xml:lang="it">Aspetto: convertire un font nel formato di GRUB e scegliere tra quelli installati</caption>
+      <caption xml:lang="ru">Внешний вид: преобразование шрифта в формат GRUB и выбор установленных</caption>
+      <caption xml:lang="ro">Aspect: convertirea unui font în formatul GRUB și alegerea celor instalate</caption>
     </screenshot>
   </screenshots>
 
@@ -166,6 +215,44 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-3" date="2026-12-10">
+      <description>
+        <p>Kernel video mode selector and a fix for Last installed kernel.</p>
+        <p xml:lang="es">Selector del modo de vídeo del kernel y arreglo de Último kernel instalado.</p>
+        <p xml:lang="fr">Sélecteur du mode vidéo du noyau et correction de Dernier noyau installé.</p>
+        <p xml:lang="pt">Seletor do modo de vídeo do kernel e correção de Último kernel instalado.</p>
+        <p xml:lang="de">Auswahl für den Videomodus des Kernels und eine Korrektur für Zuletzt installierter Kernel.</p>
+        <p xml:lang="it">Selettore della modalità video del kernel e correzione di Ultimo kernel installato.</p>
+        <p xml:lang="ru">Выбор видеорежима ядра и исправление режима «Последнее установленное ядро».</p>
+        <p xml:lang="ro">Selector pentru modul video al kernelului și o corecție pentru Ultimul kernel instalat.</p>
+        <ul>
+          <li>Added: kernel video mode selector next to the screen resolution (default, keep or text).</li>
+          <li xml:lang="es">Añadido: selector del modo de vídeo del kernel junto a la resolución de pantalla (predeterminado, keep o text).</li>
+          <li xml:lang="fr">Ajouté : sélecteur du mode vidéo du noyau à côté de la résolution de l'écran (par défaut, keep ou text).</li>
+          <li xml:lang="pt">Adicionado: seletor do modo de vídeo do kernel ao lado da resolução do ecrã (predefinido, keep ou text).</li>
+          <li xml:lang="de">Neu: Auswahl für den Videomodus des Kernels neben der Bildschirmauflösung (Standard, keep oder text).</li>
+          <li xml:lang="it">Aggiunto: selettore della modalità video del kernel accanto alla risoluzione dello schermo (predefinito, keep o text).</li>
+          <li xml:lang="ru">Добавлено: выбор видеорежима ядра рядом с разрешением экрана (по умолчанию, keep или text).</li>
+          <li xml:lang="ro">Adăugat: selector pentru modul video al kernelului lângă rezoluția ecranului (implicit, keep sau text).</li>
+          <li>Fixed: Last installed kernel starts the kernel installed most recently, whatever its name.</li>
+          <li xml:lang="es">Corregido: Último kernel instalado arranca el kernel instalado más recientemente, se llame como se llame.</li>
+          <li xml:lang="fr">Corrigé : Dernier noyau installé démarre le noyau installé le plus récemment, quel que soit son nom.</li>
+          <li xml:lang="pt">Corrigido: Último kernel instalado arranca o kernel instalado mais recentemente, qualquer que seja o nome.</li>
+          <li xml:lang="de">Behoben: Zuletzt installierter Kernel startet den zuletzt installierten Kernel, unabhängig von seinem Namen.</li>
+          <li xml:lang="it">Risolto: Ultimo kernel installato avvia il kernel installato più di recente, qualunque sia il suo nome.</li>
+          <li xml:lang="ru">Исправлено: «Последнее установленное ядро» загружает ядро, установленное последним, как бы оно ни называлось.</li>
+          <li xml:lang="ro">Corectat: Ultimul kernel instalat pornește kernelul instalat cel mai recent, indiferent de nume.</li>
+          <li>Changed: lower hero banner and new screenshots.</li>
+          <li xml:lang="es">Cambiado: cabecera más baja y capturas nuevas.</li>
+          <li xml:lang="fr">Modifié : bannière moins haute et nouvelles captures d'écran.</li>
+          <li xml:lang="pt">Alterado: faixa superior mais baixa e novas capturas de ecrã.</li>
+          <li xml:lang="de">Geändert: niedrigerer Kopfbereich und neue Bildschirmfotos.</li>
+          <li xml:lang="it">Modificato: intestazione più bassa e nuove schermate.</li>
+          <li xml:lang="ru">Изменено: верхняя панель стала ниже, снимки экрана обновлены.</li>
+          <li xml:lang="ro">Modificat: zona de antet mai joasă și capturi de ecran noi.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-2" date="2026-12-09">
       <description>
         <p>Fixes the images that showed as black squares on real hardware.</p>
@@ -193,77 +280,133 @@
         <p>The fixed hero banner now uses the same layout as the other 3.0 Soplos applications, and virtual machines use shared-memory WebKitGTK rendering to avoid blank or partially painted windows. Notes remain available in the banner controls, and the screenshots have been updated.</p>
         <p xml:lang="es">La cabecera fija usa ahora el mismo diseño que las demás aplicaciones 3.0 de Soplos, y las máquinas virtuales usan renderizado WebKitGTK con memoria compartida para evitar ventanas vacías o dibujadas a medias. Notas sigue disponible en los controles de la cabecera y las capturas se han actualizado.</p>
         <p xml:lang="fr">La bannière fixe utilise désormais la même mise en page que les autres applications 3.0 de Soplos, et les machines virtuelles utilisent le rendu WebKitGTK en mémoire partagée pour éviter les fenêtres vides ou incomplètes. Notes reste disponible dans les boutons de la bannière et les captures ont été mises à jour.</p>
-        <p xml:lang="de">Der feste Hero-Bereich verwendet jetzt dasselbe Layout wie die anderen Soplos-Anwendungen 3.0, und virtuelle Maschinen verwenden WebKitGTK-Rendering im gemeinsamen Speicher, um leere oder teilweise gezeichnete Fenster zu vermeiden. Notizen bleibt in den Banner-Steuerelementen verfügbar, die Bildschirmfotos wurden aktualisiert.</p>
         <p xml:lang="pt">A faixa fixa usa agora o mesmo esquema das outras aplicações 3.0 do Soplos, e as máquinas virtuais usam renderização WebKitGTK em memória partilhada para evitar janelas vazias ou parcialmente pintadas. Notas continua disponível nos controles da faixa, e as capturas foram atualizadas.</p>
+        <p xml:lang="de">Der feste Hero-Bereich verwendet jetzt dasselbe Layout wie die anderen Soplos-Anwendungen 3.0, und virtuelle Maschinen verwenden WebKitGTK-Rendering im gemeinsamen Speicher, um leere oder teilweise gezeichnete Fenster zu vermeiden. Notizen bleibt in den Banner-Steuerelementen verfügbar, die Bildschirmfotos wurden aktualisiert.</p>
         <p xml:lang="it">La fascia fissa usa ora la stessa disposizione delle altre applicazioni 3.0 di Soplos e le macchine virtuali usano il rendering WebKitGTK in memoria condivisa per evitare finestre vuote o dipinte a metà. Note resta disponibile nei controlli della fascia e gli screenshot sono stati aggiornati.</p>
-        <p xml:lang="ro">Zona fixă principală folosește acum același aspect ca celelalte aplicații 3.0 Soplos, iar mașinile virtuale folosesc randarea WebKitGTK în memorie partajată pentru a evita ferestrele goale sau desenate parțial. Notițele rămân disponibile în controalele zonei, iar capturile au fost actualizate.</p>
         <p xml:lang="ru">Фиксированная верхняя панель теперь использует тот же макет, что и другие приложения Soplos 3.0, а виртуальные машины используют общий буфер WebKitGTK для избежания пустых или частично отрисованных окон. Заметки остаются доступными в кнопках панели, а снимки экрана обновлены.</p>
+        <p xml:lang="ro">Zona fixă principală folosește acum același aspect ca celelalte aplicații 3.0 Soplos, iar mașinile virtuale folosesc randarea WebKitGTK în memorie partajată pentru a evita ferestrele goale sau desenate parțial. Notițele rămân disponibile în controalele zonei, iar capturile au fost actualizate.</p>
         <ul>
           <li>Fixed: in virtual machines, WebKitGTK 2.54 keeps the renderer active and uses shared memory instead of disabling DMA-BUF.</li>
           <li xml:lang="es">Corregido: en máquinas virtuales, WebKitGTK 2.54 mantiene activo el renderizador y usa memoria compartida en lugar de desactivar DMA-BUF.</li>
           <li xml:lang="fr">Corrigé : dans les machines virtuelles, WebKitGTK 2.54 garde le moteur de rendu actif et utilise la mémoire partagée au lieu de désactiver DMA-BUF.</li>
-          <li xml:lang="de">Behoben: In virtuellen Maschinen hält WebKitGTK 2.54 den Renderer aktiv und verwendet gemeinsamen Speicher statt DMA-BUF zu deaktivieren.</li>
           <li xml:lang="pt">Corrigido: em máquinas virtuais, o WebKitGTK 2.54 mantém o renderizador ativo e usa memória partilhada em vez de desativar DMA-BUF.</li>
+          <li xml:lang="de">Behoben: In virtuellen Maschinen hält WebKitGTK 2.54 den Renderer aktiv und verwendet gemeinsamen Speicher statt DMA-BUF zu deaktivieren.</li>
           <li xml:lang="it">Risolto: nelle macchine virtuali, WebKitGTK 2.54 mantiene attivo il renderer e usa memoria condivisa invece di disattivare DMA-BUF.</li>
-          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 păstrează motorul de randare activ și folosește memorie partajată în loc să dezactiveze DMA-BUF.</li>
           <li xml:lang="ru">Исправлено: в виртуальных машинах WebKitGTK 2.54 оставляет отрисовщик активным и использует общую память вместо отключения DMA-BUF.</li>
+          <li xml:lang="ro">Corectat: în mașinile virtuale, WebKitGTK 2.54 păstrează motorul de randare activ și folosește memorie partajată în loc să dezactiveze DMA-BUF.</li>
           <li>Changed: the fixed hero banner now matches the 3.0 Soplos layout. Window controls float at the top right and Notes remains in the banner.</li>
           <li xml:lang="es">Cambiado: la cabecera fija coincide ahora con el diseño 3.0 de Soplos. Los controles flotan arriba a la derecha y Notas permanece en la cabecera.</li>
           <li xml:lang="fr">Modifié : la bannière fixe correspond désormais à la disposition 3.0 de Soplos. Les boutons flottent en haut à droite et Notes reste dans la bannière.</li>
-          <li xml:lang="de">Geändert: Der feste Hero-Bereich entspricht jetzt dem Soplos-Layout 3.0. Die Fensterschaltflächen schweben oben rechts und Notizen bleibt im Bereich.</li>
           <li xml:lang="pt">Alterado: a faixa fixa coincide agora com o esquema 3.0 do Soplos. Os controles ficam à direita no topo e Notas permanece na faixa.</li>
+          <li xml:lang="de">Geändert: Der feste Hero-Bereich entspricht jetzt dem Soplos-Layout 3.0. Die Fensterschaltflächen schweben oben rechts und Notizen bleibt im Bereich.</li>
           <li xml:lang="it">Modificato: l'intestazione fissa corrisponde ora al layout 3.0 di Soplos. I controlli restano in alto a destra e Note resta nell'intestazione.</li>
-          <li xml:lang="ro">Modificat: zona principală fixă corespunde acum aspectului 3.0 Soplos. Butoanele ferestrei plutesc în dreapta sus, iar Notițe rămâne în zonă.</li>
           <li xml:lang="ru">Изменено: фиксированная верхняя панель теперь соответствует макету Soplos 3.0. Кнопки окна находятся справа вверху, а Заметки остаются на панели.</li>
+          <li xml:lang="ro">Modificat: zona principală fixă corespunde acum aspectului 3.0 Soplos. Butoanele ferestrei plutesc în dreapta sus, iar Notițe rămâne în zonă.</li>
           <li>Changed: the screenshot set has been updated.</li>
           <li xml:lang="es">Cambiado: el conjunto de capturas de pantalla se ha actualizado.</li>
           <li xml:lang="fr">Modifié : les captures d’écran ont été mises à jour.</li>
-          <li xml:lang="de">Geändert: Die Bildschirmfotos wurden aktualisiert.</li>
           <li xml:lang="pt">Alterado: o conjunto de capturas de ecrã foi atualizado.</li>
+          <li xml:lang="de">Geändert: Die Bildschirmfotos wurden aktualisiert.</li>
           <li xml:lang="it">Modificato: la raccolta di screenshot è stata aggiornata.</li>
-          <li xml:lang="ro">Modificat: setul de capturi de ecran a fost actualizat.</li>
           <li xml:lang="ru">Изменено: набор снимков экрана обновлён.</li>
+          <li xml:lang="ro">Modificat: setul de capturi de ecran a fost actualizat.</li>
         </ul>
       </description>
     </release>
     <release version="3.0.0" date="2026-11-17">
       <description>
         <p>First stable release.</p>
+        <p xml:lang="es">Primera versión estable.</p>
+        <p xml:lang="fr">Première version stable.</p>
+        <p xml:lang="pt">Primeira versão estável.</p>
+        <p xml:lang="de">Erste stabile Version.</p>
+        <p xml:lang="it">Prima versione stabile.</p>
+        <p xml:lang="ru">Первая стабильная версия.</p>
+        <p xml:lang="ro">Prima versiune stabilă.</p>
       </description>
     </release>
     <release version="3.0.0-5-beta" date="2026-11-15">
       <description>
         <p>Detecting other operating systems shows its real state when the setting is not in the GRUB configuration, and turning it on takes effect the first time.</p>
+        <p xml:lang="es">La detección de otros sistemas operativos muestra su estado real cuando el ajuste no está en la configuración de GRUB, y al activarla surte efecto a la primera.</p>
+        <p xml:lang="fr">La détection des autres systèmes d'exploitation affiche son état réel lorsque le réglage est absent de la configuration de GRUB, et son activation prend effet dès la première fois.</p>
+        <p xml:lang="pt">A deteção de outros sistemas operativos mostra o estado real quando a definição não está na configuração do GRUB, e ao ativá-la tem efeito logo à primeira.</p>
+        <p xml:lang="de">Die Erkennung anderer Betriebssysteme zeigt ihren tatsächlichen Zustand, wenn die Einstellung nicht in der GRUB-Konfiguration steht, und das Einschalten wirkt gleich beim ersten Mal.</p>
+        <p xml:lang="it">Il rilevamento di altri sistemi operativi mostra lo stato reale quando l'impostazione non è nella configurazione di GRUB, e attivandolo ha effetto al primo tentativo.</p>
+        <p xml:lang="ru">Поиск других операционных систем показывает своё настоящее состояние, когда этого параметра нет в настройках GRUB, а его включение срабатывает с первого раза.</p>
+        <p xml:lang="ro">Detectarea altor sisteme de operare își arată starea reală când opțiunea nu se află în configurația GRUB, iar activarea ei are efect de prima dată.</p>
       </description>
     </release>
     <release version="3.0.0-4-beta" date="2026-11-04">
       <description>
         <p>The application metadata points to the installed launcher, and the manual page is the same in the project and in the package.</p>
+        <p xml:lang="es">Los metadatos de la aplicación apuntan al lanzador instalado, y la página de manual es la misma en el proyecto y en el paquete.</p>
+        <p xml:lang="fr">Les métadonnées de l'application pointent vers le lanceur installé, et la page de manuel est la même dans le projet et dans le paquet.</p>
+        <p xml:lang="pt">Os metadados da aplicação apontam para o lançador instalado, e a página de manual é a mesma no projeto e no pacote.</p>
+        <p xml:lang="de">Die Metadaten der Anwendung verweisen auf den installierten Starter, und die Handbuchseite ist im Projekt und im Paket dieselbe.</p>
+        <p xml:lang="it">I metadati dell'applicazione puntano al lanciatore installato e la pagina di manuale è la stessa nel progetto e nel pacchetto.</p>
+        <p xml:lang="ru">Метаданные приложения указывают на установленный ярлык запуска, а страница руководства одинакова в проекте и в пакете.</p>
+        <p xml:lang="ro">Metadatele aplicației indică lansatorul instalat, iar pagina de manual este aceeași în proiect și în pachet.</p>
       </description>
     </release>
     <release version="3.0.0-3-beta" date="2026-10-29">
       <description>
         <p>The window no longer has the frame of the system: it is a card with rounded corners and its own minimize, maximize and close buttons.</p>
+        <p xml:lang="es">La ventana ya no tiene el marco del sistema: es una tarjeta con esquinas redondeadas y sus propios botones de minimizar, maximizar y cerrar.</p>
+        <p xml:lang="fr">La fenêtre n'a plus le cadre du système : c'est une carte aux coins arrondis avec ses propres boutons pour réduire, agrandir et fermer.</p>
+        <p xml:lang="pt">A janela deixa de ter a moldura do sistema: é um cartão com cantos arredondados e os seus próprios botões de minimizar, maximizar e fechar.</p>
+        <p xml:lang="de">Das Fenster hat nicht mehr den Rahmen des Systems: Es ist eine Karte mit abgerundeten Ecken und eigenen Schaltflächen zum Minimieren, Maximieren und Schließen.</p>
+        <p xml:lang="it">La finestra non ha più la cornice del sistema: è una scheda con angoli arrotondati e propri pulsanti per ridurre, ingrandire e chiudere.</p>
+        <p xml:lang="ru">У окна больше нет системной рамки: это карточка со скруглёнными углами и собственными кнопками сворачивания, разворачивания и закрытия.</p>
+        <p xml:lang="ro">Fereastra nu mai are rama sistemului: este un panou cu colțuri rotunjite și propriile butoane de minimizare, maximizare și închidere.</p>
       </description>
     </release>
     <release version="3.0.0-2-beta" date="2026-10-28">
       <description>
         <p>New application icon, new hero image and new screenshots, taken with the interface in English.</p>
+        <p xml:lang="es">Icono nuevo de la aplicación, imagen de cabecera nueva y capturas nuevas, tomadas con la interfaz en inglés.</p>
+        <p xml:lang="fr">Nouvelle icône de l'application, nouvelle image de bannière et nouvelles captures d'écran, prises avec l'interface en anglais.</p>
+        <p xml:lang="pt">Novo ícone da aplicação, nova imagem de cabeçalho e novas capturas de ecrã, feitas com a interface em inglês.</p>
+        <p xml:lang="de">Neues Anwendungssymbol, neues Kopfbild und neue Bildschirmfotos mit englischer Oberfläche.</p>
+        <p xml:lang="it">Nuova icona dell'applicazione, nuova immagine di intestazione e nuove schermate, acquisite con l'interfaccia in inglese.</p>
+        <p xml:lang="ru">Новый значок приложения, новое изображение в шапке и новые снимки экрана с интерфейсом на английском.</p>
+        <p xml:lang="ro">Pictogramă nouă a aplicației, imagine de antet nouă și capturi de ecran noi, făcute cu interfața în engleză.</p>
       </description>
     </release>
     <release version="3.0.0-1-beta" date="2026-10-25">
       <description>
         <p>The theme cards now show which theme will be used, turned off or removed once the pending changes are applied. Fixed Apply all doing nothing after a finished run, and the layout of the buttons of the backup dialog.</p>
+        <p xml:lang="es">Las tarjetas de temas muestran ahora qué tema se usará, desactivará o eliminará al aplicar los cambios pendientes. Corregido que Aplicar todo no hiciera nada tras una ejecución terminada, y la disposición de los botones del diálogo de copia de seguridad.</p>
+        <p xml:lang="fr">Les cartes des thèmes indiquent désormais quel thème sera utilisé, désactivé ou supprimé après application des changements en attente. Correction de Tout appliquer, sans effet après une exécution terminée, et de la disposition des boutons de la boîte de dialogue de sauvegarde.</p>
+        <p xml:lang="pt">Os cartões dos temas mostram agora que tema será usado, desativado ou removido ao aplicar as alterações pendentes. Corrigido o Aplicar tudo, que nada fazia após uma execução terminada, e a disposição dos botões da janela de cópia de segurança.</p>
+        <p xml:lang="de">Die Themenkarten zeigen jetzt, welches Thema nach dem Anwenden der ausstehenden Änderungen verwendet, deaktiviert oder entfernt wird. Behoben: Alles anwenden tat nach einem abgeschlossenen Durchlauf nichts; außerdem die Anordnung der Schaltflächen im Sicherungsdialog.</p>
+        <p xml:lang="it">Le schede dei temi mostrano ora quale tema sarà usato, disattivato o rimosso applicando le modifiche in sospeso. Corretti Applica tutto, che non faceva nulla dopo un'esecuzione conclusa, e la disposizione dei pulsanti della finestra di backup.</p>
+        <p xml:lang="ru">Карточки тем теперь показывают, какая тема будет использована, отключена или удалена после применения ожидающих изменений. Исправлено: «Применить всё» ничего не делало после завершённого выполнения; также исправлено расположение кнопок в окне резервной копии.</p>
+        <p xml:lang="ro">Cardurile temelor arată acum ce temă va fi folosită, dezactivată sau ștearsă după aplicarea modificărilor în așteptare. S-au corectat Aplică tot, care nu făcea nimic după o execuție încheiată, și așezarea butoanelor din dialogul de copie de siguranță.</p>
       </description>
     </release>
     <release version="3.0.0-beta" date="2026-10-24">
       <description>
         <p>Changes from every page now wait in a bar at the bottom and are applied together with a single password and a single update-grub, with a progress bar and a log of what is happening.</p>
+        <p xml:lang="es">Los cambios de todas las páginas esperan ahora en una barra inferior y se aplican juntos con una sola contraseña y un solo update-grub, con barra de progreso y registro de lo que ocurre.</p>
+        <p xml:lang="fr">Les changements de toutes les pages attendent désormais dans une barre en bas et sont appliqués ensemble avec un seul mot de passe et un seul update-grub, avec une barre de progression et un journal des opérations.</p>
+        <p xml:lang="pt">As alterações de todas as páginas aguardam agora numa barra inferior e são aplicadas em conjunto com uma única palavra-passe e um único update-grub, com barra de progresso e registo do que acontece.</p>
+        <p xml:lang="de">Änderungen aller Seiten warten jetzt in einer Leiste am unteren Rand und werden gemeinsam mit einem einzigen Passwort und einem einzigen update-grub angewendet, mit Fortschrittsbalken und Protokoll.</p>
+        <p xml:lang="it">Le modifiche di tutte le pagine attendono ora in una barra in basso e vengono applicate insieme con una sola password e un solo update-grub, con barra di avanzamento e registro delle operazioni.</p>
+        <p xml:lang="ru">Изменения со всех страниц теперь ждут в панели внизу и применяются вместе с одним паролем и одним запуском update-grub, с индикатором выполнения и журналом.</p>
+        <p xml:lang="ro">Modificările din toate paginile așteaptă acum într-o bară în partea de jos și se aplică împreună, cu o singură parolă și un singur update-grub, cu bară de progres și jurnal.</p>
       </description>
     </release>
     <release version="3.0.0-alpha" date="2026-10-24">
       <description>
         <p>Full rewrite of Soplos GRUB Editor, from Python 3 and GTK3 to Tauri 2 with a Rust backend and a Svelte frontend. The window no longer runs as root.</p>
+        <p xml:lang="es">Reescritura completa de Soplos GRUB Editor, de Python 3 y GTK3 a Tauri 2 con backend en Rust e interfaz en Svelte. La ventana ya no se ejecuta como root.</p>
+        <p xml:lang="fr">Réécriture complète de Soplos GRUB Editor, de Python 3 et GTK3 vers Tauri 2 avec un backend en Rust et une interface en Svelte. La fenêtre ne s'exécute plus en root.</p>
+        <p xml:lang="pt">Reescrita completa do Soplos GRUB Editor, de Python 3 e GTK3 para Tauri 2 com backend em Rust e interface em Svelte. A janela deixa de correr como root.</p>
+        <p xml:lang="de">Vollständige Neuentwicklung von Soplos GRUB Editor, von Python 3 und GTK3 zu Tauri 2 mit Rust-Backend und Svelte-Oberfläche. Das Fenster läuft nicht mehr als root.</p>
+        <p xml:lang="it">Riscrittura completa di Soplos GRUB Editor, da Python 3 e GTK3 a Tauri 2 con backend in Rust e interfaccia in Svelte. La finestra non viene più eseguita come root.</p>
+        <p xml:lang="ru">Soplos GRUB Editor полностью переписан: вместо Python 3 и GTK3 — Tauri 2 с бэкендом на Rust и интерфейсом на Svelte. Окно больше не работает от root.</p>
+        <p xml:lang="ro">Rescriere completă a Soplos GRUB Editor, de la Python 3 și GTK3 la Tauri 2, cu backend în Rust și interfață în Svelte. Fereastra nu mai rulează ca root.</p>
       </description>
     </release>
   </releases>

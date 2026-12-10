@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261210T085202
+Time: 20261210T095616
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1103,48 +1103,109 @@ Provides:
 Screenshots:
   - default: true
     caption:
-      C: "General settings: the default boot mode, the timeout and the screen resolution"
+      C: "General settings: boot mode, timeout, resolution and kernel video mode"
+      de: "Allgemeine Einstellungen: Standard-Startmodus, Wartezeit, Bildschirmauflösung und Videomodus des Kernels"
+      es: "Ajustes generales: modo de arranque por defecto, tiempo de espera, resolución de pantalla y modo de vídeo del kernel"
+      fr: "Réglages généraux : mode de démarrage par défaut, délai, résolution de l'écran et mode vidéo du noyau"
+      it: "Impostazioni generali: modalità di avvio predefinita, timeout, risoluzione dello schermo e modalità video del kernel"
+      pt: "Definições gerais: modo de arranque por defeito, tempo de espera, resolução do ecrã e modo de vídeo do kernel"
+      ro: "Setări generale: modul implicit de pornire, timpul de așteptare, rezoluția ecranului și modul video al kernelului"
+      ru: "Общие настройки: режим загрузки по умолчанию, время ожидания, разрешение экрана и видеорежим ядра"
     source-image:
       url: "soplos-grub-editor/screenshots/screenshot01.png"
       width: 1000
       height: 712
   - caption:
       C: "General settings: menu options and kernel parameters"
+      de: "Allgemeine Einstellungen: Menüoptionen und Kernel-Parameter"
+      es: "Ajustes generales: opciones del menú y parámetros del kernel"
+      fr: "Réglages généraux : options du menu et paramètres du noyau"
+      it: "Impostazioni generali: opzioni del menu e parametri del kernel"
+      pt: "Definições gerais: opções do menu e parâmetros do kernel"
+      ro: "Setări generale: opțiunile meniului și parametrii kernelului"
+      ru: "Общие настройки: параметры меню и параметры ядра"
     source-image:
       url: "soplos-grub-editor/screenshots/screenshot02.png"
       width: 1000
       height: 712
   - caption:
       C: "Boot entries: kernels, memtest and firmware, with a switch for each one that can be changed"
+      de: "Booteinträge: Kernel, Memtest und Firmware, mit einem Schalter für jeden änderbaren Eintrag"
+      es: "Entradas de arranque: kernels, memtest y firmware, con un interruptor en cada una que se puede cambiar"
+      fr: "Entrées de démarrage : noyaux, memtest et micrologiciel, avec un interrupteur pour chacune de celles qui sont modifiables"
+      it: "Voci di avvio: kernel, memtest e firmware, con un interruttore per ognuna di quelle modificabili"
+      pt: "Entradas de arranque: kernels, memtest e firmware, com um interruptor em cada uma que pode ser alterada"
+      ro: "Intrări de boot: kerneluri, memtest și firmware, cu un comutator la fiecare care poate fi modificată"
+      ru: "Пункты загрузки: ядра, memtest и прошивка, с переключателем у каждого изменяемого пункта"
     source-image:
       url: "soplos-grub-editor/screenshots/screenshot03.png"
       width: 1000
       height: 712
   - caption:
       C: "Appearance: the installed themes, with the one in use marked"
+      de: "Erscheinungsbild: die installierten Themen, das verwendete ist markiert"
+      es: "Apariencia: los temas instalados, con el que está en uso marcado"
+      fr: "Apparence : les thèmes installés, avec celui utilisé mis en évidence"
+      it: "Aspetto: i temi installati, con quello in uso evidenziato"
+      pt: "Aparência: os temas instalados, com o que está em uso assinalado"
+      ro: "Aspect: temele instalate, cu cea folosită marcată"
+      ru: "Внешний вид: установленные темы с отметкой используемой"
     source-image:
       url: "soplos-grub-editor/screenshots/screenshot04.png"
       width: 1000
       height: 712
   - caption:
       C: "Appearance: how the menu will look with the chosen background and colors"
+      de: "Erscheinungsbild: so sieht das Menü mit dem gewählten Hintergrund und den Farben aus"
+      es: "Apariencia: cómo quedará el menú con el fondo y los colores elegidos"
+      fr: "Apparence : aperçu du menu avec le fond et les couleurs choisis"
+      it: "Aspetto: come apparirà il menu con lo sfondo e i colori scelti"
+      pt: "Aparência: como ficará o menu com o fundo e as cores escolhidos"
+      ro: "Aspect: cum va arăta meniul cu fundalul și culorile alese"
+      ru: "Внешний вид: как будет выглядеть меню с выбранными фоном и цветами"
     source-image:
       url: "soplos-grub-editor/screenshots/screenshot05.png"
       width: 1000
       height: 712
   - caption:
       C: "Appearance: the background image and the colors of the menu"
+      de: "Erscheinungsbild: Hintergrundbild und Farben des Menüs"
+      es: "Apariencia: la imagen de fondo y los colores del menú"
+      fr: "Apparence : l'image de fond et les couleurs du menu"
+      it: "Aspetto: l'immagine di sfondo e i colori del menu"
+      pt: "Aparência: a imagem de fundo e as cores do menu"
+      ro: "Aspect: imaginea de fundal și culorile meniului"
+      ru: "Внешний вид: фоновое изображение и цвета меню"
     source-image:
       url: "soplos-grub-editor/screenshots/screenshot06.png"
       width: 1000
       height: 712
   - caption:
       C: "Appearance: converting a font to GRUB's format and choosing the installed ones"
+      de: "Erscheinungsbild: eine Schrift in das GRUB-Format umwandeln und installierte Schriften auswählen"
+      es: "Apariencia: convertir una fuente al formato de GRUB y elegir entre las instaladas"
+      fr: "Apparence : convertir une police au format de GRUB et choisir parmi celles installées"
+      it: "Aspetto: convertire un font nel formato di GRUB e scegliere tra quelli installati"
+      pt: "Aparência: converter um tipo de letra para o formato do GRUB e escolher entre os instalados"
+      ro: "Aspect: convertirea unui font în formatul GRUB și alegerea celor instalate"
+      ru: "Внешний вид: преобразование шрифта в формат GRUB и выбор установленных"
     source-image:
       url: "soplos-grub-editor/screenshots/screenshot07.png"
       width: 1000
       height: 712
 Releases:
+  - version: "3.0.0-3"
+    type: stable
+    unix-timestamp: 1796860800
+    description:
+      C: "<p>Kernel video mode selector and a fix for Last installed kernel.</p><ul><li>Added: kernel video mode selector next to the screen resolution (default, keep or text).</li><li>Fixed: Last installed kernel starts the kernel installed most recently, whatever its name.</li><li>Changed: lower hero banner and new screenshots.</li></ul>"
+      de: "<p>Auswahl für den Videomodus des Kernels und eine Korrektur für Zuletzt installierter Kernel.</p><ul><li>Neu: Auswahl für den Videomodus des Kernels neben der Bildschirmauflösung (Standard, keep oder text).</li><li>Behoben: Zuletzt installierter Kernel startet den zuletzt installierten Kernel, unabhängig von seinem Namen.</li><li>Geändert: niedrigerer Kopfbereich und neue Bildschirmfotos.</li></ul>"
+      es: "<p>Selector del modo de vídeo del kernel y arreglo de Último kernel instalado.</p><ul><li>Añadido: selector del modo de vídeo del kernel junto a la resolución de pantalla (predeterminado, keep o text).</li><li>Corregido: Último kernel instalado arranca el kernel instalado más recientemente, se llame como se llame.</li><li>Cambiado: cabecera más baja y capturas nuevas.</li></ul>"
+      fr: "<p>Sélecteur du mode vidéo du noyau et correction de Dernier noyau installé.</p><ul><li>Ajouté : sélecteur du mode vidéo du noyau à côté de la résolution de l'écran (par défaut, keep ou text).</li><li>Corrigé : Dernier noyau installé démarre le noyau installé le plus récemment, quel que soit son nom.</li><li>Modifié : bannière moins haute et nouvelles captures d'écran.</li></ul>"
+      it: "<p>Selettore della modalità video del kernel e correzione di Ultimo kernel installato.</p><ul><li>Aggiunto: selettore della modalità video del kernel accanto alla risoluzione dello schermo (predefinito, keep o text).</li><li>Risolto: Ultimo kernel installato avvia il kernel installato più di recente, qualunque sia il suo nome.</li><li>Modificato: intestazione più bassa e nuove schermate.</li></ul>"
+      pt: "<p>Seletor do modo de vídeo do kernel e correção de Último kernel instalado.</p><ul><li>Adicionado: seletor do modo de vídeo do kernel ao lado da resolução do ecrã (predefinido, keep ou text).</li><li>Corrigido: Último kernel instalado arranca o kernel instalado mais recentemente, qualquer que seja o nome.</li><li>Alterado: faixa superior mais baixa e novas capturas de ecrã.</li></ul>"
+      ro: "<p>Selector pentru modul video al kernelului și o corecție pentru Ultimul kernel instalat.</p><ul><li>Adăugat: selector pentru modul video al kernelului lângă rezoluția ecranului (implicit, keep sau text).</li><li>Corectat: Ultimul kernel instalat pornește kernelul instalat cel mai recent, indiferent de nume.</li><li>Modificat: zona de antet mai joasă și capturi de ecran noi.</li></ul>"
+      ru: "<p>Выбор видеорежима ядра и исправление режима «Последнее установленное ядро».</p><ul><li>Добавлено: выбор видеорежима ядра рядом с разрешением экрана (по умолчанию, keep или text).</li><li>Исправлено: «Последнее установленное ядро» загружает ядро, установленное последним, как бы оно ни называлось.</li><li>Изменено: верхняя панель стала ниже, снимки экрана обновлены.</li></ul>"
   - version: "3.0.0-2"
     type: stable
     unix-timestamp: 1796774400
@@ -1174,41 +1235,97 @@ Releases:
     unix-timestamp: 1794873600
     description:
       C: "<p>First stable release.</p>"
+      de: "<p>Erste stabile Version.</p>"
+      es: "<p>Primera versión estable.</p>"
+      fr: "<p>Première version stable.</p>"
+      it: "<p>Prima versione stabile.</p>"
+      pt: "<p>Primeira versão estável.</p>"
+      ro: "<p>Prima versiune stabilă.</p>"
+      ru: "<p>Первая стабильная версия.</p>"
   - version: "3.0.0-5-beta"
     type: stable
     unix-timestamp: 1794700800
     description:
       C: "<p>Detecting other operating systems shows its real state when the setting is not in the GRUB configuration, and turning it on takes effect the first time.</p>"
+      de: "<p>Die Erkennung anderer Betriebssysteme zeigt ihren tatsächlichen Zustand, wenn die Einstellung nicht in der GRUB-Konfiguration steht, und das Einschalten wirkt gleich beim ersten Mal.</p>"
+      es: "<p>La detección de otros sistemas operativos muestra su estado real cuando el ajuste no está en la configuración de GRUB, y al activarla surte efecto a la primera.</p>"
+      fr: "<p>La détection des autres systèmes d'exploitation affiche son état réel lorsque le réglage est absent de la configuration de GRUB, et son activation prend effet dès la première fois.</p>"
+      it: "<p>Il rilevamento di altri sistemi operativi mostra lo stato reale quando l'impostazione non è nella configurazione di GRUB, e attivandolo ha effetto al primo tentativo.</p>"
+      pt: "<p>A deteção de outros sistemas operativos mostra o estado real quando a definição não está na configuração do GRUB, e ao ativá-la tem efeito logo à primeira.</p>"
+      ro: "<p>Detectarea altor sisteme de operare își arată starea reală când opțiunea nu se află în configurația GRUB, iar activarea ei are efect de prima dată.</p>"
+      ru: "<p>Поиск других операционных систем показывает своё настоящее состояние, когда этого параметра нет в настройках GRUB, а его включение срабатывает с первого раза.</p>"
   - version: "3.0.0-4-beta"
     type: stable
     unix-timestamp: 1793750400
     description:
       C: "<p>The application metadata points to the installed launcher, and the manual page is the same in the project and in the package.</p>"
+      de: "<p>Die Metadaten der Anwendung verweisen auf den installierten Starter, und die Handbuchseite ist im Projekt und im Paket dieselbe.</p>"
+      es: "<p>Los metadatos de la aplicación apuntan al lanzador instalado, y la página de manual es la misma en el proyecto y en el paquete.</p>"
+      fr: "<p>Les métadonnées de l'application pointent vers le lanceur installé, et la page de manuel est la même dans le projet et dans le paquet.</p>"
+      it: "<p>I metadati dell'applicazione puntano al lanciatore installato e la pagina di manuale è la stessa nel progetto e nel pacchetto.</p>"
+      pt: "<p>Os metadados da aplicação apontam para o lançador instalado, e a página de manual é a mesma no projeto e no pacote.</p>"
+      ro: "<p>Metadatele aplicației indică lansatorul instalat, iar pagina de manual este aceeași în proiect și în pachet.</p>"
+      ru: "<p>Метаданные приложения указывают на установленный ярлык запуска, а страница руководства одинакова в проекте и в пакете.</p>"
   - version: "3.0.0-3-beta"
     type: stable
     unix-timestamp: 1793232000
     description:
       C: "<p>The window no longer has the frame of the system: it is a card with rounded corners and its own minimize, maximize and close buttons.</p>"
+      de: "<p>Das Fenster hat nicht mehr den Rahmen des Systems: Es ist eine Karte mit abgerundeten Ecken und eigenen Schaltflächen zum Minimieren, Maximieren und Schließen.</p>"
+      es: "<p>La ventana ya no tiene el marco del sistema: es una tarjeta con esquinas redondeadas y sus propios botones de minimizar, maximizar y cerrar.</p>"
+      fr: "<p>La fenêtre n'a plus le cadre du système : c'est une carte aux coins arrondis avec ses propres boutons pour réduire, agrandir et fermer.</p>"
+      it: "<p>La finestra non ha più la cornice del sistema: è una scheda con angoli arrotondati e propri pulsanti per ridurre, ingrandire e chiudere.</p>"
+      pt: "<p>A janela deixa de ter a moldura do sistema: é um cartão com cantos arredondados e os seus próprios botões de minimizar, maximizar e fechar.</p>"
+      ro: "<p>Fereastra nu mai are rama sistemului: este un panou cu colțuri rotunjite și propriile butoane de minimizare, maximizare și închidere.</p>"
+      ru: "<p>У окна больше нет системной рамки: это карточка со скруглёнными углами и собственными кнопками сворачивания, разворачивания и закрытия.</p>"
   - version: "3.0.0-2-beta"
     type: stable
     unix-timestamp: 1793145600
     description:
       C: "<p>New application icon, new hero image and new screenshots, taken with the interface in English.</p>"
+      de: "<p>Neues Anwendungssymbol, neues Kopfbild und neue Bildschirmfotos mit englischer Oberfläche.</p>"
+      es: "<p>Icono nuevo de la aplicación, imagen de cabecera nueva y capturas nuevas, tomadas con la interfaz en inglés.</p>"
+      fr: "<p>Nouvelle icône de l'application, nouvelle image de bannière et nouvelles captures d'écran, prises avec l'interface en anglais.</p>"
+      it: "<p>Nuova icona dell'applicazione, nuova immagine di intestazione e nuove schermate, acquisite con l'interfaccia in inglese.</p>"
+      pt: "<p>Novo ícone da aplicação, nova imagem de cabeçalho e novas capturas de ecrã, feitas com a interface em inglês.</p>"
+      ro: "<p>Pictogramă nouă a aplicației, imagine de antet nouă și capturi de ecran noi, făcute cu interfața în engleză.</p>"
+      ru: "<p>Новый значок приложения, новое изображение в шапке и новые снимки экрана с интерфейсом на английском.</p>"
   - version: "3.0.0-1-beta"
     type: stable
     unix-timestamp: 1792886400
     description:
       C: "<p>The theme cards now show which theme will be used, turned off or removed once the pending changes are applied. Fixed Apply all doing nothing after a finished run, and the layout of the buttons of the backup dialog.</p>"
+      de: "<p>Die Themenkarten zeigen jetzt, welches Thema nach dem Anwenden der ausstehenden Änderungen verwendet, deaktiviert oder entfernt wird. Behoben: Alles anwenden tat nach einem abgeschlossenen Durchlauf nichts; außerdem die Anordnung der Schaltflächen im Sicherungsdialog.</p>"
+      es: "<p>Las tarjetas de temas muestran ahora qué tema se usará, desactivará o eliminará al aplicar los cambios pendientes. Corregido que Aplicar todo no hiciera nada tras una ejecución terminada, y la disposición de los botones del diálogo de copia de seguridad.</p>"
+      fr: "<p>Les cartes des thèmes indiquent désormais quel thème sera utilisé, désactivé ou supprimé après application des changements en attente. Correction de Tout appliquer, sans effet après une exécution terminée, et de la disposition des boutons de la boîte de dialogue de sauvegarde.</p>"
+      it: "<p>Le schede dei temi mostrano ora quale tema sarà usato, disattivato o rimosso applicando le modifiche in sospeso. Corretti Applica tutto, che non faceva nulla dopo un'esecuzione conclusa, e la disposizione dei pulsanti della finestra di backup.</p>"
+      pt: "<p>Os cartões dos temas mostram agora que tema será usado, desativado ou removido ao aplicar as alterações pendentes. Corrigido o Aplicar tudo, que nada fazia após uma execução terminada, e a disposição dos botões da janela de cópia de segurança.</p>"
+      ro: "<p>Cardurile temelor arată acum ce temă va fi folosită, dezactivată sau ștearsă după aplicarea modificărilor în așteptare. S-au corectat Aplică tot, care nu făcea nimic după o execuție încheiată, și așezarea butoanelor din dialogul de copie de siguranță.</p>"
+      ru: "<p>Карточки тем теперь показывают, какая тема будет использована, отключена или удалена после применения ожидающих изменений. Исправлено: «Применить всё» ничего не делало после завершённого выполнения; также исправлено расположение кнопок в окне резервной копии.</p>"
   - version: "3.0.0-beta"
     type: stable
     unix-timestamp: 1792800000
     description:
       C: "<p>Changes from every page now wait in a bar at the bottom and are applied together with a single password and a single update-grub, with a progress bar and a log of what is happening.</p>"
+      de: "<p>Änderungen aller Seiten warten jetzt in einer Leiste am unteren Rand und werden gemeinsam mit einem einzigen Passwort und einem einzigen update-grub angewendet, mit Fortschrittsbalken und Protokoll.</p>"
+      es: "<p>Los cambios de todas las páginas esperan ahora en una barra inferior y se aplican juntos con una sola contraseña y un solo update-grub, con barra de progreso y registro de lo que ocurre.</p>"
+      fr: "<p>Les changements de toutes les pages attendent désormais dans une barre en bas et sont appliqués ensemble avec un seul mot de passe et un seul update-grub, avec une barre de progression et un journal des opérations.</p>"
+      it: "<p>Le modifiche di tutte le pagine attendono ora in una barra in basso e vengono applicate insieme con una sola password e un solo update-grub, con barra di avanzamento e registro delle operazioni.</p>"
+      pt: "<p>As alterações de todas as páginas aguardam agora numa barra inferior e são aplicadas em conjunto com uma única palavra-passe e um único update-grub, com barra de progresso e registo do que acontece.</p>"
+      ro: "<p>Modificările din toate paginile așteaptă acum într-o bară în partea de jos și se aplică împreună, cu o singură parolă și un singur update-grub, cu bară de progres și jurnal.</p>"
+      ru: "<p>Изменения со всех страниц теперь ждут в панели внизу и применяются вместе с одним паролем и одним запуском update-grub, с индикатором выполнения и журналом.</p>"
   - version: "3.0.0-alpha"
     type: stable
     unix-timestamp: 1792800000
     description:
       C: "<p>Full rewrite of Soplos GRUB Editor, from Python 3 and GTK3 to Tauri 2 with a Rust backend and a Svelte frontend. The window no longer runs as root.</p>"
+      de: "<p>Vollständige Neuentwicklung von Soplos GRUB Editor, von Python 3 und GTK3 zu Tauri 2 mit Rust-Backend und Svelte-Oberfläche. Das Fenster läuft nicht mehr als root.</p>"
+      es: "<p>Reescritura completa de Soplos GRUB Editor, de Python 3 y GTK3 a Tauri 2 con backend en Rust e interfaz en Svelte. La ventana ya no se ejecuta como root.</p>"
+      fr: "<p>Réécriture complète de Soplos GRUB Editor, de Python 3 et GTK3 vers Tauri 2 avec un backend en Rust et une interface en Svelte. La fenêtre ne s'exécute plus en root.</p>"
+      it: "<p>Riscrittura completa di Soplos GRUB Editor, da Python 3 e GTK3 a Tauri 2 con backend in Rust e interfaccia in Svelte. La finestra non viene più eseguita come root.</p>"
+      pt: "<p>Reescrita completa do Soplos GRUB Editor, de Python 3 e GTK3 para Tauri 2 com backend em Rust e interface em Svelte. A janela deixa de correr como root.</p>"
+      ro: "<p>Rescriere completă a Soplos GRUB Editor, de la Python 3 și GTK3 la Tauri 2, cu backend în Rust și interfață în Svelte. Fereastra nu mai rulează ca root.</p>"
+      ru: "<p>Soplos GRUB Editor полностью переписан: вместо Python 3 и GTK3 — Tauri 2 с бэкендом на Rust и интерфейсом на Svelte. Окно больше не работает от root.</p>"
 ContentRating:
   oars-1.1: {}
 ---
