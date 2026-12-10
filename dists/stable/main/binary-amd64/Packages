@@ -599,6 +599,23 @@ MD5sum: 1d3ebf66253b483ce49052da112666fa
 Description: Build and install Linux kernels on Soplos Linux
  Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
 
+Package: soplos-limine-editor
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 6460
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, limine-soplos (>= 1.0.1), libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-limine-editor/soplos-limine-editor_3.0.0_amd64.deb
+Size: 2904798
+SHA256: ae18d4785893fa11055a132eed112ee3db06ec531d1240f6a5385ea97533df8e
+SHA1: 39752611a4cc6cc698d6d37c748c48d621b68270
+MD5sum: 029543946e87fe2aa17c5bc75f8a7850
+Description: Graphical editor for the Limine boot loader of Soplos Linux
+ Configure the Limine boot menu of Soplos Linux: timeout and default entry, kernel parameters, custom entries, background and colors.
+
 Package: soplos-limine-theme
 Version: 2.0.1
 Architecture: all
@@ -650,6 +667,23 @@ SHA1: fc30e0e8d5ea4e1b8854472af94d5947dd51f84f
 MD5sum: 854814407a5c1a0edf6328899ad306d5
 Description: Themes and layout manager for Soplos Linux Plasma
  Soplos Look Manager changes how Soplos Linux Tyson looks: global themes, wallpapers, icons, cursors, the panel layout, the start-up screen and the Plasma Login Manager.
+
+Package: soplos-panel
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 11977
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, apt, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-panel/soplos-panel_3.0.0_amd64.deb
+Size: 8427712
+SHA256: a97219b350548ae339a8c0478de88d0a09902ecfd8388cd88362404dacb25163
+SHA1: b0d582dd6c092b21ac1e62b0c34eb510697c4693
+MD5sum: c54581ee56f2cfc334f90576ab7f3af8
+Description: The applications of Soplos Linux in one place
+ Discover what each Soplos Linux application does and install the ones that fit your desktop and boot loader.
 
 Package: soplos-plasma-classic-black-theme
 Version: 0.0.3-8
@@ -837,6 +871,24 @@ SHA1: 490aca95a138e953ba2539b2d0e485bacfeb8826
 MD5sum: b96592b0bdf9340972c05e451f0d2e36
 Description: Systemd service manager for Soplos Linux
  Control, enable and inspect the systemd services and timers of the computer, read the system and per-service logs, see what slows the boot down, and diagnose and repair what is broken, with a history of every change that can be undone.
+
+Package: soplos-systemd-boot-editor
+Version: 3.0.0
+Architecture: amd64
+Installed-Size: 6427
+Maintainer: Sergi Perich <info@soploslinux.com>
+Homepage: https://soplos.org
+Depends: pkexec, systemd-boot, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: sbsigntool
+Priority: optional
+Section: admin
+Filename: pool/main/s/soplos-systemd-boot-editor/soplos-systemd-boot-editor_3.0.0_amd64.deb
+Size: 2895984
+SHA256: fde902f6da630b1719bb3b10d6dcb33c79c437a44154306f257f1477dcd0fe80
+SHA1: 60f275bce711f79b4ca37bc17f6356367a1d8bd9
+MD5sum: 1b9a3821e06a02fe8888a4dbf534d411
+Description: Graphical editor for systemd-boot on Soplos Linux
+ Configure systemd-boot on Soplos Linux: timeout and default entry, console size, kernel parameters and your own boot entries.
 
 Package: soplos-vmware-modules
 Version: 1.0.0

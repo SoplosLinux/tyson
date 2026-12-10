@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.systemdbooteditor</id>
+  <pkgname>soplos-systemd-boot-editor</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+
+  <name>Soplos systemd-boot Editor</name>
+  <name xml:lang="es">Editor systemd-boot de Soplos</name>
+  <name xml:lang="fr">Éditeur systemd-boot Soplos</name>
+  <name xml:lang="pt">Editor systemd-boot Soplos</name>
+  <name xml:lang="de">Soplos systemd-boot Editor</name>
+  <name xml:lang="it">Editor systemd-boot Soplos</name>
+  <name xml:lang="ru">Редактор systemd-boot Soplos</name>
+  <name xml:lang="ro">Editor systemd-boot Soplos</name>
+
+  <summary>Graphical editor for systemd-boot on Soplos Linux</summary>
+  <summary xml:lang="es">Editor gráfico de systemd-boot para Soplos Linux</summary>
+  <summary xml:lang="fr">Éditeur graphique de systemd-boot pour Soplos Linux</summary>
+  <summary xml:lang="pt">Editor gráfico do systemd-boot para Soplos Linux</summary>
+  <summary xml:lang="de">Grafischer Editor für systemd-boot unter Soplos Linux</summary>
+  <summary xml:lang="it">Editor grafico di systemd-boot per Soplos Linux</summary>
+  <summary xml:lang="ru">Графический редактор systemd-boot для Soplos Linux</summary>
+  <summary xml:lang="ro">Editor grafic pentru systemd-boot în Soplos Linux</summary>
+
+  <description>
+    <p>Soplos systemd-boot Editor configures systemd-boot on Soplos Linux: the timeout and the default entry, the size of the menu text, the kernel parameters and your own boot entries. Only text files are changed, so signed kernels stay as they are, and the window never runs as root.</p>
+    <p xml:lang="es">El Editor systemd-boot de Soplos configura systemd-boot en Soplos Linux: el tiempo de espera y la entrada por defecto, el tamaño del texto del menú, los parámetros del kernel y tus propias entradas de arranque. Solo cambia archivos de texto, así que los kernels firmados quedan como están, y la ventana nunca se ejecuta como root.</p>
+    <p xml:lang="fr">L’éditeur systemd-boot Soplos configure systemd-boot sous Soplos Linux : le délai et l’entrée par défaut, la taille du texte du menu, les paramètres du noyau et vos propres entrées de démarrage. Seuls des fichiers texte sont modifiés, les noyaux signés restent donc intacts, et la fenêtre ne s’exécute jamais en root.</p>
+    <p xml:lang="pt">O Editor systemd-boot Soplos configura o systemd-boot no Soplos Linux: o tempo de espera e a entrada por defeito, o tamanho do texto do menu, os parâmetros do kernel e as tuas próprias entradas de arranque. Só altera ficheiros de texto, pelo que os kernels assinados ficam como estão, e a janela nunca corre como root.</p>
+    <p xml:lang="de">Der Soplos systemd-boot Editor konfiguriert systemd-boot unter Soplos Linux: Wartezeit und Standardeintrag, Textgröße des Menüs, Kernel-Parameter und eigene Booteinträge. Es werden nur Textdateien geändert, signierte Kernel bleiben also unverändert, und das Fenster läuft nie als root.</p>
+    <p xml:lang="it">L’Editor systemd-boot di Soplos configura systemd-boot su Soplos Linux: il timeout e la voce predefinita, la dimensione del testo del menu, i parametri del kernel e le voci di avvio personali. Modifica solo file di testo, quindi i kernel firmati restano invariati, e la finestra non gira mai come root.</p>
+    <p xml:lang="ru">Редактор systemd-boot Soplos настраивает systemd-boot в Soplos Linux: время ожидания и запись по умолчанию, размер текста меню, параметры ядра и собственные записи загрузки. Меняются только текстовые файлы, поэтому подписанные ядра остаются как есть, а окно никогда не работает от root.</p>
+    <p xml:lang="ro">Editorul systemd-boot Soplos configurează systemd-boot în Soplos Linux: timpul de așteptare și intrarea implicită, dimensiunea textului meniului, parametrii kernelului și intrările de pornire proprii. Se modifică doar fișiere text, deci kernelurile semnate rămân așa cum sunt, iar fereastra nu rulează niciodată ca root.</p>
+  </description>
+
+  <categories>
+    <category>System</category>
+    <category>Settings</category>
+  </categories>
+
+  <keywords>
+    <keyword>systemd-boot</keyword>
+    <keyword>boot</keyword>
+    <keyword>bootloader</keyword>
+    <keyword>kernel</keyword>
+    <keyword>uefi</keyword>
+    <keyword>soplos</keyword>
+    <keyword xml:lang="es">arranque</keyword>
+    <keyword xml:lang="es">kernel</keyword>
+    <keyword xml:lang="fr">démarrage</keyword>
+    <keyword xml:lang="fr">noyau</keyword>
+    <keyword xml:lang="pt">arranque</keyword>
+    <keyword xml:lang="pt">kernel</keyword>
+    <keyword xml:lang="de">bootloader</keyword>
+    <keyword xml:lang="de">kernel</keyword>
+    <keyword xml:lang="it">avvio</keyword>
+    <keyword xml:lang="it">kernel</keyword>
+    <keyword xml:lang="ru">загрузка</keyword>
+    <keyword xml:lang="ru">ядро</keyword>
+    <keyword xml:lang="ro">pornire</keyword>
+    <keyword xml:lang="ro">kernel</keyword>
+  </keywords>
+
+  <launchable type="desktop-id">soplos-systemd-boot-editor.desktop</launchable>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-systemd-boot-editor/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>General settings: default entry, timeout, text size and menu</caption>
+      <caption xml:lang="es">Ajustes generales: entrada por defecto, espera, tamaño del texto y menú</caption>
+      <caption xml:lang="fr">Réglages généraux : entrée par défaut, délai, taille du texte et menu</caption>
+      <caption xml:lang="pt">Definições gerais: entrada por defeito, espera, tamanho do texto e menu</caption>
+      <caption xml:lang="de">Allgemeine Einstellungen: Standardeintrag, Wartezeit, Textgröße und Menü</caption>
+      <caption xml:lang="it">Impostazioni generali: voce predefinita, timeout, testo e menu</caption>
+      <caption xml:lang="ru">Общие настройки: запись по умолчанию, ожидание, размер текста и меню</caption>
+      <caption xml:lang="ro">Setări generale: intrarea implicită, așteptarea, textul și meniul</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-systemd-boot-editor/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>General settings: the kernel parameters</caption>
+      <caption xml:lang="es">Ajustes generales: los parámetros del kernel</caption>
+      <caption xml:lang="fr">Réglages généraux : les paramètres du noyau</caption>
+      <caption xml:lang="pt">Definições gerais: os parâmetros do kernel</caption>
+      <caption xml:lang="de">Allgemeine Einstellungen: die Kernel-Parameter</caption>
+      <caption xml:lang="it">Impostazioni generali: i parametri del kernel</caption>
+      <caption xml:lang="ru">Общие настройки: параметры ядра</caption>
+      <caption xml:lang="ro">Setări generale: parametrii kernelului</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-systemd-boot-editor/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Boot entries: the installed kernels and your own entries</caption>
+      <caption xml:lang="es">Entradas de arranque: los kernels instalados y tus propias entradas</caption>
+      <caption xml:lang="fr">Entrées de démarrage : les noyaux installés et vos entrées</caption>
+      <caption xml:lang="pt">Entradas de arranque: os kernels instalados e as tuas entradas</caption>
+      <caption xml:lang="de">Booteinträge: die installierten Kernel und eigene Einträge</caption>
+      <caption xml:lang="it">Voci di avvio: i kernel installati e le voci personali</caption>
+      <caption xml:lang="ru">Пункты загрузки: установленные ядра и собственные записи</caption>
+      <caption xml:lang="ro">Intrări de boot: kernelurile instalate și intrările proprii</caption>
+    </screenshot>
+  </screenshots>
+
+  <provides>
+    <binary>soplos-systemd-boot-editor</binary>
+  </provides>
+
+  <url type="homepage">https://soplos.org</url>
+
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
+
+  <releases>
+    <release version="3.0.0" date="2026-12-10">
+      <description>
+        <p>First stable release.</p>
+        <p xml:lang="es">Primera versión estable.</p>
+        <p xml:lang="fr">Première version stable.</p>
+        <p xml:lang="pt">Primeira versão estável.</p>
+        <p xml:lang="de">Erste stabile Version.</p>
+        <p xml:lang="it">Prima versione stabile.</p>
+        <p xml:lang="ru">Первая стабильная версия.</p>
+        <p xml:lang="ro">Prima versiune stabilă.</p>
+        <ul>
+          <li>Timeout, default entry, menu text size and kernel parameters.</li>
+          <li xml:lang="es">Tiempo de espera, entrada por defecto, tamaño del texto del menú y parámetros del kernel.</li>
+          <li xml:lang="fr">Délai, entrée par défaut, taille du texte du menu et paramètres du noyau.</li>
+          <li xml:lang="pt">Tempo de espera, entrada por defeito, tamanho do texto do menu e parâmetros do kernel.</li>
+          <li xml:lang="de">Wartezeit, Standardeintrag, Textgröße des Menüs und Kernel-Parameter.</li>
+          <li xml:lang="it">Timeout, voce predefinita, dimensione del testo del menu e parametri del kernel.</li>
+          <li xml:lang="ru">Время ожидания, запись по умолчанию, размер текста меню и параметры ядра.</li>
+          <li xml:lang="ro">Timpul de așteptare, intrarea implicită, dimensiunea textului meniului și parametrii kernelului.</li>
+          <li>Boot entries, with your own ones that can be added and removed.</li>
+          <li xml:lang="es">Entradas de arranque, con las tuyas propias que se pueden añadir y quitar.</li>
+          <li xml:lang="fr">Entrées de démarrage, avec les vôtres que vous pouvez ajouter et supprimer.</li>
+          <li xml:lang="pt">Entradas de arranque, com as tuas próprias que se podem adicionar e remover.</li>
+          <li xml:lang="de">Booteinträge mit eigenen, die sich hinzufügen und entfernen lassen.</li>
+          <li xml:lang="it">Voci di avvio, con quelle personali da aggiungere e rimuovere.</li>
+          <li xml:lang="ru">Записи загрузки, включая собственные, которые можно добавлять и удалять.</li>
+          <li xml:lang="ro">Intrări de pornire, cu cele proprii care pot fi adăugate și șterse.</li>
+          <li>Safe with Secure Boot: kernels and boot loader are never touched.</li>
+          <li xml:lang="es">Compatible con Secure Boot: nunca se tocan los kernels ni el cargador.</li>
+          <li xml:lang="fr">Compatible avec Secure Boot : ni les noyaux ni le chargeur ne sont touchés.</li>
+          <li xml:lang="pt">Compatível com Secure Boot: os kernels e o carregador nunca são tocados.</li>
+          <li xml:lang="de">Sicher mit Secure Boot: Kernel und Bootloader werden nie angefasst.</li>
+          <li xml:lang="it">Sicuro con Secure Boot: kernel e bootloader non vengono mai toccati.</li>
+          <li xml:lang="ru">Совместимо с Secure Boot: ядра и загрузчик не изменяются.</li>
+          <li xml:lang="ro">Sigur cu Secure Boot: kernelurile și încărcătorul nu sunt atinse niciodată.</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>

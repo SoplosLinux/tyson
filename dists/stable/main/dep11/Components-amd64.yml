@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261210T095616
+Time: 20261210T120713
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1537,6 +1537,89 @@ ContentRating:
   oars-1.1: {}
 ---
 Type: desktop-application
+ID: "org.soplos.limineeditor"
+Package: "soplos-limine-editor"
+Name:
+  C: "Soplos Limine Editor"
+  de: "Soplos Limine Editor"
+  es: "Editor Limine de Soplos"
+  fr: "Éditeur Limine Soplos"
+  it: "Editor Limine Soplos"
+  pt: "Editor Limine Soplos"
+  ro: "Editor Limine Soplos"
+  ru: "Редактор Limine Soplos"
+Summary:
+  C: "Graphical editor for the Limine boot loader of Soplos Linux"
+  de: "Grafischer Editor für den Limine-Bootloader von Soplos Linux"
+  es: "Editor gráfico del gestor de arranque Limine de Soplos Linux"
+  fr: "Éditeur graphique du chargeur de démarrage Limine de Soplos Linux"
+  it: "Editor grafico del bootloader Limine di Soplos Linux"
+  pt: "Editor gráfico do gestor de arranque Limine do Soplos Linux"
+  ro: "Editor grafic pentru încărcătorul de boot Limine al Soplos Linux"
+  ru: "Графический редактор загрузчика Limine для Soplos Linux"
+Description:
+  C: "<p>Soplos Limine Editor configures the Limine boot menu of Soplos Linux: the timeout and the default entry, the kernel parameters, your own entries, and the background and colors of the menu. Every change goes through a Polkit-authenticated helper and the window never runs as root.</p>"
+  de: "<p>Der Soplos Limine Editor konfiguriert das Limine-Bootmenü von Soplos Linux: Wartezeit und Standardeintrag, Kernel-Parameter, eigene Einträge sowie Hintergrund und Farben des Menüs. Jede Änderung läuft über einen per Polkit authentifizierten Helfer, und das Fenster läuft nie als root.</p>"
+  es: "<p>El Editor Limine de Soplos configura el menú de arranque Limine de Soplos Linux: el tiempo de espera y la entrada por defecto, los parámetros del kernel, tus propias entradas y el fondo y los colores del menú. Cada cambio pasa por un ayudante autenticado con Polkit y la ventana nunca se ejecuta como root.</p>"
+  fr: "<p>L’éditeur Limine Soplos configure le menu de démarrage Limine de Soplos Linux : le délai et l’entrée par défaut, les paramètres du noyau, vos propres entrées, ainsi que le fond et les couleurs du menu. Chaque modification passe par un assistant authentifié par Polkit et la fenêtre ne s’exécute jamais en root.</p>"
+  it: "<p>L’Editor Limine di Soplos configura il menu di avvio Limine di Soplos Linux: il timeout e la voce predefinita, i parametri del kernel, le voci personali e lo sfondo e i colori del menu. Ogni modifica passa da un helper autenticato con Polkit e la finestra non gira mai come root.</p>"
+  pt: "<p>O Editor Limine Soplos configura o menu de arranque Limine do Soplos Linux: o tempo de espera e a entrada por defeito, os parâmetros do kernel, as tuas próprias entradas e o fundo e as cores do menu. Cada alteração passa por um auxiliar autenticado com o Polkit e a janela nunca corre como root.</p>"
+  ro: "<p>Editorul Limine Soplos configurează meniul de pornire Limine al Soplos Linux: timpul de așteptare și intrarea implicită, parametrii kernelului, intrările proprii, fundalul și culorile meniului. Fiecare modificare trece printr-un ajutor autentificat cu Polkit, iar fereastra nu rulează niciodată ca root.</p>"
+  ru: "<p>Редактор Limine Soplos настраивает меню загрузки Limine в Soplos Linux: время ожидания и запись по умолчанию, параметры ядра, собственные записи, а также фон и цвета меню. Каждое изменение проходит через помощник с аутентификацией Polkit, окно никогда не работает от root.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "System"
+  - "Settings"
+Icon:
+  cached:
+    - name: "soplos-limine-editor.png"
+      width: 48
+      height: 48
+    - name: "soplos-limine-editor.png"
+      width: 64
+      height: 64
+    - name: "soplos-limine-editor.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-limine-editor/icons/48x48/soplos-limine-editor.png"
+      width: 48
+      height: 48
+    - url: "soplos-limine-editor/icons/64x64/soplos-limine-editor.png"
+      width: 64
+      height: 64
+    - url: "soplos-limine-editor/icons/128x128/soplos-limine-editor.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-limine-editor.desktop"
+Provides:
+  binaries:
+    - "soplos-limine-editor"
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1796860800
+    description:
+      C: "<p>First stable release.</p><ul><li>Timeout, default entry, recovery entries, other systems and kernel parameters.</li><li>The boot menu, with your own entries that can be added and removed.</li><li>Background, colors and resolution of the menu, and a button to go back to the Soplos theme.</li><li>Works with Secure Boot: the signature is checked after every change.</li></ul>"
+      de: "<p>Erste stabile Version.</p><ul><li>Wartezeit, Standardeintrag, Wiederherstellungseinträge, andere Systeme und Kernel-Parameter.</li><li>Das Bootmenü mit eigenen Einträgen, die sich hinzufügen und entfernen lassen.</li><li>Hintergrund, Farben und Auflösung des Menüs sowie eine Schaltfläche zurück zum Soplos-Thema.</li><li>Funktioniert mit Secure Boot: Die Signatur wird nach jeder Änderung geprüft.</li></ul>"
+      es: "<p>Primera versión estable.</p><ul><li>Tiempo de espera, entrada por defecto, entradas de recuperación, otros sistemas y parámetros del kernel.</li><li>El menú de arranque, con entradas propias que se pueden añadir y quitar.</li><li>Fondo, colores y resolución del menú, y un botón para volver al tema de Soplos.</li><li>Funciona con Secure Boot: la firma se comprueba tras cada cambio.</li></ul>"
+      fr: "<p>Première version stable.</p><ul><li>Délai, entrée par défaut, entrées de récupération, autres systèmes et paramètres du noyau.</li><li>Le menu de démarrage, avec vos propres entrées que vous pouvez ajouter et supprimer.</li><li>Fond, couleurs et résolution du menu, et un bouton pour revenir au thème Soplos.</li><li>Fonctionne avec Secure Boot : la signature est vérifiée après chaque modification.</li></ul>"
+      it: "<p>Prima versione stabile.</p><ul><li>Timeout, voce predefinita, voci di ripristino, altri sistemi e parametri del kernel.</li><li>Il menu di avvio, con voci personali da aggiungere e rimuovere.</li><li>Sfondo, colori e risoluzione del menu, e un pulsante per tornare al tema Soplos.</li><li>Funziona con Secure Boot: la firma viene verificata dopo ogni modifica.</li></ul>"
+      pt: "<p>Primeira versão estável.</p><ul><li>Tempo de espera, entrada por defeito, entradas de recuperação, outros sistemas e parâmetros do kernel.</li><li>O menu de arranque, com entradas próprias que se podem adicionar e remover.</li><li>Fundo, cores e resolução do menu, e um botão para voltar ao tema Soplos.</li><li>Funciona com Secure Boot: a assinatura é verificada após cada alteração.</li></ul>"
+      ro: "<p>Prima versiune stabilă.</p><ul><li>Timpul de așteptare, intrarea implicită, intrările de recuperare, alte sisteme și parametrii kernelului.</li><li>Meniul de pornire, cu intrări proprii care pot fi adăugate și șterse.</li><li>Fundalul, culorile și rezoluția meniului, plus un buton de revenire la tema Soplos.</li><li>Funcționează cu Secure Boot: semnătura este verificată după fiecare modificare.</li></ul>"
+      ru: "<p>Первая стабильная версия.</p><ul><li>Время ожидания, запись по умолчанию, записи восстановления, другие системы и параметры ядра.</li><li>Меню загрузки с собственными записями, которые можно добавлять и удалять.</li><li>Фон, цвета и разрешение меню, а также кнопка возврата к теме Soplos.</li><li>Работает с Secure Boot: подпись проверяется после каждого изменения.</li></ul>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
 ID: "org.soplos.linuxinstaller"
 Package: "soplos-linux-installer"
 Name:
@@ -2044,6 +2127,126 @@ Releases:
     unix-timestamp: 1794096000
     description:
       C: "<p>First version. Global themes, wallpapers, icon themes, cursor themes, GTK themes, panels, start-up screen and the login screen of Plasma Login Manager. Not yet tested on a Plasma desktop.</p>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.panel"
+Package: "soplos-panel"
+Name:
+  C: "Soplos Panel"
+  de: "Soplos Panel"
+  es: "Soplos Panel"
+  fr: "Soplos Panel"
+  it: "Soplos Panel"
+  pt: "Soplos Panel"
+  ro: "Soplos Panel"
+  ru: "Soplos Panel"
+Summary:
+  C: "The applications of Soplos Linux in one place"
+  de: "Die Anwendungen von Soplos Linux an einem Ort"
+  es: "Las aplicaciones de Soplos Linux en un solo sitio"
+  fr: "Les applications de Soplos Linux au même endroit"
+  it: "Le applicazioni di Soplos Linux in un unico posto"
+  pt: "As aplicações do Soplos Linux num só lugar"
+  ro: "Aplicațiile Soplos Linux într-un singur loc"
+  ru: "Приложения Soplos Linux в одном месте"
+Description:
+  C: "<p>Soplos Panel is the catalog of the applications of Soplos Linux: it presents all of them, with screenshots and what each one is for, and installs the ones that fit your system.</p><ul><li>Every application of Soplos in one place, arranged by system, customization, boot, development and live ISO.</li><li>A sheet for each application, with its screenshots and what it does.</li><li>Install, open, update and uninstall from the same window.</li><li>Install is only offered where the application fits the desktop and the boot loader.</li></ul><p>For Tyron (Xfce), Tyson (Plasma) and Boro (GNOME). The window never runs as root.</p>"
+  de: "<p>Soplos Panel ist der Katalog der Anwendungen von Soplos Linux: Er stellt alle mit Bildschirmfotos und ihrem Zweck vor und installiert die, die zu Ihrem System passen.</p><ul><li>Alle Anwendungen von Soplos an einem Ort, geordnet nach System, Anpassung, Start, Entwicklung und Live-ISO.</li><li>Ein Datenblatt je Anwendung mit Bildschirmfotos und Funktionen.</li><li>Installieren, öffnen, aktualisieren und deinstallieren im selben Fenster.</li><li>Installieren wird nur angeboten, wo die Anwendung zu Desktop und Bootloader passt.</li></ul><p>Für Tyron (Xfce), Tyson (Plasma) und Boro (GNOME). Das Fenster läuft nie als root.</p>"
+  es: "<p>Soplos Panel es el catálogo de las aplicaciones de Soplos Linux: las presenta todas, con capturas y para qué sirve cada una, e instala las que son compatibles con tu sistema.</p><ul><li>Todas las aplicaciones de Soplos en un solo sitio, ordenadas en sistema, personalización, arranque, desarrollo e ISO live.</li><li>Una ficha por aplicación, con sus capturas y lo que hace.</li><li>Instalar, abrir, actualizar y desinstalar desde la misma ventana.</li><li>Instalar solo se ofrece donde la aplicación es compatible con el escritorio y el cargador de arranque.</li></ul><p>Para Tyron (Xfce), Tyson (Plasma) y Boro (GNOME). La ventana nunca se ejecuta como root.</p>"
+  fr: "<p>Soplos Panel est le catalogue des applications de Soplos Linux : il les présente toutes, avec des captures et le rôle de chacune, et installe celles qui conviennent à votre système.</p><ul><li>Toutes les applications de Soplos au même endroit, classées en système, personnalisation, démarrage, développement et ISO live.</li><li>Une fiche par application, avec ses captures et ce qu’elle fait.</li><li>Installer, ouvrir, mettre à jour et désinstaller depuis la même fenêtre.</li><li>L’installation n’est proposée que si l’application convient au bureau et au chargeur de démarrage.</li></ul><p>Pour Tyron (Xfce), Tyson (Plasma) et Boro (GNOME). La fenêtre ne s’exécute jamais en root.</p>"
+  it: "<p>Soplos Panel è il catalogo delle applicazioni di Soplos Linux: le presenta tutte, con schermate e a cosa serve ciascuna, e installa quelle adatte al tuo sistema.</p><ul><li>Tutte le applicazioni di Soplos in un unico posto, ordinate in sistema, personalizzazione, avvio, sviluppo e ISO live.</li><li>Una scheda per ogni applicazione, con le schermate e le funzioni.</li><li>Installare, aprire, aggiornare e disinstallare dalla stessa finestra.</li><li>L’installazione è offerta solo dove l’applicazione è compatibile con desktop e bootloader.</li></ul><p>Per Tyron (Xfce), Tyson (Plasma) e Boro (GNOME). La finestra non gira mai come root.</p>"
+  pt: "<p>O Soplos Panel é o catálogo das aplicações do Soplos Linux: apresenta todas, com capturas e para que serve cada uma, e instala as que são compatíveis com o teu sistema.</p><ul><li>Todas as aplicações do Soplos num só lugar, organizadas em sistema, personalização, arranque, desenvolvimento e ISO live.</li><li>Uma ficha por aplicação, com as suas capturas e o que faz.</li><li>Instalar, abrir, atualizar e desinstalar na mesma janela.</li><li>A instalação só é oferecida onde a aplicação é compatível com o ambiente de trabalho e o carregador de arranque.</li></ul><p>Para Tyron (Xfce), Tyson (Plasma) e Boro (GNOME). A janela nunca corre como root.</p>"
+  ro: "<p>Soplos Panel este catalogul aplicațiilor Soplos Linux: le prezintă pe toate, cu capturi și la ce folosește fiecare, și le instalează pe cele potrivite pentru sistemul tău.</p><ul><li>Toate aplicațiile Soplos într-un singur loc, grupate în sistem, personalizare, pornire, dezvoltare și ISO live.</li><li>O fișă pentru fiecare aplicație, cu capturile ei și ce face.</li><li>Instalare, deschidere, actualizare și dezinstalare din aceeași fereastră.</li><li>Instalarea este oferită doar unde aplicația se potrivește cu desktopul și încărcătorul de boot.</li></ul><p>Pentru Tyron (Xfce), Tyson (Plasma) și Boro (GNOME). Fereastra nu rulează niciodată ca root.</p>"
+  ru: "<p>Soplos Panel — это каталог приложений Soplos Linux: он представляет их все, со снимками экрана и назначением каждого, и устанавливает те, что подходят вашей системе.</p><ul><li>Все приложения Soplos в одном месте: система, оформление, загрузка, разработка и live-ISO.</li><li>Карточка каждого приложения со снимками экрана и описанием возможностей.</li><li>Установка, запуск, обновление и удаление из одного окна.</li><li>Установка доступна только там, где приложение подходит рабочему столу и загрузчику.</li></ul><p>Для Tyron (Xfce), Tyson (Plasma) и Boro (GNOME). Окно никогда не работает от root.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+  bugtracker: "https://github.com/SoplosLinux/soplos-panel/issues"
+  vcs-browser: "https://github.com/SoplosLinux/soplos-panel"
+Categories:
+  - "System"
+  - "Settings"
+Keywords:
+  C:
+    - "soplos"
+    - "applications"
+    - "catalog"
+    - "install"
+    - "software"
+  de:
+    - "anwendungen"
+    - "katalog"
+    - "installieren"
+  es:
+    - "aplicaciones"
+    - "catálogo"
+    - "instalar"
+  fr:
+    - "applications"
+    - "catalogue"
+    - "installer"
+  it:
+    - "applicazioni"
+    - "catalogo"
+    - "installare"
+  pt:
+    - "aplicações"
+    - "catálogo"
+    - "instalar"
+  ro:
+    - "aplicații"
+    - "catalog"
+    - "instalare"
+  ru:
+    - "приложения"
+    - "каталог"
+    - "установка"
+Icon:
+  cached:
+    - name: "soplos-panel.png"
+      width: 48
+      height: 48
+    - name: "soplos-panel.png"
+      width: 64
+      height: 64
+    - name: "soplos-panel.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-panel/icons/48x48/soplos-panel.png"
+      width: 48
+      height: 48
+    - url: "soplos-panel/icons/64x64/soplos-panel.png"
+      width: 64
+      height: 64
+    - url: "soplos-panel/icons/128x128/soplos-panel.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-panel.desktop"
+Provides:
+  binaries:
+    - "soplos-panel"
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1796860800
+    description:
+      C: "<p>First stable release.</p><ul><li>Every application of Soplos in one place, arranged by system, customization, boot, development and live ISO.</li><li>A sheet for each application, with its screenshots and what it does.</li><li>Install, open, update and uninstall from the same window.</li><li>Install is only offered where the application fits the desktop and the boot loader.</li></ul>"
+      de: "<p>Erste stabile Version.</p><ul><li>Alle Anwendungen von Soplos an einem Ort, geordnet nach System, Anpassung, Start, Entwicklung und Live-ISO.</li><li>Ein Datenblatt je Anwendung mit Bildschirmfotos und Funktionen.</li><li>Installieren, öffnen, aktualisieren und deinstallieren im selben Fenster.</li><li>Installieren wird nur angeboten, wo die Anwendung zu Desktop und Bootloader passt.</li></ul>"
+      es: "<p>Primera versión estable.</p><ul><li>Todas las aplicaciones de Soplos en un solo sitio, ordenadas en sistema, personalización, arranque, desarrollo e ISO live.</li><li>Una ficha por aplicación, con sus capturas y lo que hace.</li><li>Instalar, abrir, actualizar y desinstalar desde la misma ventana.</li><li>Instalar solo se ofrece donde la aplicación es compatible con el escritorio y el cargador de arranque.</li></ul>"
+      fr: "<p>Première version stable.</p><ul><li>Toutes les applications de Soplos au même endroit, classées en système, personnalisation, démarrage, développement et ISO live.</li><li>Une fiche par application, avec ses captures et ce qu’elle fait.</li><li>Installer, ouvrir, mettre à jour et désinstaller depuis la même fenêtre.</li><li>L’installation n’est proposée que si l’application convient au bureau et au chargeur de démarrage.</li></ul>"
+      it: "<p>Prima versione stabile.</p><ul><li>Tutte le applicazioni di Soplos in un unico posto, ordinate in sistema, personalizzazione, avvio, sviluppo e ISO live.</li><li>Una scheda per ogni applicazione, con le schermate e le funzioni.</li><li>Installare, aprire, aggiornare e disinstallare dalla stessa finestra.</li><li>L’installazione è offerta solo dove l’applicazione è compatibile con desktop e bootloader.</li></ul>"
+      pt: "<p>Primeira versão estável.</p><ul><li>Todas as aplicações do Soplos num só lugar, organizadas em sistema, personalização, arranque, desenvolvimento e ISO live.</li><li>Uma ficha por aplicação, com as suas capturas e o que faz.</li><li>Instalar, abrir, atualizar e desinstalar na mesma janela.</li><li>A instalação só é oferecida onde a aplicação é compatível com o ambiente de trabalho e o carregador de arranque.</li></ul>"
+      ro: "<p>Prima versiune stabilă.</p><ul><li>Toate aplicațiile Soplos într-un singur loc, grupate în sistem, personalizare, pornire, dezvoltare și ISO live.</li><li>O fișă pentru fiecare aplicație, cu capturile ei și ce face.</li><li>Instalare, deschidere, actualizare și dezinstalare din aceeași fereastră.</li><li>Instalarea este oferită doar unde aplicația se potrivește cu desktopul și încărcătorul de boot.</li></ul>"
+      ru: "<p>Первая стабильная версия.</p><ul><li>Все приложения Soplos в одном месте: система, оформление, загрузка, разработка и live-ISO.</li><li>Карточка каждого приложения со снимками экрана и описанием возможностей.</li><li>Установка, запуск, обновление и удаление из одного окна.</li><li>Установка доступна только там, где приложение подходит рабочему столу и загрузчику.</li></ul>"
 ContentRating:
   oars-1.1: {}
 ---
@@ -3486,6 +3689,118 @@ Releases:
     unix-timestamp: 1792022400
     description:
       C: "<p>The Diagnosis page was rebuilt from scratch: it starts from what systemd and the package system report, not from the text of the log.</p><ul><li>Diagnosis says the system is working when no service has failed and no package is half-installed or has broken dependencies</li><li>Errors in the log with nothing wrong behind them are only counted, in a folded block</li><li>What is broken is explained with data measured on the computer: unit state, whether the program it starts exists, and whether the package that owns it is damaged</li><li>Repairs use Debian's own tools: reinstall a package, finish configuring packages, fix broken dependencies, restart or disable a unit</li><li>Messages Debian's logcheck lists as normal are recognized when logcheck-database is installed</li></ul>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.systemdbooteditor"
+Package: "soplos-systemd-boot-editor"
+Name:
+  C: "Soplos systemd-boot Editor"
+  de: "Soplos systemd-boot Editor"
+  es: "Editor systemd-boot de Soplos"
+  fr: "Éditeur systemd-boot Soplos"
+  it: "Editor systemd-boot Soplos"
+  pt: "Editor systemd-boot Soplos"
+  ro: "Editor systemd-boot Soplos"
+  ru: "Редактор systemd-boot Soplos"
+Summary:
+  C: "Graphical editor for systemd-boot on Soplos Linux"
+  de: "Grafischer Editor für systemd-boot unter Soplos Linux"
+  es: "Editor gráfico de systemd-boot para Soplos Linux"
+  fr: "Éditeur graphique de systemd-boot pour Soplos Linux"
+  it: "Editor grafico di systemd-boot per Soplos Linux"
+  pt: "Editor gráfico do systemd-boot para Soplos Linux"
+  ro: "Editor grafic pentru systemd-boot în Soplos Linux"
+  ru: "Графический редактор systemd-boot для Soplos Linux"
+Description:
+  C: "<p>Soplos systemd-boot Editor configures systemd-boot on Soplos Linux: the timeout and the default entry, the size of the menu text, the kernel parameters and your own boot entries. Only text files are changed, so signed kernels stay as they are, and the window never runs as root.</p>"
+  de: "<p>Der Soplos systemd-boot Editor konfiguriert systemd-boot unter Soplos Linux: Wartezeit und Standardeintrag, Textgröße des Menüs, Kernel-Parameter und eigene Booteinträge. Es werden nur Textdateien geändert, signierte Kernel bleiben also unverändert, und das Fenster läuft nie als root.</p>"
+  es: "<p>El Editor systemd-boot de Soplos configura systemd-boot en Soplos Linux: el tiempo de espera y la entrada por defecto, el tamaño del texto del menú, los parámetros del kernel y tus propias entradas de arranque. Solo cambia archivos de texto, así que los kernels firmados quedan como están, y la ventana nunca se ejecuta como root.</p>"
+  fr: "<p>L’éditeur systemd-boot Soplos configure systemd-boot sous Soplos Linux : le délai et l’entrée par défaut, la taille du texte du menu, les paramètres du noyau et vos propres entrées de démarrage. Seuls des fichiers texte sont modifiés, les noyaux signés restent donc intacts, et la fenêtre ne s’exécute jamais en root.</p>"
+  it: "<p>L’Editor systemd-boot di Soplos configura systemd-boot su Soplos Linux: il timeout e la voce predefinita, la dimensione del testo del menu, i parametri del kernel e le voci di avvio personali. Modifica solo file di testo, quindi i kernel firmati restano invariati, e la finestra non gira mai come root.</p>"
+  pt: "<p>O Editor systemd-boot Soplos configura o systemd-boot no Soplos Linux: o tempo de espera e a entrada por defeito, o tamanho do texto do menu, os parâmetros do kernel e as tuas próprias entradas de arranque. Só altera ficheiros de texto, pelo que os kernels assinados ficam como estão, e a janela nunca corre como root.</p>"
+  ro: "<p>Editorul systemd-boot Soplos configurează systemd-boot în Soplos Linux: timpul de așteptare și intrarea implicită, dimensiunea textului meniului, parametrii kernelului și intrările de pornire proprii. Se modifică doar fișiere text, deci kernelurile semnate rămân așa cum sunt, iar fereastra nu rulează niciodată ca root.</p>"
+  ru: "<p>Редактор systemd-boot Soplos настраивает systemd-boot в Soplos Linux: время ожидания и запись по умолчанию, размер текста меню, параметры ядра и собственные записи загрузки. Меняются только текстовые файлы, поэтому подписанные ядра остаются как есть, а окно никогда не работает от root.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "System"
+  - "Settings"
+Keywords:
+  C:
+    - "systemd-boot"
+    - "boot"
+    - "bootloader"
+    - "kernel"
+    - "uefi"
+    - "soplos"
+  de:
+    - "bootloader"
+    - "kernel"
+  es:
+    - "arranque"
+    - "kernel"
+  fr:
+    - "démarrage"
+    - "noyau"
+  it:
+    - "avvio"
+    - "kernel"
+  pt:
+    - "arranque"
+    - "kernel"
+  ro:
+    - "pornire"
+    - "kernel"
+  ru:
+    - "загрузка"
+    - "ядро"
+Icon:
+  cached:
+    - name: "soplos-systemd-boot-editor.png"
+      width: 48
+      height: 48
+    - name: "soplos-systemd-boot-editor.png"
+      width: 64
+      height: 64
+    - name: "soplos-systemd-boot-editor.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-systemd-boot-editor/icons/48x48/soplos-systemd-boot-editor.png"
+      width: 48
+      height: 48
+    - url: "soplos-systemd-boot-editor/icons/64x64/soplos-systemd-boot-editor.png"
+      width: 64
+      height: 64
+    - url: "soplos-systemd-boot-editor/icons/128x128/soplos-systemd-boot-editor.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-systemd-boot-editor.desktop"
+Provides:
+  binaries:
+    - "soplos-systemd-boot-editor"
+Releases:
+  - version: "3.0.0"
+    type: stable
+    unix-timestamp: 1796860800
+    description:
+      C: "<p>First stable release.</p><ul><li>Timeout, default entry, menu text size and kernel parameters.</li><li>Boot entries, with your own ones that can be added and removed.</li><li>Safe with Secure Boot: kernels and boot loader are never touched.</li></ul>"
+      de: "<p>Erste stabile Version.</p><ul><li>Wartezeit, Standardeintrag, Textgröße des Menüs und Kernel-Parameter.</li><li>Booteinträge mit eigenen, die sich hinzufügen und entfernen lassen.</li><li>Sicher mit Secure Boot: Kernel und Bootloader werden nie angefasst.</li></ul>"
+      es: "<p>Primera versión estable.</p><ul><li>Tiempo de espera, entrada por defecto, tamaño del texto del menú y parámetros del kernel.</li><li>Entradas de arranque, con las tuyas propias que se pueden añadir y quitar.</li><li>Compatible con Secure Boot: nunca se tocan los kernels ni el cargador.</li></ul>"
+      fr: "<p>Première version stable.</p><ul><li>Délai, entrée par défaut, taille du texte du menu et paramètres du noyau.</li><li>Entrées de démarrage, avec les vôtres que vous pouvez ajouter et supprimer.</li><li>Compatible avec Secure Boot : ni les noyaux ni le chargeur ne sont touchés.</li></ul>"
+      it: "<p>Prima versione stabile.</p><ul><li>Timeout, voce predefinita, dimensione del testo del menu e parametri del kernel.</li><li>Voci di avvio, con quelle personali da aggiungere e rimuovere.</li><li>Sicuro con Secure Boot: kernel e bootloader non vengono mai toccati.</li></ul>"
+      pt: "<p>Primeira versão estável.</p><ul><li>Tempo de espera, entrada por defeito, tamanho do texto do menu e parâmetros do kernel.</li><li>Entradas de arranque, com as tuas próprias que se podem adicionar e remover.</li><li>Compatível com Secure Boot: os kernels e o carregador nunca são tocados.</li></ul>"
+      ro: "<p>Prima versiune stabilă.</p><ul><li>Timpul de așteptare, intrarea implicită, dimensiunea textului meniului și parametrii kernelului.</li><li>Intrări de pornire, cu cele proprii care pot fi adăugate și șterse.</li><li>Sigur cu Secure Boot: kernelurile și încărcătorul nu sunt atinse niciodată.</li></ul>"
+      ru: "<p>Первая стабильная версия.</p><ul><li>Время ожидания, запись по умолчанию, размер текста меню и параметры ядра.</li><li>Записи загрузки, включая собственные, которые можно добавлять и удалять.</li><li>Совместимо с Secure Boot: ядра и загрузчик не изменяются.</li></ul>"
 ContentRating:
   oars-1.1: {}
 ---
