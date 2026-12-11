@@ -254,6 +254,28 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-9" date="2026-12-11">
+      <description>
+        <p>Welcome now detects systemd-boot correctly.</p>
+        <p xml:lang="es">Welcome detecta ahora correctamente systemd-boot.</p>
+        <p xml:lang="fr">Welcome détecte désormais correctement systemd-boot.</p>
+        <p xml:lang="pt">O Welcome deteta agora corretamente o systemd-boot.</p>
+        <p xml:lang="de">Welcome erkennt systemd-boot jetzt richtig.</p>
+        <p xml:lang="it">Welcome ora rileva correttamente systemd-boot.</p>
+        <p xml:lang="ru">Welcome теперь правильно определяет systemd-boot.</p>
+        <p xml:lang="ro">Welcome detectează acum corect systemd-boot.</p>
+        <ul>
+          <li>Fixed: systems that boot with systemd-boot were taken as GRUB. Customization and Security now enable the tools of systemd-boot and grey out those of GRUB.</li>
+          <li xml:lang="es">Corregido: los sistemas que arrancan con systemd-boot se tomaban como GRUB. Personalización y Seguridad activan ahora las herramientas de systemd-boot y dejan en gris las de GRUB.</li>
+          <li xml:lang="fr">Corrigé : les systèmes qui démarrent avec systemd-boot étaient pris pour GRUB. Personnalisation et Sécurité activent désormais les outils de systemd-boot et grisent ceux de GRUB.</li>
+          <li xml:lang="pt">Corrigido: os sistemas que arrancam com o systemd-boot eram tomados como GRUB. A Personalização e a Segurança ativam agora as ferramentas do systemd-boot e deixam a cinzento as do GRUB.</li>
+          <li xml:lang="de">Behoben: Systeme, die mit systemd-boot starten, wurden für GRUB gehalten. Anpassung und Sicherheit aktivieren nun die Werkzeuge für systemd-boot und grauen die für GRUB aus.</li>
+          <li xml:lang="it">Risolto: i sistemi che si avviano con systemd-boot venivano scambiati per GRUB. Personalizzazione e Sicurezza ora attivano gli strumenti di systemd-boot e mostrano in grigio quelli di GRUB.</li>
+          <li xml:lang="ru">Исправлено: системы, загружающиеся через systemd-boot, принимались за GRUB. Теперь разделы «Персонализация» и «Безопасность» включают инструменты systemd-boot и делают неактивными инструменты GRUB.</li>
+          <li xml:lang="ro">Corectat: sistemele care pornesc cu systemd-boot erau considerate GRUB. Personalizare și Securitate activează acum instrumentele systemd-boot și le dezactivează pe cele GRUB.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-8" date="2026-12-10">
       <description>
         <p>Soplos Panel and the editors for Limine and systemd-boot join Welcome.</p>

@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261210T122525
+Time: 20261211T004145
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4299,6 +4299,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-9"
+    type: stable
+    unix-timestamp: 1796947200
+    description:
+      C: "<p>Welcome now detects systemd-boot correctly.</p><ul><li>Fixed: systems that boot with systemd-boot were taken as GRUB. Customization and Security now enable the tools of systemd-boot and grey out those of GRUB.</li></ul>"
+      de: "<p>Welcome erkennt systemd-boot jetzt richtig.</p><ul><li>Behoben: Systeme, die mit systemd-boot starten, wurden für GRUB gehalten. Anpassung und Sicherheit aktivieren nun die Werkzeuge für systemd-boot und grauen die für GRUB aus.</li></ul>"
+      es: "<p>Welcome detecta ahora correctamente systemd-boot.</p><ul><li>Corregido: los sistemas que arrancan con systemd-boot se tomaban como GRUB. Personalización y Seguridad activan ahora las herramientas de systemd-boot y dejan en gris las de GRUB.</li></ul>"
+      fr: "<p>Welcome détecte désormais correctement systemd-boot.</p><ul><li>Corrigé : les systèmes qui démarrent avec systemd-boot étaient pris pour GRUB. Personnalisation et Sécurité activent désormais les outils de systemd-boot et grisent ceux de GRUB.</li></ul>"
+      it: "<p>Welcome ora rileva correttamente systemd-boot.</p><ul><li>Risolto: i sistemi che si avviano con systemd-boot venivano scambiati per GRUB. Personalizzazione e Sicurezza ora attivano gli strumenti di systemd-boot e mostrano in grigio quelli di GRUB.</li></ul>"
+      pt: "<p>O Welcome deteta agora corretamente o systemd-boot.</p><ul><li>Corrigido: os sistemas que arrancam com o systemd-boot eram tomados como GRUB. A Personalização e a Segurança ativam agora as ferramentas do systemd-boot e deixam a cinzento as do GRUB.</li></ul>"
+      ro: "<p>Welcome detectează acum corect systemd-boot.</p><ul><li>Corectat: sistemele care pornesc cu systemd-boot erau considerate GRUB. Personalizare și Securitate activează acum instrumentele systemd-boot și le dezactivează pe cele GRUB.</li></ul>"
+      ru: "<p>Welcome теперь правильно определяет systemd-boot.</p><ul><li>Исправлено: системы, загружающиеся через systemd-boot, принимались за GRUB. Теперь разделы «Персонализация» и «Безопасность» включают инструменты systemd-boot и делают неактивными инструменты GRUB.</li></ul>"
   - version: "3.0.0-8"
     type: stable
     unix-timestamp: 1796860800
