@@ -254,6 +254,36 @@
   </developer>
 
   <releases>
+    <release version="3.0.1" date="2026-12-11">
+      <description>
+        <p>The banners at the top of the pages no longer show colored stripes with WebKitGTK 2.54.</p>
+        <p xml:lang="es">Los banners de la parte superior de las páginas ya no muestran rayas de colores con WebKitGTK 2.54.</p>
+        <p xml:lang="fr">Les bannières en haut des pages n'affichent plus de bandes de couleur avec WebKitGTK 2.54.</p>
+        <p xml:lang="pt">As faixas no topo das páginas já não mostram riscas coloridas com o WebKitGTK 2.54.</p>
+        <p xml:lang="de">Die Banner oben auf den Seiten zeigen mit WebKitGTK 2.54 keine farbigen Streifen mehr.</p>
+        <p xml:lang="it">I banner in cima alle pagine non mostrano più strisce colorate con WebKitGTK 2.54.</p>
+        <p xml:lang="ru">Баннеры в верхней части страниц больше не показывают цветные полосы с WebKitGTK 2.54.</p>
+        <p xml:lang="ro">Bannerele din partea de sus a paginilor nu mai afișează dungi colorate cu WebKitGTK 2.54.</p>
+        <ul>
+          <li>Fixed: the banners of Home, Software, Drivers, Kernels, Security, Recommended, Customization and Gaming could show colored horizontal stripes with WebKitGTK 2.54.</li>
+          <li>Every banner now has a solid color under its picture, as in the other Soplos apps, so WebKitGTK paints it whole. The look is the same as before.</li>
+          <li xml:lang="es">Corregido: los banners de Inicio, Software, Drivers, Kernels, Seguridad, Recomendados, Personalización y Gaming podían mostrar rayas horizontales de colores con WebKitGTK 2.54.</li>
+          <li xml:lang="es">Cada banner tiene ahora un color sólido bajo su imagen, como en las demás apps de Soplos, y WebKitGTK lo pinta entero. El aspecto es el mismo que antes.</li>
+          <li xml:lang="fr">Corrigé : les bannières d'Accueil, Logiciels, Pilotes, Noyaux, Sécurité, Recommandés, Personnalisation et Jeux pouvaient afficher des bandes horizontales de couleur avec WebKitGTK 2.54.</li>
+          <li xml:lang="fr">Chaque bannière a désormais une couleur unie sous son image, comme dans les autres applications Soplos, et WebKitGTK la dessine en entier. L'apparence reste la même.</li>
+          <li xml:lang="pt">Corrigido: as faixas de Início, Software, Drivers, Kernels, Segurança, Recomendados, Personalização e Gaming podiam mostrar riscas horizontais coloridas com o WebKitGTK 2.54.</li>
+          <li xml:lang="pt">Cada faixa tem agora uma cor sólida por baixo da imagem, como nas outras aplicações Soplos, e o WebKitGTK desenha-a inteira. O aspeto é o mesmo de antes.</li>
+          <li xml:lang="de">Behoben: Die Banner von Start, Software, Treiber, Kernel, Sicherheit, Empfohlen, Anpassung und Gaming konnten mit WebKitGTK 2.54 farbige waagerechte Streifen zeigen.</li>
+          <li xml:lang="de">Jedes Banner hat jetzt eine feste Farbe unter seinem Bild, wie in den anderen Soplos-Apps, und WebKitGTK zeichnet es vollständig. Das Aussehen bleibt gleich.</li>
+          <li xml:lang="it">Risolto: i banner di Home, Software, Driver, Kernel, Sicurezza, Consigliati, Personalizzazione e Gaming potevano mostrare strisce orizzontali colorate con WebKitGTK 2.54.</li>
+          <li xml:lang="it">Ogni banner ha ora un colore pieno sotto l'immagine, come nelle altre app Soplos, e WebKitGTK lo disegna per intero. L'aspetto è lo stesso di prima.</li>
+          <li xml:lang="ru">Исправлено: баннеры разделов «Главная», «Программы», «Драйверы», «Ядра», «Безопасность», «Рекомендуемые», «Персонализация» и «Игры» могли показывать цветные горизонтальные полосы с WebKitGTK 2.54.</li>
+          <li xml:lang="ru">Теперь под изображением каждого баннера есть сплошной цвет, как в других приложениях Soplos, и WebKitGTK рисует его целиком. Внешний вид не изменился.</li>
+          <li xml:lang="ro">Corectat: bannerele din Acasă, Software, Drivere, Nuclee, Securitate, Recomandate, Personalizare și Gaming puteau afișa dungi orizontale colorate cu WebKitGTK 2.54.</li>
+          <li xml:lang="ro">Fiecare banner are acum o culoare plină sub imagine, ca în celelalte aplicații Soplos, iar WebKitGTK îl desenează întreg. Aspectul este același ca înainte.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-9" date="2026-12-11">
       <description>
         <p>Welcome now detects systemd-boot correctly.</p>
