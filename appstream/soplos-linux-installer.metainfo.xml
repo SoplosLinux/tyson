@@ -276,6 +276,44 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-9" date="2026-12-11">
+      <description>
+        <p>Nothing of GRUB is left with Limine or systemd-boot, the presentation shows the new apps, and the installer speaks informally in every language.</p>
+        <p xml:lang="es">Con Limine o systemd-boot no queda nada de GRUB, la presentación muestra las apps nuevas y el instalador te tutea en todos los idiomas.</p>
+        <p xml:lang="fr">Avec Limine ou systemd-boot, il ne reste rien de GRUB, la présentation montre les nouvelles applications et l’installateur te tutoie dans toutes les langues.</p>
+        <p xml:lang="pt">Com o Limine ou o systemd-boot não fica nada do GRUB, a apresentação mostra as novas aplicações e o instalador trata-te por tu em todos os idiomas.</p>
+        <p xml:lang="de">Mit Limine oder systemd-boot bleibt nichts von GRUB übrig, die Präsentation zeigt die neuen Apps und das Installationsprogramm duzt dich in allen Sprachen.</p>
+        <p xml:lang="it">Con Limine o systemd-boot non resta nulla di GRUB, la presentazione mostra le nuove app e l’installatore ti dà del tu in tutte le lingue.</p>
+        <p xml:lang="ru">С Limine или systemd-boot от GRUB ничего не остаётся, презентация показывает новые приложения, а установщик обращается к тебе на «ты» на всех языках.</p>
+        <p xml:lang="ro">Cu Limine sau systemd-boot nu mai rămâne nimic din GRUB, prezentarea arată aplicațiile noi și programul de instalare îți vorbește cu „tu” în toate limbile.</p>
+        <ul>
+          <li>Fixed: with Limine or systemd-boot, soplos-grub-theme, /boot/grub, /etc/default/grub and /etc/grub.d are removed too, and a failed GRUB purge is written to the log.</li>
+          <li xml:lang="es">Corregido: con Limine o systemd-boot también se quitan soplos-grub-theme, /boot/grub, /etc/default/grub y /etc/grub.d, y si la purga de GRUB falla queda escrito en el registro.</li>
+          <li xml:lang="fr">Corrigé : avec Limine ou systemd-boot, soplos-grub-theme, /boot/grub, /etc/default/grub et /etc/grub.d sont aussi supprimés, et un échec de la purge de GRUB est écrit dans le journal.</li>
+          <li xml:lang="pt">Corrigido: com o Limine ou o systemd-boot também se removem o soplos-grub-theme, /boot/grub, /etc/default/grub e /etc/grub.d, e uma falha na purga do GRUB fica escrita no registo.</li>
+          <li xml:lang="de">Behoben: Mit Limine oder systemd-boot werden auch soplos-grub-theme, /boot/grub, /etc/default/grub und /etc/grub.d entfernt, und ein Fehler beim Entfernen von GRUB wird protokolliert.</li>
+          <li xml:lang="it">Risolto: con Limine o systemd-boot vengono rimossi anche soplos-grub-theme, /boot/grub, /etc/default/grub e /etc/grub.d, e un errore nella rimozione di GRUB viene scritto nel registro.</li>
+          <li xml:lang="ru">Исправлено: с Limine или systemd-boot также удаляются soplos-grub-theme, /boot/grub, /etc/default/grub и /etc/grub.d, а ошибка удаления GRUB записывается в журнал.</li>
+          <li xml:lang="ro">Corectat: cu Limine sau systemd-boot sunt eliminate și soplos-grub-theme, /boot/grub, /etc/default/grub și /etc/grub.d, iar o eroare la eliminarea GRUB este scrisă în jurnal.</li>
+          <li>Changed: the presentation shows systemd-boot Editor and Limine Editor with their boot loader, all 21 Soplos apps in the closing wall, and the texts of the current Apps 3.0 presentation.</li>
+          <li xml:lang="es">Cambiado: la presentación muestra systemd-boot Editor y Limine Editor con su cargador de arranque, las 21 apps de Soplos en el muro final y los textos de la presentación Apps 3.0 actual.</li>
+          <li xml:lang="fr">Modifié : la présentation montre systemd-boot Editor et Limine Editor avec leur chargeur d’amorçage, les 21 applications Soplos dans le mur final et les textes de la présentation Apps 3.0 actuelle.</li>
+          <li xml:lang="pt">Alterado: a apresentação mostra o systemd-boot Editor e o Limine Editor com o seu gestor de arranque, as 21 aplicações Soplos no mural final e os textos da apresentação Apps 3.0 atual.</li>
+          <li xml:lang="de">Geändert: Die Präsentation zeigt systemd-boot Editor und Limine Editor mit ihrem Bootloader, alle 21 Soplos-Apps in der Abschlusswand und die Texte der aktuellen Apps-3.0-Präsentation.</li>
+          <li xml:lang="it">Modificato: la presentazione mostra systemd-boot Editor e Limine Editor con il loro bootloader, tutte le 21 app di Soplos nel muro finale e i testi dell’attuale presentazione Apps 3.0.</li>
+          <li xml:lang="ru">Изменено: презентация показывает systemd-boot Editor и Limine Editor с их загрузчиком, все 21 приложение Soplos на заключительной стене и тексты текущей презентации Apps 3.0.</li>
+          <li xml:lang="ro">Modificat: prezentarea arată systemd-boot Editor și Limine Editor cu încărcătorul lor de pornire, toate cele 21 de aplicații Soplos în peretele final și textele prezentării Apps 3.0 actuale.</li>
+          <li>Changed: the installer addresses you informally in all eight languages; German, Romanian, French, Portuguese and Russian were formal.</li>
+          <li xml:lang="es">Cambiado: el instalador te tutea en los ocho idiomas; alemán, rumano, francés, portugués y ruso trataban de usted.</li>
+          <li xml:lang="fr">Modifié : l’installateur te tutoie dans les huit langues ; l’allemand, le roumain, le français, le portugais et le russe vouvoyaient.</li>
+          <li xml:lang="pt">Alterado: o instalador trata-te por tu nos oito idiomas; alemão, romeno, francês, português e russo usavam um tratamento formal.</li>
+          <li xml:lang="de">Geändert: Das Installationsprogramm duzt dich in allen acht Sprachen; Deutsch, Rumänisch, Französisch, Portugiesisch und Russisch siezten.</li>
+          <li xml:lang="it">Modificato: l’installatore ti dà del tu in tutte le otto lingue; tedesco, rumeno, francese, portoghese e russo davano del lei.</li>
+          <li xml:lang="ru">Изменено: установщик обращается к тебе на «ты» на всех восьми языках; немецкий, румынский, французский, португальский и русский обращались на «вы».</li>
+          <li xml:lang="ro">Modificat: programul de instalare îți vorbește cu „tu” în toate cele opt limbi; germana, româna, franceza, portugheza și rusa foloseau un ton formal.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-8" date="2026-12-09">
       <description>
         <p>Fixes the images that showed as black squares on real hardware.</p>
@@ -532,15 +570,15 @@
       <description>
         <p>First stable release. It installs Tyron, Tyson and Boro with the boot loader you choose, the kernel for the level of the processor and the drivers the hardware needs, and it replaces Calamares.</p>
         <p xml:lang="es">Primera versión estable. Instala Tyron, Tyson y Boro con el gestor de arranque que elijas, el kernel para el nivel del procesador y los controladores que necesita el hardware, y sustituye a Calamares.</p>
-        <p xml:lang="fr">Première version stable. Il installe Tyron, Tyson et Boro avec le chargeur d'amorçage de votre choix, le noyau adapté au niveau du processeur et les pilotes dont le matériel a besoin, et il remplace Calamares.</p>
+        <p xml:lang="fr">Première version stable. Il installe Tyron, Tyson et Boro avec le chargeur d'amorçage que tu choisis, le noyau adapté au niveau du processeur et les pilotes dont le matériel a besoin, et il remplace Calamares.</p>
         <p xml:lang="de">Erste stabile Version. Es installiert Tyron, Tyson und Boro mit dem gewählten Bootloader, dem Kernel für die Stufe des Prozessors und den Treibern, die die Hardware braucht, und ersetzt Calamares.</p>
-        <p xml:lang="pt">Primeira versão estável. Instala o Tyron, o Tyson e o Boro com o gestor de arranque que escolher, o kernel para o nível do processador e os controladores de que o hardware precisa, e substitui o Calamares.</p>
+        <p xml:lang="pt">Primeira versão estável. Instala o Tyron, o Tyson e o Boro com o gestor de arranque que escolheres, o kernel para o nível do processador e os controladores de que o hardware precisa, e substitui o Calamares.</p>
         <p xml:lang="it">Prima versione stabile. Installa Tyron, Tyson e Boro con il boot loader che scegli, il kernel per il livello del processore e i driver di cui l'hardware ha bisogno, e sostituisce Calamares.</p>
         <p xml:lang="ro">Prima versiune stabilă. Instalează Tyron, Tyson și Boro cu încărcătorul de pornire ales, kernelul pentru nivelul procesorului și driverele de care are nevoie hardware-ul, și înlocuiește Calamares.</p>
         <p xml:lang="ru">Первая стабильная версия. Устанавливает Tyron, Tyson и Boro с выбранным загрузчиком, ядром для уровня процессора и драйверами, нужными оборудованию, и заменяет Calamares.</p>
         <p>Manual partitioning covers every mount point of Calamares and partitions of data of your own, with F2FS and JFS for the system and exFAT, NTFS and FAT32 for data.</p>
         <p xml:lang="es">El particionado manual cubre todos los puntos de montaje de Calamares y particiones de datos propias, con F2FS y JFS para el sistema y exFAT, NTFS y FAT32 para datos.</p>
-        <p xml:lang="fr">Le partitionnement manuel couvre tous les points de montage de Calamares et vos propres partitions de données, avec F2FS et JFS pour le système et exFAT, NTFS et FAT32 pour les données.</p>
+        <p xml:lang="fr">Le partitionnement manuel couvre tous les points de montage de Calamares et tes propres partitions de données, avec F2FS et JFS pour le système et exFAT, NTFS et FAT32 pour les données.</p>
         <p xml:lang="de">Die manuelle Partitionierung deckt alle Einhängepunkte von Calamares und eigene Datenpartitionen ab, mit F2FS und JFS für das System und exFAT, NTFS und FAT32 für Daten.</p>
         <p xml:lang="pt">O particionamento manual cobre todos os pontos de montagem do Calamares e partições de dados próprias, com F2FS e JFS para o sistema e exFAT, NTFS e FAT32 para dados.</p>
         <p xml:lang="it">Il partizionamento manuale copre tutti i punti di montaggio di Calamares e partizioni di dati proprie, con F2FS e JFS per il sistema ed exFAT, NTFS e FAT32 per i dati.</p>
