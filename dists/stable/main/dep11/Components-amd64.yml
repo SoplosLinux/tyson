@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261211T011619
+Time: 20261211T012901
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -2247,6 +2247,18 @@ Provides:
   binaries:
     - "soplos-panel"
 Releases:
+  - version: "3.0.0-1"
+    type: stable
+    unix-timestamp: 1796947200
+    description:
+      C: "<p>ISO Builder is presented with its 3.0 version.</p><ul><li>The sheet of ISO Builder now shows its screenshots.</li><li>The description of ISO Builder is the one of its 3.0 version.</li></ul>"
+      de: "<p>ISO Builder wird mit seiner Version 3.0 vorgestellt.</p><ul><li>Das Datenblatt von ISO Builder zeigt jetzt Bildschirmfotos.</li><li>Die Beschreibung von ISO Builder entspricht nun Version 3.0.</li></ul>"
+      es: "<p>ISO Builder se presenta con su versión 3.0.</p><ul><li>La ficha de ISO Builder muestra ahora sus capturas.</li><li>La descripción de ISO Builder es la de su versión 3.0.</li></ul>"
+      fr: "<p>ISO Builder est présenté avec sa version 3.0.</p><ul><li>La fiche d’ISO Builder affiche désormais ses captures.</li><li>La description d’ISO Builder est celle de sa version 3.0.</li></ul>"
+      it: "<p>ISO Builder viene presentato con la sua versione 3.0.</p><ul><li>La scheda di ISO Builder mostra ora le sue schermate.</li><li>La descrizione di ISO Builder è quella della versione 3.0.</li></ul>"
+      pt: "<p>O ISO Builder é apresentado com a sua versão 3.0.</p><ul><li>A ficha do ISO Builder mostra agora as suas capturas.</li><li>A descrição do ISO Builder é a da sua versão 3.0.</li></ul>"
+      ro: "<p>ISO Builder este prezentat cu versiunea sa 3.0.</p><ul><li>Fișa ISO Builder afișează acum capturile sale.</li><li>Descrierea ISO Builder este cea a versiunii 3.0.</li></ul>"
+      ru: "<p>ISO Builder представлен в версии 3.0.</p><ul><li>В карточке ISO Builder теперь есть снимки экрана.</li><li>Описание ISO Builder соответствует версии 3.0.</li></ul>"
   - version: "3.0.0"
     type: stable
     unix-timestamp: 1796860800
