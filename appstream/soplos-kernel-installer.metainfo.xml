@@ -180,6 +180,28 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-7" date="2026-12-12">
+      <description>
+        <p>The Easy Anti-Cheat boot now turns the IOMMU on with every processor.</p>
+        <p xml:lang="es">El arranque de Easy Anti-Cheat activa ahora el IOMMU con cualquier procesador.</p>
+        <p xml:lang="fr">Le démarrage Easy Anti-Cheat active désormais l'IOMMU avec tous les processeurs.</p>
+        <p xml:lang="pt">O arranque do Easy Anti-Cheat ativa agora o IOMMU com qualquer processador.</p>
+        <p xml:lang="de">Der Easy-Anti-Cheat-Start aktiviert die IOMMU jetzt bei jedem Prozessor.</p>
+        <p xml:lang="it">L'avvio Easy Anti-Cheat ora attiva l'IOMMU con qualsiasi processore.</p>
+        <p xml:lang="ru">Загрузка Easy Anti-Cheat теперь включает IOMMU на любом процессоре.</p>
+        <p xml:lang="ro">Pornirea Easy Anti-Cheat activează acum IOMMU cu orice procesor.</p>
+        <ul>
+          <li>Fixed: the Easy Anti-Cheat boot only got intel_iommu=on on Intel processors, and on AMD computers the IOMMU check did not pass. It now goes on every processor, as in Epic's Debian setup steps.</li>
+          <li xml:lang="es">Corregido: el arranque de Easy Anti-Cheat solo recibía intel_iommu=on en procesadores Intel, y en equipos AMD no pasaba la comprobación de IOMMU. Ahora se añade con cualquier procesador, como en los pasos para Debian que publica Epic.</li>
+          <li xml:lang="fr">Corrigé : le démarrage Easy Anti-Cheat ne recevait intel_iommu=on que sur les processeurs Intel, et sur les ordinateurs AMD la vérification de l'IOMMU échouait. Il est désormais ajouté sur tous les processeurs, comme dans les étapes pour Debian publiées par Epic.</li>
+          <li xml:lang="pt">Corrigido: o arranque do Easy Anti-Cheat só recebia intel_iommu=on em processadores Intel, e em computadores AMD a verificação do IOMMU não passava. Agora é adicionado com qualquer processador, como nos passos para Debian publicados pela Epic.</li>
+          <li xml:lang="de">Behoben: Der Easy-Anti-Cheat-Start erhielt intel_iommu=on nur auf Intel-Prozessoren, und auf AMD-Rechnern schlug die IOMMU-Prüfung fehl. Es wird jetzt bei jedem Prozessor gesetzt, wie in Epics Einrichtungsschritten für Debian.</li>
+          <li xml:lang="it">Risolto: l'avvio Easy Anti-Cheat riceveva intel_iommu=on solo sui processori Intel, e sui computer AMD la verifica dell'IOMMU non passava. Ora viene aggiunto con qualsiasi processore, come nei passaggi per Debian pubblicati da Epic.</li>
+          <li xml:lang="ru">Исправлено: загрузка Easy Anti-Cheat получала intel_iommu=on только на процессорах Intel, и на компьютерах AMD проверка IOMMU не проходила. Теперь параметр добавляется на любом процессоре, как в инструкции Epic для Debian.</li>
+          <li xml:lang="ro">Corectat: pornirea Easy Anti-Cheat primea intel_iommu=on doar pe procesoarele Intel, iar pe calculatoarele AMD verificarea IOMMU nu trecea. Acum se adaugă cu orice procesor, ca în pașii pentru Debian publicați de Epic.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-6" date="2026-12-12">
       <description>
         <p>Easy Anti-Cheat with systemd-boot now boots with Secure Boot on, and the Easy Anti-Cheat tab detects the boot loader and says when it is done.</p>
