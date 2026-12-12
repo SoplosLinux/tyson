@@ -561,17 +561,17 @@ Description: GRUB theme package for Soplos Linux Tyson.
  Build date: 2026-09-28
 
 Package: soplos-icons
-Version: 1.0.0-7
+Version: 1.0.0-8
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://github.com/SoplosLinux/soplos-icons
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-icons/soplos-icons_1.0.0-7_all.deb
-Size: 408356
-SHA256: eb1b04f1229f43f51e72be6812bbea36c632b2ab13feb51dc21dc76be98bacb5
-SHA1: 1f100ef40c6851942ed2ee82026c60de865b676b
-MD5sum: 2deb0c7bf9a63f9a208074a872cd204d
+Filename: pool/main/s/soplos-icons/soplos-icons_1.0.0-8_all.deb
+Size: 421916
+SHA256: dc6707960142c440d014805d94c6639864c145dfe15aa6f7b988534aa1596fb8
+SHA1: d98b234ed4228c8745326d1bbb51aa5cd7084c6a
+MD5sum: c9b194e4544189fdfe80cf4f7c52ee35
 Description: Soplos Icons, the original icon theme of Soplos Linux
  An original SVG icon theme in amber, orange, red and graphite, installed in
  /usr/share/icons/Soplos. It depends on no other package. Icons it does not
@@ -579,7 +579,7 @@ Description: Soplos Icons, the original icon theme of Soplos Linux
  installed.
  .
  Artwork by Sergi Perich and Juanjo Menent.
- Build date: 2026-12-08
+ Build date: 2026-12-12
 
 Package: soplos-kernel-installer
 Version: 3.0.0-7
