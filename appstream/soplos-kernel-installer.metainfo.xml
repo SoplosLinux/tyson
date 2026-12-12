@@ -180,6 +180,44 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-6" date="2026-12-12">
+      <description>
+        <p>Easy Anti-Cheat with systemd-boot now boots with Secure Boot on, and the Easy Anti-Cheat tab detects the boot loader and says when it is done.</p>
+        <p xml:lang="es">Easy Anti-Cheat con systemd-boot ya arranca con Secure Boot activo, y la pestaña Easy Anti-Cheat detecta el gestor de arranque y avisa al terminar.</p>
+        <p xml:lang="fr">Easy Anti-Cheat avec systemd-boot démarre désormais avec Secure Boot actif, et l'onglet Easy Anti-Cheat détecte le chargeur d'amorçage et prévient quand il a terminé.</p>
+        <p xml:lang="pt">O Easy Anti-Cheat com systemd-boot já arranca com o Secure Boot ativo, e o separador Easy Anti-Cheat deteta o gestor de arranque e avisa quando termina.</p>
+        <p xml:lang="de">Easy Anti-Cheat mit systemd-boot startet jetzt mit aktivem Secure Boot, und der Easy-Anti-Cheat-Tab erkennt den Bootloader und meldet, wenn er fertig ist.</p>
+        <p xml:lang="it">Easy Anti-Cheat con systemd-boot ora si avvia con Secure Boot attivo, e la scheda Easy Anti-Cheat rileva il bootloader e avvisa quando ha finito.</p>
+        <p xml:lang="ru">Easy Anti-Cheat с systemd-boot теперь загружается с включённым Secure Boot, а вкладка Easy Anti-Cheat определяет загрузчик и сообщает о завершении.</p>
+        <p xml:lang="ro">Easy Anti-Cheat cu systemd-boot pornește acum cu Secure Boot activ, iar fila Easy Anti-Cheat detectează încărcătorul de boot și anunță când a terminat.</p>
+        <ul>
+          <li>Fixed: with systemd-boot, setting up Easy Anti-Cheat installs shim in front of the Debian systemd-boot, so it boots with Secure Boot on and the Easy Anti-Cheat entry can be picked from its menu or set as the default in the systemd-boot editor.</li>
+          <li xml:lang="es">Corregido: con systemd-boot, configurar Easy Anti-Cheat instala shim delante del systemd-boot de Debian, de modo que arranca con Secure Boot activo y la entrada de Easy Anti-Cheat se puede elegir en su menú o marcar como predeterminada en el editor de systemd-boot.</li>
+          <li xml:lang="fr">Corrigé : avec systemd-boot, la configuration d'Easy Anti-Cheat installe shim devant le systemd-boot de Debian, qui démarre ainsi avec Secure Boot actif ; l'entrée Easy Anti-Cheat peut être choisie dans son menu ou définie par défaut dans l'éditeur de systemd-boot.</li>
+          <li xml:lang="pt">Corrigido: com systemd-boot, configurar o Easy Anti-Cheat instala o shim à frente do systemd-boot do Debian, que assim arranca com o Secure Boot ativo, e a entrada do Easy Anti-Cheat pode ser escolhida no seu menu ou definida como predefinida no editor do systemd-boot.</li>
+          <li xml:lang="de">Behoben: Mit systemd-boot installiert die Einrichtung von Easy Anti-Cheat Shim vor dem systemd-boot von Debian, sodass es mit aktivem Secure Boot startet; der Easy-Anti-Cheat-Eintrag lässt sich im Menü wählen oder im systemd-boot-Editor als Standard festlegen.</li>
+          <li xml:lang="it">Risolto: con systemd-boot, la configurazione di Easy Anti-Cheat installa shim davanti al systemd-boot di Debian, che così si avvia con Secure Boot attivo; la voce Easy Anti-Cheat si può scegliere nel menu o impostare come predefinita nell'editor di systemd-boot.</li>
+          <li xml:lang="ru">Исправлено: при systemd-boot настройка Easy Anti-Cheat устанавливает shim перед systemd-boot из Debian, поэтому он загружается с включённым Secure Boot, а запись Easy Anti-Cheat можно выбрать в меню или сделать записью по умолчанию в редакторе systemd-boot.</li>
+          <li xml:lang="ro">Corectat: cu systemd-boot, configurarea Easy Anti-Cheat instalează shim în fața systemd-boot-ului Debian, care pornește astfel cu Secure Boot activ, iar intrarea Easy Anti-Cheat poate fi aleasă din meniu sau setată ca implicită în editorul systemd-boot.</li>
+          <li>Fixed: the Easy Anti-Cheat tab detects the boot loader on installs where only root can read the EFI partition, and never preselects one it could not detect.</li>
+          <li xml:lang="es">Corregido: la pestaña Easy Anti-Cheat detecta el gestor de arranque en instalaciones donde solo root puede leer la partición EFI, y nunca marca uno que no ha podido detectar.</li>
+          <li xml:lang="fr">Corrigé : l'onglet Easy Anti-Cheat détecte le chargeur d'amorçage sur les installations où seul root peut lire la partition EFI, et ne présélectionne jamais un chargeur qu'il n'a pas pu détecter.</li>
+          <li xml:lang="pt">Corrigido: o separador Easy Anti-Cheat deteta o gestor de arranque em instalações onde só o root pode ler a partição EFI, e nunca marca um que não conseguiu detetar.</li>
+          <li xml:lang="de">Behoben: Der Easy-Anti-Cheat-Tab erkennt den Bootloader auf Installationen, bei denen nur root die EFI-Partition lesen kann, und wählt nie einen vor, den er nicht erkannt hat.</li>
+          <li xml:lang="it">Risolto: la scheda Easy Anti-Cheat rileva il bootloader nelle installazioni in cui solo root può leggere la partizione EFI, e non preseleziona mai uno che non ha potuto rilevare.</li>
+          <li xml:lang="ru">Исправлено: вкладка Easy Anti-Cheat определяет загрузчик в установках, где раздел EFI доступен только root, и никогда не выбирает заранее загрузчик, который не удалось определить.</li>
+          <li xml:lang="ro">Corectat: fila Easy Anti-Cheat detectează încărcătorul de boot pe instalările în care doar root poate citi partiția EFI și nu preselectează niciodată unul pe care nu l-a putut detecta.</li>
+          <li>Fixed: setting up or removing Easy Anti-Cheat now ends with a message that says it is done and what comes next.</li>
+          <li xml:lang="es">Corregido: configurar o quitar Easy Anti-Cheat termina ahora con un mensaje que dice que ha acabado y qué hacer después.</li>
+          <li xml:lang="fr">Corrigé : la configuration ou la suppression d'Easy Anti-Cheat se termine désormais par un message indiquant que c'est fini et la suite.</li>
+          <li xml:lang="pt">Corrigido: configurar ou remover o Easy Anti-Cheat termina agora com uma mensagem que diz que acabou e o que fazer a seguir.</li>
+          <li xml:lang="de">Behoben: Das Einrichten oder Entfernen von Easy Anti-Cheat endet jetzt mit einer Meldung, dass es fertig ist und wie es weitergeht.</li>
+          <li xml:lang="it">Risolto: configurare o rimuovere Easy Anti-Cheat ora termina con un messaggio che dice che ha finito e cosa fare dopo.</li>
+          <li xml:lang="ru">Исправлено: настройка или удаление Easy Anti-Cheat теперь завершается сообщением о готовности и о дальнейших шагах.</li>
+          <li xml:lang="ro">Corectat: configurarea sau eliminarea Easy Anti-Cheat se încheie acum cu un mesaj că s-a terminat și ce urmează.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-5" date="2026-12-09">
       <description>
         <p>Fixes the images that showed as black squares on real hardware.</p>
