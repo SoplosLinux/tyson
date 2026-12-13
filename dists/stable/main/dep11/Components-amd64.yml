@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261212T200818
+Time: 20261213T163551
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3849,6 +3849,97 @@ Releases:
       pt: "<p>Primeira versão estável.</p><ul><li>Tempo de espera, entrada por defeito, tamanho do texto do menu e parâmetros do kernel.</li><li>Entradas de arranque, com as tuas próprias que se podem adicionar e remover.</li><li>Compatível com Secure Boot: os kernels e o carregador nunca são tocados.</li></ul>"
       ro: "<p>Prima versiune stabilă.</p><ul><li>Timpul de așteptare, intrarea implicită, dimensiunea textului meniului și parametrii kernelului.</li><li>Intrări de pornire, cu cele proprii care pot fi adăugate și șterse.</li><li>Sigur cu Secure Boot: kernelurile și încărcătorul nu sunt atinse niciodată.</li></ul>"
       ru: "<p>Первая стабильная версия.</p><ul><li>Время ожидания, запись по умолчанию, размер текста меню и параметры ядра.</li><li>Записи загрузки, включая собственные, которые можно добавлять и удалять.</li><li>Совместимо с Secure Boot: ядра и загрузчик не изменяются.</li></ul>"
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: "org.soplos.terminal"
+Package: "soplos-terminal"
+Name:
+  C: "Soplos Terminal"
+  de: "Soplos Terminal"
+  en: "Soplos Terminal"
+  es: "Terminal de Soplos"
+  fr: "Terminal de Soplos"
+  it: "Terminale di Soplos"
+  pt: "Terminal do Soplos"
+  ro: "Terminal Soplos"
+  ru: "Терминал Soplos"
+Summary:
+  C: "Terminal emulator for Soplos Linux"
+  de: "Terminalemulator für Soplos Linux"
+  en: "Terminal emulator for Soplos Linux"
+  es: "Emulador de terminal para Soplos Linux"
+  fr: "Émulateur de terminal pour Soplos Linux"
+  it: "Emulatore di terminale per Soplos Linux"
+  pt: "Emulador de terminal para o Soplos Linux"
+  ro: "Emulator de terminal pentru Soplos Linux"
+  ru: "Эмулятор терминала для Soplos Linux"
+Description:
+  C: "<p>Soplos Terminal has tabs with an overview, split panes and images in the kitty graphics protocol, with the look of the other Soplos 3.0 applications. It draws with the GPU when there is one and with a 2D canvas when there is not.</p>"
+  de: "<p>Soplos Terminal bietet Tabs mit Übersicht, geteilte Bereiche und Bilder über das Grafikprotokoll von kitty, im Stil der übrigen Soplos-3.0-Anwendungen. Es zeichnet mit der GPU, wenn vorhanden, sonst mit einer 2D-Zeichenfläche.</p>"
+  es: "<p>Terminal de Soplos tiene pestañas con vista general, paneles divididos e imágenes con el protocolo gráfico de kitty, con el aspecto de las demás aplicaciones 3.0 de Soplos. Dibuja con la GPU si la hay y con un lienzo 2D si no.</p>"
+  fr: "<p>Terminal de Soplos propose des onglets avec vue d'ensemble, des panneaux divisés et des images via le protocole graphique de kitty, dans le style des autres applications 3.0 de Soplos. Il utilise le GPU s'il existe et un canevas 2D sinon.</p>"
+  it: "<p>Terminale di Soplos offre schede con panoramica, pannelli divisi e immagini con il protocollo grafico di kitty, con lo stile delle altre applicazioni 3.0 di Soplos. Disegna con la GPU, se presente, altrimenti con un canvas 2D.</p>"
+  pt: "<p>O Terminal do Soplos tem separadores com visão geral, painéis divididos e imagens com o protocolo gráfico do kitty, com o aspeto das restantes aplicações 3.0 do Soplos. Desenha com a GPU, se existir, e com uma tela 2D se não existir.</p>"
+  ro: "<p>Terminal Soplos are file cu prezentare generală, panouri împărțite și imagini prin protocolul grafic kitty, în stilul celorlalte aplicații Soplos 3.0. Desenează cu GPU-ul, dacă există, iar altfel cu un canvas 2D.</p>"
+  ru: "<p>В Терминале Soplos есть вкладки с обзором, разделённые панели и изображения по графическому протоколу kitty, в стиле остальных приложений Soplos 3.0. Он рисует на GPU, если он есть, и на 2D-холсте, если нет.</p>"
+ProjectLicense: "GPL-3.0-or-later"
+Url:
+  homepage: "https://soplos.org"
+Categories:
+  - "System"
+  - "TerminalEmulator"
+Keywords:
+  C:
+    - "terminal"
+    - "console"
+    - "shell"
+    - "command line"
+  es:
+    - "terminal"
+    - "consola"
+    - "línea de comandos"
+Icon:
+  cached:
+    - name: "soplos-terminal.png"
+      width: 48
+      height: 48
+    - name: "soplos-terminal.png"
+      width: 64
+      height: 64
+    - name: "soplos-terminal.png"
+      width: 128
+      height: 128
+  remote:
+    - url: "soplos-terminal/icons/48x48/soplos-terminal.png"
+      width: 48
+      height: 48
+    - url: "soplos-terminal/icons/64x64/soplos-terminal.png"
+      width: 64
+      height: 64
+    - url: "soplos-terminal/icons/128x128/soplos-terminal.png"
+      width: 128
+      height: 128
+Launchable:
+  desktop-id:
+    - "soplos-terminal.desktop"
+Provides:
+  binaries:
+    - "soplos-terminal"
+Releases:
+  - version: "0.0.1"
+    type: stable
+    unix-timestamp: 1797120000
+    description:
+      C: "<p>First release of the Tauri version: tabs with an overview, split panes and images in the kitty graphics protocol, in the style of the other 3.0 applications.</p><ul><li>Added: tabs with a live overview, and split panes with draggable dividers.</li><li>Added: images in full quality with the kitty graphics protocol, as in Ghostty, and fastfetch shows its logo.</li><li>Added: automatic rendering with the GPU or a 2D canvas, and settings for theme, font, opacity, cursor and shell.</li></ul>"
+      de: "<p>Erste Version der Tauri-Ausgabe: Tabs mit Übersicht, geteilte Bereiche und Bilder über das Grafikprotokoll von kitty, im Stil der übrigen 3.0-Anwendungen.</p><ul><li>Hinzugefügt: Tabs mit Live-Übersicht und geteilte Bereiche mit verschiebbaren Trennern.</li><li>Hinzugefügt: Bilder in voller Qualität über das Grafikprotokoll von kitty, wie in Ghostty, und fastfetch zeigt sein Logo.</li><li>Hinzugefügt: automatische Darstellung mit der GPU oder einer 2D-Zeichenfläche sowie Einstellungen für Thema, Schrift, Deckkraft, Cursor und Shell.</li></ul>"
+      es: "<p>Primera versión de la edición Tauri: pestañas con vista general, paneles divididos e imágenes con el protocolo gráfico de kitty, con el estilo de las demás aplicaciones 3.0.</p><ul><li>Añadido: pestañas con vista general en directo y paneles divididos con separadores arrastrables.</li><li>Añadido: imágenes en plena calidad con el protocolo gráfico de kitty, como en Ghostty, y fastfetch muestra su logo.</li><li>Añadido: dibujo automático con la GPU o con un lienzo 2D, y ajustes de tema, fuente, opacidad, cursor y shell.</li></ul>"
+      fr: "<p>Première version de l'édition Tauri : onglets avec vue d'ensemble, panneaux divisés et images via le protocole graphique de kitty, dans le style des autres applications 3.0.</p><ul><li>Ajouté : onglets avec vue d'ensemble en direct et panneaux divisés à séparateurs déplaçables.</li><li>Ajouté : images en pleine qualité via le protocole graphique de kitty, comme dans Ghostty, et fastfetch affiche son logo.</li><li>Ajouté : rendu automatique par le GPU ou un canevas 2D, et réglages du thème, de la police, de l'opacité, du curseur et du shell.</li></ul>"
+      it: "<p>Prima versione dell'edizione Tauri: schede con panoramica, pannelli divisi e immagini con il protocollo grafico di kitty, nello stile delle altre applicazioni 3.0.</p><ul><li>Aggiunto: schede con panoramica in tempo reale e pannelli divisi con divisori trascinabili.</li><li>Aggiunto: immagini a piena qualità con il protocollo grafico di kitty, come in Ghostty, e fastfetch mostra il suo logo.</li><li>Aggiunto: disegno automatico con la GPU o con un canvas 2D e impostazioni di tema, carattere, opacità, cursore e shell.</li></ul>"
+      pt: "<p>Primeira versão da edição Tauri: separadores com visão geral, painéis divididos e imagens com o protocolo gráfico do kitty, ao estilo das restantes aplicações 3.0.</p><ul><li>Adicionado: separadores com visão geral em direto e painéis divididos com divisórias arrastáveis.</li><li>Adicionado: imagens em plena qualidade com o protocolo gráfico do kitty, como no Ghostty, e o fastfetch mostra o seu logótipo.</li><li>Adicionado: desenho automático com a GPU ou uma tela 2D, e definições de tema, tipo de letra, opacidade, cursor e shell.</li></ul>"
+      ro: "<p>Prima versiune a ediției Tauri: file cu prezentare generală, panouri împărțite și imagini prin protocolul grafic kitty, în stilul celorlalte aplicații 3.0.</p><ul><li>Adăugat: file cu prezentare generală în timp real și panouri împărțite cu separatoare glisabile.</li><li>Adăugat: imagini la calitate maximă prin protocolul grafic kitty, ca în Ghostty, iar fastfetch își afișează sigla.</li><li>Adăugat: randare automată cu GPU-ul sau cu un canvas 2D și setări pentru temă, font, opacitate, cursor și shell.</li></ul>"
+      ru: "<p>Первая версия на Tauri: вкладки с обзором, разделённые панели и изображения по графическому протоколу kitty, в стиле остальных приложений 3.0.</p><ul><li>Добавлено: вкладки с обзором в реальном времени и разделённые панели с перетаскиваемыми разделителями.</li><li>Добавлено: изображения в полном качестве по графическому протоколу kitty, как в Ghostty, и fastfetch показывает свой логотип.</li><li>Добавлено: автоматическая отрисовка на GPU или 2D-холсте и настройки темы, шрифта, прозрачности, курсора и оболочки.</li></ul>"
 ContentRating:
   oars-1.1: {}
 ---

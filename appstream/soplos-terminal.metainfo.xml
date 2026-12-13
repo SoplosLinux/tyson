@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.soplos.terminal</id>
+  <pkgname>soplos-terminal</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <project_group>org.soplos</project_group>
+
+  <name>Soplos Terminal</name>
+  <name xml:lang="en">Soplos Terminal</name>
+  <name xml:lang="es">Terminal de Soplos</name>
+  <name xml:lang="fr">Terminal de Soplos</name>
+  <name xml:lang="de">Soplos Terminal</name>
+  <name xml:lang="pt">Terminal do Soplos</name>
+  <name xml:lang="it">Terminale di Soplos</name>
+  <name xml:lang="ro">Terminal Soplos</name>
+  <name xml:lang="ru">Терминал Soplos</name>
+
+  <summary>Terminal emulator for Soplos Linux</summary>
+  <summary xml:lang="en">Terminal emulator for Soplos Linux</summary>
+  <summary xml:lang="es">Emulador de terminal para Soplos Linux</summary>
+  <summary xml:lang="fr">Émulateur de terminal pour Soplos Linux</summary>
+  <summary xml:lang="de">Terminalemulator für Soplos Linux</summary>
+  <summary xml:lang="pt">Emulador de terminal para o Soplos Linux</summary>
+  <summary xml:lang="it">Emulatore di terminale per Soplos Linux</summary>
+  <summary xml:lang="ro">Emulator de terminal pentru Soplos Linux</summary>
+  <summary xml:lang="ru">Эмулятор терминала для Soplos Linux</summary>
+
+  <description>
+    <p>
+      Soplos Terminal has tabs with an overview, split panes and images in the
+      kitty graphics protocol, with the look of the other Soplos 3.0
+      applications. It draws with the GPU when there is one and with a 2D
+      canvas when there is not.
+    </p>
+    <p xml:lang="es">
+      Terminal de Soplos tiene pestañas con vista general, paneles divididos e
+      imágenes con el protocolo gráfico de kitty, con el aspecto de las demás
+      aplicaciones 3.0 de Soplos. Dibuja con la GPU si la hay y con un lienzo
+      2D si no.
+    </p>
+    <p xml:lang="fr">
+      Terminal de Soplos propose des onglets avec vue d'ensemble, des panneaux
+      divisés et des images via le protocole graphique de kitty, dans le style
+      des autres applications 3.0 de Soplos. Il utilise le GPU s'il existe et
+      un canevas 2D sinon.
+    </p>
+    <p xml:lang="de">
+      Soplos Terminal bietet Tabs mit Übersicht, geteilte Bereiche und Bilder
+      über das Grafikprotokoll von kitty, im Stil der übrigen Soplos-3.0-Anwendungen.
+      Es zeichnet mit der GPU, wenn vorhanden, sonst mit einer 2D-Zeichenfläche.
+    </p>
+    <p xml:lang="pt">
+      O Terminal do Soplos tem separadores com visão geral, painéis divididos e
+      imagens com o protocolo gráfico do kitty, com o aspeto das restantes
+      aplicações 3.0 do Soplos. Desenha com a GPU, se existir, e com uma tela
+      2D se não existir.
+    </p>
+    <p xml:lang="it">
+      Terminale di Soplos offre schede con panoramica, pannelli divisi e immagini
+      con il protocollo grafico di kitty, con lo stile delle altre applicazioni
+      3.0 di Soplos. Disegna con la GPU, se presente, altrimenti con un canvas 2D.
+    </p>
+    <p xml:lang="ro">
+      Terminal Soplos are file cu prezentare generală, panouri împărțite și imagini
+      prin protocolul grafic kitty, în stilul celorlalte aplicații Soplos 3.0.
+      Desenează cu GPU-ul, dacă există, iar altfel cu un canvas 2D.
+    </p>
+    <p xml:lang="ru">
+      В Терминале Soplos есть вкладки с обзором, разделённые панели и изображения
+      по графическому протоколу kitty, в стиле остальных приложений Soplos 3.0.
+      Он рисует на GPU, если он есть, и на 2D-холсте, если нет.
+    </p>
+  </description>
+
+  <categories>
+    <category>System</category>
+    <category>TerminalEmulator</category>
+  </categories>
+
+  <keywords>
+    <keyword>terminal</keyword>
+    <keyword>console</keyword>
+    <keyword>shell</keyword>
+    <keyword>command line</keyword>
+    <keyword xml:lang="es">terminal</keyword>
+    <keyword xml:lang="es">consola</keyword>
+    <keyword xml:lang="es">línea de comandos</keyword>
+  </keywords>
+
+  <launchable type="desktop-id">soplos-terminal.desktop</launchable>
+  <provides>
+    <binary>soplos-terminal</binary>
+  </provides>
+  <url type="homepage">https://soplos.org</url>
+
+  <releases>
+    <release version="0.0.1" date="2026-12-13">
+      <description>
+        <p>First release of the Tauri version: tabs with an overview, split panes and images in the kitty graphics protocol, in the style of the other 3.0 applications.</p>
+        <p xml:lang="es">Primera versión de la edición Tauri: pestañas con vista general, paneles divididos e imágenes con el protocolo gráfico de kitty, con el estilo de las demás aplicaciones 3.0.</p>
+        <p xml:lang="fr">Première version de l'édition Tauri : onglets avec vue d'ensemble, panneaux divisés et images via le protocole graphique de kitty, dans le style des autres applications 3.0.</p>
+        <p xml:lang="de">Erste Version der Tauri-Ausgabe: Tabs mit Übersicht, geteilte Bereiche und Bilder über das Grafikprotokoll von kitty, im Stil der übrigen 3.0-Anwendungen.</p>
+        <p xml:lang="pt">Primeira versão da edição Tauri: separadores com visão geral, painéis divididos e imagens com o protocolo gráfico do kitty, ao estilo das restantes aplicações 3.0.</p>
+        <p xml:lang="it">Prima versione dell'edizione Tauri: schede con panoramica, pannelli divisi e immagini con il protocollo grafico di kitty, nello stile delle altre applicazioni 3.0.</p>
+        <p xml:lang="ro">Prima versiune a ediției Tauri: file cu prezentare generală, panouri împărțite și imagini prin protocolul grafic kitty, în stilul celorlalte aplicații 3.0.</p>
+        <p xml:lang="ru">Первая версия на Tauri: вкладки с обзором, разделённые панели и изображения по графическому протоколу kitty, в стиле остальных приложений 3.0.</p>
+        <ul>
+          <li>Added: tabs with a live overview, and split panes with draggable dividers.</li>
+          <li xml:lang="es">Añadido: pestañas con vista general en directo y paneles divididos con separadores arrastrables.</li>
+          <li xml:lang="fr">Ajouté : onglets avec vue d'ensemble en direct et panneaux divisés à séparateurs déplaçables.</li>
+          <li xml:lang="de">Hinzugefügt: Tabs mit Live-Übersicht und geteilte Bereiche mit verschiebbaren Trennern.</li>
+          <li xml:lang="pt">Adicionado: separadores com visão geral em direto e painéis divididos com divisórias arrastáveis.</li>
+          <li xml:lang="it">Aggiunto: schede con panoramica in tempo reale e pannelli divisi con divisori trascinabili.</li>
+          <li xml:lang="ro">Adăugat: file cu prezentare generală în timp real și panouri împărțite cu separatoare glisabile.</li>
+          <li xml:lang="ru">Добавлено: вкладки с обзором в реальном времени и разделённые панели с перетаскиваемыми разделителями.</li>
+
+          <li>Added: images in full quality with the kitty graphics protocol, as in Ghostty, and fastfetch shows its logo.</li>
+          <li xml:lang="es">Añadido: imágenes en plena calidad con el protocolo gráfico de kitty, como en Ghostty, y fastfetch muestra su logo.</li>
+          <li xml:lang="fr">Ajouté : images en pleine qualité via le protocole graphique de kitty, comme dans Ghostty, et fastfetch affiche son logo.</li>
+          <li xml:lang="de">Hinzugefügt: Bilder in voller Qualität über das Grafikprotokoll von kitty, wie in Ghostty, und fastfetch zeigt sein Logo.</li>
+          <li xml:lang="pt">Adicionado: imagens em plena qualidade com o protocolo gráfico do kitty, como no Ghostty, e o fastfetch mostra o seu logótipo.</li>
+          <li xml:lang="it">Aggiunto: immagini a piena qualità con il protocollo grafico di kitty, come in Ghostty, e fastfetch mostra il suo logo.</li>
+          <li xml:lang="ro">Adăugat: imagini la calitate maximă prin protocolul grafic kitty, ca în Ghostty, iar fastfetch își afișează sigla.</li>
+          <li xml:lang="ru">Добавлено: изображения в полном качестве по графическому протоколу kitty, как в Ghostty, и fastfetch показывает свой логотип.</li>
+
+          <li>Added: automatic rendering with the GPU or a 2D canvas, and settings for theme, font, opacity, cursor and shell.</li>
+          <li xml:lang="es">Añadido: dibujo automático con la GPU o con un lienzo 2D, y ajustes de tema, fuente, opacidad, cursor y shell.</li>
+          <li xml:lang="fr">Ajouté : rendu automatique par le GPU ou un canevas 2D, et réglages du thème, de la police, de l'opacité, du curseur et du shell.</li>
+          <li xml:lang="de">Hinzugefügt: automatische Darstellung mit der GPU oder einer 2D-Zeichenfläche sowie Einstellungen für Thema, Schrift, Deckkraft, Cursor und Shell.</li>
+          <li xml:lang="pt">Adicionado: desenho automático com a GPU ou uma tela 2D, e definições de tema, tipo de letra, opacidade, cursor e shell.</li>
+          <li xml:lang="it">Aggiunto: disegno automatico con la GPU o con un canvas 2D e impostazioni di tema, carattere, opacità, cursore e shell.</li>
+          <li xml:lang="ro">Adăugat: randare automată cu GPU-ul sau cu un canvas 2D și setări pentru temă, font, opacitate, cursor și shell.</li>
+          <li xml:lang="ru">Добавлено: автоматическая отрисовка на GPU или 2D-холсте и настройки темы, шрифта, прозрачности, курсора и оболочки.</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>
