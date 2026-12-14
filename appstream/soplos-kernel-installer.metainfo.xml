@@ -180,6 +180,52 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-8" date="2026-12-14">
+      <description>
+        <p>Kernel builds no longer fill the disk: the build folder only exists while a kernel is built, and the window cannot be closed during a build.</p>
+        <p xml:lang="es">Compilar kernels ya no llena el disco: la carpeta de compilación solo existe mientras se compila, y la ventana no se puede cerrar durante una compilación.</p>
+        <p xml:lang="fr">La compilation des noyaux ne remplit plus le disque : le dossier de compilation n'existe que pendant la compilation, et la fenêtre ne peut pas être fermée pendant celle-ci.</p>
+        <p xml:lang="pt">Compilar kernels já não enche o disco: a pasta de compilação só existe enquanto se compila, e a janela não pode ser fechada durante uma compilação.</p>
+        <p xml:lang="de">Das Kompilieren von Kerneln füllt die Festplatte nicht mehr: Der Build-Ordner existiert nur während eines Builds, und das Fenster lässt sich währenddessen nicht schließen.</p>
+        <p xml:lang="it">Compilare i kernel non riempie più il disco: la cartella di compilazione esiste solo durante la compilazione, e la finestra non si può chiudere mentre si compila.</p>
+        <p xml:lang="ru">Сборка ядер больше не заполняет диск: папка сборки существует только во время сборки, а окно нельзя закрыть, пока идёт сборка.</p>
+        <p xml:lang="ro">Compilarea nucleelor nu mai umple discul: folderul de compilare există doar în timpul compilării, iar fereastra nu poate fi închisă în timpul unei compilări.</p>
+        <ul>
+          <li>Fixed: the build folder ~/kernel_build is deleted whole when a build or a batch ends, done, failed or cancelled, and when the program starts if a killed build left it. Sources of failed builds, other versions, downloads and packages no longer pile up in the home folder.</li>
+          <li xml:lang="es">Corregido: la carpeta de compilación ~/kernel_build se borra entera al terminar una compilación o un lote, bien, con error o cancelado, y al abrir el programa si la dejó una compilación interrumpida. Ya no se acumulan en la carpeta personal fuentes de compilaciones fallidas, otras versiones, descargas ni paquetes.</li>
+          <li xml:lang="fr">Corrigé : le dossier de compilation ~/kernel_build est entièrement supprimé à la fin d'une compilation ou d'un lot, réussi, échoué ou annulé, et au démarrage du programme si une compilation interrompue l'a laissé. Les sources des compilations échouées, des autres versions, les téléchargements et les paquets ne s'accumulent plus dans le dossier personnel.</li>
+          <li xml:lang="pt">Corrigido: a pasta de compilação ~/kernel_build é apagada por completo quando termina uma compilação ou um lote, com sucesso, com erro ou cancelado, e ao abrir o programa se uma compilação interrompida a deixou. Já não se acumulam na pasta pessoal fontes de compilações falhadas, outras versões, transferências nem pacotes.</li>
+          <li xml:lang="de">Behoben: Der Build-Ordner ~/kernel_build wird vollständig gelöscht, wenn ein Build oder ein Stapel endet, erfolgreich, fehlgeschlagen oder abgebrochen, und beim Programmstart, falls ein abgebrochener Build ihn hinterlassen hat. Quellen fehlgeschlagener Builds, anderer Versionen, Downloads und Pakete sammeln sich nicht mehr im persönlichen Ordner an.</li>
+          <li xml:lang="it">Risolto: la cartella di compilazione ~/kernel_build viene eliminata per intero al termine di una compilazione o di un lotto, riuscito, fallito o annullato, e all'avvio del programma se l'ha lasciata una compilazione interrotta. Sorgenti di compilazioni fallite, altre versioni, download e pacchetti non si accumulano più nella cartella personale.</li>
+          <li xml:lang="ru">Исправлено: папка сборки ~/kernel_build удаляется целиком по окончании сборки или пакета — успешной, неудачной или отменённой — и при запуске программы, если её оставила прерванная сборка. Исходники неудачных сборок, других версий, загрузки и пакеты больше не накапливаются в домашней папке.</li>
+          <li xml:lang="ro">Corectat: folderul de compilare ~/kernel_build este șters complet la terminarea unei compilări sau a unui lot, reușită, eșuată sau anulată, și la pornirea programului dacă l-a lăsat o compilare întreruptă. Sursele compilărilor eșuate, alte versiuni, descărcările și pachetele nu se mai adună în folderul personal.</li>
+          <li>Fixed: the window cannot be closed while a kernel is built; the build has to be cancelled first.</li>
+          <li xml:lang="es">Corregido: la ventana no se puede cerrar mientras se compila un kernel; hay que cancelar antes la compilación.</li>
+          <li xml:lang="fr">Corrigé : la fenêtre ne peut pas être fermée pendant la compilation d'un noyau ; il faut d'abord annuler la compilation.</li>
+          <li xml:lang="pt">Corrigido: a janela não pode ser fechada enquanto se compila um kernel; é preciso cancelar antes a compilação.</li>
+          <li xml:lang="de">Behoben: Das Fenster lässt sich nicht schließen, während ein Kernel kompiliert wird; der Build muss zuerst abgebrochen werden.</li>
+          <li xml:lang="it">Risolto: la finestra non si può chiudere mentre si compila un kernel; occorre prima annullare la compilazione.</li>
+          <li xml:lang="ru">Исправлено: окно нельзя закрыть во время сборки ядра; сначала нужно отменить сборку.</li>
+          <li xml:lang="ro">Corectat: fereastra nu poate fi închisă în timp ce se compilează un nucleu; mai întâi trebuie anulată compilarea.</li>
+          <li>Fixed: a build checks the free space before it starts (30 GB for a gaming kernel, 15 GB for the rest), and the debug information of the gaming kernels is compressed with zstd, so they need much less disk.</li>
+          <li xml:lang="es">Corregido: la compilación comprueba el espacio libre antes de empezar (30 GB para un kernel de juegos y 15 GB para el resto), y la información de depuración de los kernels de juegos se comprime con zstd, así que necesitan mucho menos disco.</li>
+          <li xml:lang="fr">Corrigé : la compilation vérifie l'espace libre avant de commencer (30 Go pour un noyau de jeu, 15 Go pour les autres), et les informations de débogage des noyaux de jeu sont compressées avec zstd, ils occupent donc beaucoup moins de disque.</li>
+          <li xml:lang="pt">Corrigido: a compilação verifica o espaço livre antes de começar (30 GB para um kernel de jogos e 15 GB para os restantes), e a informação de depuração dos kernels de jogos é comprimida com zstd, pelo que precisam de muito menos disco.</li>
+          <li xml:lang="de">Behoben: Ein Build prüft vor dem Start den freien Speicherplatz (30 GB für einen Gaming-Kernel, 15 GB für die übrigen), und die Debug-Informationen der Gaming-Kernel werden mit zstd komprimiert, sodass sie viel weniger Platz brauchen.</li>
+          <li xml:lang="it">Risolto: la compilazione verifica lo spazio libero prima di iniziare (30 GB per un kernel gaming, 15 GB per gli altri), e le informazioni di debug dei kernel gaming sono compresse con zstd, quindi richiedono molto meno disco.</li>
+          <li xml:lang="ru">Исправлено: перед началом сборки проверяется свободное место (30 ГБ для игрового ядра, 15 ГБ для остальных), а отладочная информация игровых ядер сжимается zstd, поэтому им нужно намного меньше места.</li>
+          <li xml:lang="ro">Corectat: compilarea verifică spațiul liber înainte de a începe (30 GB pentru un nucleu pentru jocuri, 15 GB pentru celelalte), iar informațiile de depanare ale nucleelor pentru jocuri sunt comprimate cu zstd, deci au nevoie de mult mai puțin spațiu.</li>
+          <li>Changed: the log of the last build is kept in ~/.local/state/soplos-kernel-installer/build.log, and cancelling no longer asks whether to keep the build folder.</li>
+          <li xml:lang="es">Cambiado: el registro de la última compilación se guarda en ~/.local/state/soplos-kernel-installer/build.log, y al cancelar ya no se pregunta si conservar la carpeta de compilación.</li>
+          <li xml:lang="fr">Modifié : le journal de la dernière compilation est conservé dans ~/.local/state/soplos-kernel-installer/build.log, et l'annulation ne demande plus s'il faut garder le dossier de compilation.</li>
+          <li xml:lang="pt">Alterado: o registo da última compilação é guardado em ~/.local/state/soplos-kernel-installer/build.log, e ao cancelar já não se pergunta se se mantém a pasta de compilação.</li>
+          <li xml:lang="de">Geändert: Das Protokoll des letzten Builds liegt in ~/.local/state/soplos-kernel-installer/build.log, und beim Abbrechen wird nicht mehr gefragt, ob der Build-Ordner behalten werden soll.</li>
+          <li xml:lang="it">Modificato: il registro dell'ultima compilazione è conservato in ~/.local/state/soplos-kernel-installer/build.log, e annullando non viene più chiesto se mantenere la cartella di compilazione.</li>
+          <li xml:lang="ru">Изменено: журнал последней сборки хранится в ~/.local/state/soplos-kernel-installer/build.log, а при отмене больше не спрашивается, сохранить ли папку сборки.</li>
+          <li xml:lang="ro">Modificat: jurnalul ultimei compilări este păstrat în ~/.local/state/soplos-kernel-installer/build.log, iar la anulare nu se mai întreabă dacă se păstrează folderul de compilare.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-7" date="2026-12-12">
       <description>
         <p>The Easy Anti-Cheat boot now turns the IOMMU on with every processor.</p>
