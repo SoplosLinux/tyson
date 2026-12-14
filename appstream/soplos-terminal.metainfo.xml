@@ -95,6 +95,46 @@
   <url type="homepage">https://soplos.org</url>
 
   <releases>
+    <release version="0.0.4" date="2026-12-15">
+      <description>
+        <p>A message confirms when text is copied, and select all now stops at the last line with text.</p>
+        <p xml:lang="es">Un aviso confirma cuando se copia texto, y seleccionar todo llega solo hasta la última línea con texto.</p>
+        <p xml:lang="fr">Un message confirme la copie du texte, et tout sélectionner s'arrête à la dernière ligne contenant du texte.</p>
+        <p xml:lang="de">Eine Meldung bestätigt das Kopieren von Text, und Alles auswählen endet bei der letzten Zeile mit Text.</p>
+        <p xml:lang="pt">Um aviso confirma quando o texto é copiado, e selecionar tudo termina na última linha com texto.</p>
+        <p xml:lang="it">Un avviso conferma la copia del testo e seleziona tutto si ferma all'ultima riga con testo.</p>
+        <p xml:lang="ro">Un mesaj confirmă copierea textului, iar selectarea totală se oprește la ultima linie cu text.</p>
+        <p xml:lang="ru">Сообщение подтверждает копирование текста, а «Выделить всё» заканчивается на последней строке с текстом.</p>
+        <ul>
+          <li>Added: a "Copied to clipboard" message when text is copied, as in Ghostty.</li>
+          <li xml:lang="es">Añadido: aviso «Copiado al portapapeles» al copiar texto, como en Ghostty.</li>
+          <li xml:lang="fr">Ajouté : message « Copié dans le presse-papiers » lors de la copie, comme dans Ghostty.</li>
+          <li xml:lang="de">Hinzugefügt: Meldung „In die Zwischenablage kopiert“ beim Kopieren, wie in Ghostty.</li>
+          <li xml:lang="pt">Adicionado: aviso «Copiado para a área de transferência» ao copiar texto, como no Ghostty.</li>
+          <li xml:lang="it">Aggiunto: avviso «Copiato negli appunti» quando si copia, come in Ghostty.</li>
+          <li xml:lang="ro">Adăugat: mesaj „Copiat în clipboard” la copiere, ca în Ghostty.</li>
+          <li xml:lang="ru">Добавлено: сообщение «Скопировано в буфер обмена» при копировании, как в Ghostty.</li>
+
+          <li>Fixed: after closing a tab, the previous one keeps the keyboard.</li>
+          <li xml:lang="es">Corregido: al cerrar una pestaña, la anterior conserva el teclado.</li>
+          <li xml:lang="fr">Corrigé : après la fermeture d'un onglet, le précédent garde le clavier.</li>
+          <li xml:lang="de">Behoben: Nach dem Schließen eines Tabs behält der vorherige die Tastatur.</li>
+          <li xml:lang="pt">Corrigido: ao fechar um separador, o anterior mantém o teclado.</li>
+          <li xml:lang="it">Corretto: dopo aver chiuso una scheda, la precedente mantiene la tastiera.</li>
+          <li xml:lang="ro">Remediat: după închiderea unei file, cea anterioară păstrează tastatura.</li>
+          <li xml:lang="ru">Исправлено: после закрытия вкладки предыдущая сохраняет ввод с клавиатуры.</li>
+
+          <li>Fixed: Ctrl+Shift+A no longer selects the empty rows below the prompt.</li>
+          <li xml:lang="es">Corregido: Ctrl+Shift+A ya no selecciona las filas vacías bajo el prompt.</li>
+          <li xml:lang="fr">Corrigé : Ctrl+Maj+A ne sélectionne plus les lignes vides sous l'invite.</li>
+          <li xml:lang="de">Behoben: Strg+Umschalt+A wählt die leeren Zeilen unter der Eingabe nicht mehr aus.</li>
+          <li xml:lang="pt">Corrigido: Ctrl+Shift+A já não seleciona as linhas vazias abaixo do prompt.</li>
+          <li xml:lang="it">Corretto: Ctrl+Maiusc+A non seleziona più le righe vuote sotto il prompt.</li>
+          <li xml:lang="ro">Remediat: Ctrl+Shift+A nu mai selectează rândurile goale de sub prompt.</li>
+          <li xml:lang="ru">Исправлено: Ctrl+Shift+A больше не выделяет пустые строки под приглашением.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.0.3" date="2026-12-14">
       <description>
         <p>Usable as the default terminal: it runs commands with -e, registers as the system terminal, and the shell setting is simpler.</p>
