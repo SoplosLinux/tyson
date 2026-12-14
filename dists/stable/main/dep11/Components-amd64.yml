@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261214T223305
+Time: 20261214T224506
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3940,6 +3940,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "0.0.2"
+    type: stable
+    unix-timestamp: 1797206400
+    description:
+      C: "<p>Fixes from the first tests: full screen, select all, several windows, open in a folder and a larger default font.</p><ul><li>Added: F11 for full screen, Ctrl+Shift+A to select all, and opening in a given folder.</li><li>Changed: the font size is in points, like other terminals, and each launch opens its own window.</li><li>Fixed: the keyboard returns to the shell when the window regains focus.</li></ul>"
+      de: "<p>Korrekturen aus den ersten Tests: Vollbild, alles auswählen, mehrere Fenster, Öffnen in einem Ordner und größere Standardschrift.</p><ul><li>Hinzugefügt: F11 für Vollbild, Strg+Umschalt+A zum Auswählen und Öffnen in einem angegebenen Ordner.</li><li>Geändert: Die Schriftgröße ist in Punkt wie bei anderen Terminals, und jeder Start öffnet ein eigenes Fenster.</li><li>Behoben: Die Tastatur kehrt zur Shell zurück, wenn das Fenster den Fokus zurückerhält.</li></ul>"
+      es: "<p>Correcciones de las primeras pruebas: pantalla completa, seleccionar todo, varias ventanas, abrir en una carpeta y una fuente mayor por defecto.</p><ul><li>Añadido: F11 para pantalla completa, Ctrl+Shift+A para seleccionar todo y apertura en una carpeta indicada.</li><li>Cambiado: el tamaño de fuente va en puntos, como otras terminales, y cada lanzamiento abre su propia ventana.</li><li>Corregido: el teclado vuelve al shell cuando la ventana recupera el foco.</li></ul>"
+      fr: "<p>Corrections des premiers tests : plein écran, tout sélectionner, plusieurs fenêtres, ouverture dans un dossier et police plus grande par défaut.</p><ul><li>Ajouté : F11 pour le plein écran, Ctrl+Maj+A pour tout sélectionner et ouverture dans un dossier donné.</li><li>Modifié : la taille de police est en points, comme les autres terminaux, et chaque lancement ouvre sa propre fenêtre.</li><li>Corrigé : le clavier revient au shell quand la fenêtre retrouve le focus.</li></ul>"
+      it: "<p>Correzioni dai primi test: schermo intero, seleziona tutto, più finestre, apertura in una cartella e carattere predefinito più grande.</p><ul><li>Aggiunto: F11 per lo schermo intero, Ctrl+Maiusc+A per selezionare tutto e apertura in una cartella indicata.</li><li>Modificato: la dimensione del carattere è in punti, come negli altri terminali, e ogni avvio apre una finestra propria.</li><li>Corretto: la tastiera torna alla shell quando la finestra riprende il focus.</li></ul>"
+      pt: "<p>Correções dos primeiros testes: ecrã inteiro, selecionar tudo, várias janelas, abrir numa pasta e fonte maior por defeito.</p><ul><li>Adicionado: F11 para ecrã inteiro, Ctrl+Shift+A para selecionar tudo e abertura numa pasta indicada.</li><li>Alterado: o tamanho da fonte é em pontos, como noutros terminais, e cada arranque abre a sua própria janela.</li><li>Corrigido: o teclado volta ao shell quando a janela recupera o foco.</li></ul>"
+      ro: "<p>Corecturi din primele teste: ecran complet, selectare totală, mai multe ferestre, deschidere într-un dosar și font implicit mai mare.</p><ul><li>Adăugat: F11 pentru ecran complet, Ctrl+Shift+A pentru selectare totală și deschidere într-un dosar indicat.</li><li>Modificat: dimensiunea fontului este în puncte, ca în alte terminale, iar fiecare pornire deschide propria fereastră.</li><li>Remediat: tastatura revine la shell când fereastra recapătă focusul.</li></ul>"
+      ru: "<p>Исправления по первым тестам: полный экран, выделить всё, несколько окон, открытие в папке и более крупный шрифт по умолчанию.</p><ul><li>Добавлено: F11 для полного экрана, Ctrl+Shift+A для выделения всего и открытие в указанной папке.</li><li>Изменено: размер шрифта в пунктах, как в других терминалах, и каждый запуск открывает своё окно.</li><li>Исправлено: клавиатура возвращается в оболочку, когда окно снова получает фокус.</li></ul>"
   - version: "0.0.1"
     type: stable
     unix-timestamp: 1797120000

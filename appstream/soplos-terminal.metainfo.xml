@@ -95,6 +95,46 @@
   <url type="homepage">https://soplos.org</url>
 
   <releases>
+    <release version="0.0.2" date="2026-12-14">
+      <description>
+        <p>Fixes from the first tests: full screen, select all, several windows, open in a folder and a larger default font.</p>
+        <p xml:lang="es">Correcciones de las primeras pruebas: pantalla completa, seleccionar todo, varias ventanas, abrir en una carpeta y una fuente mayor por defecto.</p>
+        <p xml:lang="fr">Corrections des premiers tests : plein écran, tout sélectionner, plusieurs fenêtres, ouverture dans un dossier et police plus grande par défaut.</p>
+        <p xml:lang="de">Korrekturen aus den ersten Tests: Vollbild, alles auswählen, mehrere Fenster, Öffnen in einem Ordner und größere Standardschrift.</p>
+        <p xml:lang="pt">Correções dos primeiros testes: ecrã inteiro, selecionar tudo, várias janelas, abrir numa pasta e fonte maior por defeito.</p>
+        <p xml:lang="it">Correzioni dai primi test: schermo intero, seleziona tutto, più finestre, apertura in una cartella e carattere predefinito più grande.</p>
+        <p xml:lang="ro">Corecturi din primele teste: ecran complet, selectare totală, mai multe ferestre, deschidere într-un dosar și font implicit mai mare.</p>
+        <p xml:lang="ru">Исправления по первым тестам: полный экран, выделить всё, несколько окон, открытие в папке и более крупный шрифт по умолчанию.</p>
+        <ul>
+          <li>Added: F11 for full screen, Ctrl+Shift+A to select all, and opening in a given folder.</li>
+          <li xml:lang="es">Añadido: F11 para pantalla completa, Ctrl+Shift+A para seleccionar todo y apertura en una carpeta indicada.</li>
+          <li xml:lang="fr">Ajouté : F11 pour le plein écran, Ctrl+Maj+A pour tout sélectionner et ouverture dans un dossier donné.</li>
+          <li xml:lang="de">Hinzugefügt: F11 für Vollbild, Strg+Umschalt+A zum Auswählen und Öffnen in einem angegebenen Ordner.</li>
+          <li xml:lang="pt">Adicionado: F11 para ecrã inteiro, Ctrl+Shift+A para selecionar tudo e abertura numa pasta indicada.</li>
+          <li xml:lang="it">Aggiunto: F11 per lo schermo intero, Ctrl+Maiusc+A per selezionare tutto e apertura in una cartella indicata.</li>
+          <li xml:lang="ro">Adăugat: F11 pentru ecran complet, Ctrl+Shift+A pentru selectare totală și deschidere într-un dosar indicat.</li>
+          <li xml:lang="ru">Добавлено: F11 для полного экрана, Ctrl+Shift+A для выделения всего и открытие в указанной папке.</li>
+
+          <li>Changed: the font size is in points, like other terminals, and each launch opens its own window.</li>
+          <li xml:lang="es">Cambiado: el tamaño de fuente va en puntos, como otras terminales, y cada lanzamiento abre su propia ventana.</li>
+          <li xml:lang="fr">Modifié : la taille de police est en points, comme les autres terminaux, et chaque lancement ouvre sa propre fenêtre.</li>
+          <li xml:lang="de">Geändert: Die Schriftgröße ist in Punkt wie bei anderen Terminals, und jeder Start öffnet ein eigenes Fenster.</li>
+          <li xml:lang="pt">Alterado: o tamanho da fonte é em pontos, como noutros terminais, e cada arranque abre a sua própria janela.</li>
+          <li xml:lang="it">Modificato: la dimensione del carattere è in punti, come negli altri terminali, e ogni avvio apre una finestra propria.</li>
+          <li xml:lang="ro">Modificat: dimensiunea fontului este în puncte, ca în alte terminale, iar fiecare pornire deschide propria fereastră.</li>
+          <li xml:lang="ru">Изменено: размер шрифта в пунктах, как в других терминалах, и каждый запуск открывает своё окно.</li>
+
+          <li>Fixed: the keyboard returns to the shell when the window regains focus.</li>
+          <li xml:lang="es">Corregido: el teclado vuelve al shell cuando la ventana recupera el foco.</li>
+          <li xml:lang="fr">Corrigé : le clavier revient au shell quand la fenêtre retrouve le focus.</li>
+          <li xml:lang="de">Behoben: Die Tastatur kehrt zur Shell zurück, wenn das Fenster den Fokus zurückerhält.</li>
+          <li xml:lang="pt">Corrigido: o teclado volta ao shell quando a janela recupera o foco.</li>
+          <li xml:lang="it">Corretto: la tastiera torna alla shell quando la finestra riprende il focus.</li>
+          <li xml:lang="ro">Remediat: tastatura revine la shell când fereastra recapătă focusul.</li>
+          <li xml:lang="ru">Исправлено: клавиатура возвращается в оболочку, когда окно снова получает фокус.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.0.1" date="2026-12-13">
       <description>
         <p>First release of the Tauri version: tabs with an overview, split panes and images in the kitty graphics protocol, in the style of the other 3.0 applications.</p>
