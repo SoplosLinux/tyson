@@ -95,6 +95,46 @@
   <url type="homepage">https://soplos.org</url>
 
   <releases>
+    <release version="0.0.3" date="2026-12-14">
+      <description>
+        <p>Usable as the default terminal: it runs commands with -e, registers as the system terminal, and the shell setting is simpler.</p>
+        <p xml:lang="es">Utilizable como terminal predeterminada: ejecuta comandos con -e, se registra como terminal del sistema y el ajuste del shell es más sencillo.</p>
+        <p xml:lang="fr">Utilisable comme terminal par défaut : exécute des commandes avec -e, s'enregistre comme terminal du système et le réglage du shell est plus simple.</p>
+        <p xml:lang="de">Als Standardterminal nutzbar: führt Befehle mit -e aus, registriert sich als Systemterminal, und die Shell-Einstellung ist einfacher.</p>
+        <p xml:lang="pt">Utilizável como terminal predefinido: executa comandos com -e, regista-se como terminal do sistema e a definição da shell é mais simples.</p>
+        <p xml:lang="it">Utilizzabile come terminale predefinito: esegue comandi con -e, si registra come terminale di sistema e l'impostazione della shell è più semplice.</p>
+        <p xml:lang="ro">Utilizabil ca terminal implicit: rulează comenzi cu -e, se înregistrează ca terminal al sistemului, iar setarea shell-ului este mai simplă.</p>
+        <p xml:lang="ru">Можно сделать терминалом по умолчанию: запускает команды с -e, регистрируется как системный терминал, настройка оболочки стала проще.</p>
+        <ul>
+          <li>Added: run a command with -e, as "Run in terminal" expects.</li>
+          <li xml:lang="es">Añadido: ejecutar un comando con -e, como espera "Ejecutar en terminal".</li>
+          <li xml:lang="fr">Ajouté : exécuter une commande avec -e, comme l'attend « Exécuter dans un terminal ».</li>
+          <li xml:lang="de">Hinzugefügt: Befehl mit -e ausführen, wie es „Im Terminal ausführen“ erwartet.</li>
+          <li xml:lang="pt">Adicionado: executar um comando com -e, como espera "Executar no terminal".</li>
+          <li xml:lang="it">Aggiunto: eseguire un comando con -e, come si aspetta «Esegui nel terminale».</li>
+          <li xml:lang="ro">Adăugat: rularea unei comenzi cu -e, așa cum se așteaptă „Rulează în terminal”.</li>
+          <li xml:lang="ru">Добавлено: запуск команды с -e, как ожидает «Запустить в терминале».</li>
+
+          <li>Added: registered as the system terminal emulator (x-terminal-emulator).</li>
+          <li xml:lang="es">Añadido: registrada como emulador de terminal del sistema (x-terminal-emulator).</li>
+          <li xml:lang="fr">Ajouté : enregistré comme émulateur de terminal du système (x-terminal-emulator).</li>
+          <li xml:lang="de">Hinzugefügt: als Terminalemulator des Systems registriert (x-terminal-emulator).</li>
+          <li xml:lang="pt">Adicionado: registado como emulador de terminal do sistema (x-terminal-emulator).</li>
+          <li xml:lang="it">Aggiunto: registrato come emulatore di terminale di sistema (x-terminal-emulator).</li>
+          <li xml:lang="ro">Adăugat: înregistrat ca emulator de terminal al sistemului (x-terminal-emulator).</li>
+          <li xml:lang="ru">Добавлено: регистрация как системного эмулятора терминала (x-terminal-emulator).</li>
+
+          <li>Changed: the shell setting takes plain names such as bash or zsh, not paths.</li>
+          <li xml:lang="es">Cambiado: el ajuste del shell admite nombres simples como bash o zsh, no rutas.</li>
+          <li xml:lang="fr">Modifié : le réglage du shell accepte des noms simples comme bash ou zsh, pas des chemins.</li>
+          <li xml:lang="de">Geändert: Die Shell-Einstellung nimmt einfache Namen wie bash oder zsh, keine Pfade.</li>
+          <li xml:lang="pt">Alterado: a definição da shell aceita nomes simples como bash ou zsh, não caminhos.</li>
+          <li xml:lang="it">Modificato: l'impostazione della shell accetta nomi semplici come bash o zsh, non percorsi.</li>
+          <li xml:lang="ro">Modificat: setarea shell-ului acceptă nume simple precum bash sau zsh, nu căi.</li>
+          <li xml:lang="ru">Изменено: в настройке оболочки достаточно имени, например bash или zsh, а не пути.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.0.2" date="2026-12-14">
       <description>
         <p>Fixes from the first tests: full screen, select all, several windows, open in a folder and a larger default font.</p>

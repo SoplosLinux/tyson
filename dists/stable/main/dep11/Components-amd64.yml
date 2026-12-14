@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261214T224506
+Time: 20261214T230034
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3940,6 +3940,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "0.0.3"
+    type: stable
+    unix-timestamp: 1797206400
+    description:
+      C: "<p>Usable as the default terminal: it runs commands with -e, registers as the system terminal, and the shell setting is simpler.</p><ul><li>Added: run a command with -e, as \"Run in terminal\" expects.</li><li>Added: registered as the system terminal emulator (x-terminal-emulator).</li><li>Changed: the shell setting takes plain names such as bash or zsh, not paths.</li></ul>"
+      de: "<p>Als Standardterminal nutzbar: führt Befehle mit -e aus, registriert sich als Systemterminal, und die Shell-Einstellung ist einfacher.</p><ul><li>Hinzugefügt: Befehl mit -e ausführen, wie es „Im Terminal ausführen“ erwartet.</li><li>Hinzugefügt: als Terminalemulator des Systems registriert (x-terminal-emulator).</li><li>Geändert: Die Shell-Einstellung nimmt einfache Namen wie bash oder zsh, keine Pfade.</li></ul>"
+      es: "<p>Utilizable como terminal predeterminada: ejecuta comandos con -e, se registra como terminal del sistema y el ajuste del shell es más sencillo.</p><ul><li>Añadido: ejecutar un comando con -e, como espera \"Ejecutar en terminal\".</li><li>Añadido: registrada como emulador de terminal del sistema (x-terminal-emulator).</li><li>Cambiado: el ajuste del shell admite nombres simples como bash o zsh, no rutas.</li></ul>"
+      fr: "<p>Utilisable comme terminal par défaut : exécute des commandes avec -e, s'enregistre comme terminal du système et le réglage du shell est plus simple.</p><ul><li>Ajouté : exécuter une commande avec -e, comme l'attend « Exécuter dans un terminal ».</li><li>Ajouté : enregistré comme émulateur de terminal du système (x-terminal-emulator).</li><li>Modifié : le réglage du shell accepte des noms simples comme bash ou zsh, pas des chemins.</li></ul>"
+      it: "<p>Utilizzabile come terminale predefinito: esegue comandi con -e, si registra come terminale di sistema e l'impostazione della shell è più semplice.</p><ul><li>Aggiunto: eseguire un comando con -e, come si aspetta «Esegui nel terminale».</li><li>Aggiunto: registrato come emulatore di terminale di sistema (x-terminal-emulator).</li><li>Modificato: l'impostazione della shell accetta nomi semplici come bash o zsh, non percorsi.</li></ul>"
+      pt: "<p>Utilizável como terminal predefinido: executa comandos com -e, regista-se como terminal do sistema e a definição da shell é mais simples.</p><ul><li>Adicionado: executar um comando com -e, como espera \"Executar no terminal\".</li><li>Adicionado: registado como emulador de terminal do sistema (x-terminal-emulator).</li><li>Alterado: a definição da shell aceita nomes simples como bash ou zsh, não caminhos.</li></ul>"
+      ro: "<p>Utilizabil ca terminal implicit: rulează comenzi cu -e, se înregistrează ca terminal al sistemului, iar setarea shell-ului este mai simplă.</p><ul><li>Adăugat: rularea unei comenzi cu -e, așa cum se așteaptă „Rulează în terminal”.</li><li>Adăugat: înregistrat ca emulator de terminal al sistemului (x-terminal-emulator).</li><li>Modificat: setarea shell-ului acceptă nume simple precum bash sau zsh, nu căi.</li></ul>"
+      ru: "<p>Можно сделать терминалом по умолчанию: запускает команды с -e, регистрируется как системный терминал, настройка оболочки стала проще.</p><ul><li>Добавлено: запуск команды с -e, как ожидает «Запустить в терминале».</li><li>Добавлено: регистрация как системного эмулятора терминала (x-terminal-emulator).</li><li>Изменено: в настройке оболочки достаточно имени, например bash или zsh, а не пути.</li></ul>"
   - version: "0.0.2"
     type: stable
     unix-timestamp: 1797206400
