@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261215T004750
+Time: 20261215T142157
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3940,6 +3940,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "0.0.6"
+    type: stable
+    unix-timestamp: 1797292800
+    description:
+      C: "<p>Persistent config file, color schemes with the Soplos palette, categorized settings with custom shortcuts, 8-language interface and drag-and-drop focus fix.</p><ul><li>Added: persistent configuration in ~/.config/soplos-terminal/config and custom color schemes in themes/.</li><li>Added: categorized settings modal with initial columns/rows, interactive shortcut editor and 8 native Soplos languages.</li><li>Fixed: dropping a file keeps keyboard focus in the terminal, -e respects quotes, and copy on select avoids toast spam.</li></ul>"
+      de: "<p>Persistente Konfigurationsdatei, Farbschemata mit der Soplos-Palette, kategorisierte Einstellungen mit eigenen Kürzeln, Oberfläche in 8 Sprachen und Fokus-Korrektur nach Drag-and-Drop.</p><ul><li>Hinzugefügt: persistente Konfiguration in ~/.config/soplos-terminal/config und Farbschemata in themes/.</li><li>Hinzugefügt: kategorisierte Einstellungen mit Startspalten/-zeilen, Kürzel-Editor und den 8 Soplos-Sprachen.</li><li>Behoben: Beim Ablegen einer Datei bleibt der Fokus im Terminal, -e beachtet Anführungszeichen und Kopieren bei Auswahl vermeidet Meldungsflut.</li></ul>"
+      es: "<p>Archivo de configuración persistente, esquemas de color con la paleta Soplos, ajustes por categorías con atajos personalizables, interfaz en 8 idiomas y foco tras arrastrar y soltar.</p><ul><li>Añadido: configuración persistente en ~/.config/soplos-terminal/config y esquemas de color en themes/.</li><li>Añadido: panel de ajustes por categorías con columnas/filas iniciales, editor de atajos y los 8 idiomas nativos de Soplos.</li><li>Corregido: al soltar un archivo se mantiene el foco en la terminal, -e respeta comillas y copiar al seleccionar evita avisos repetidos.</li></ul>"
+      fr: "<p>Fichier de configuration persistant, palettes de couleurs avec la palette Soplos, paramètres par catégories avec raccourcis personnalisables, interface en 8 langues et correction du focus après glisser-déposer.</p><ul><li>Ajouté : configuration persistante dans ~/.config/soplos-terminal/config et palettes dans themes/.</li><li>Ajouté : fenêtre de paramètres par catégories avec colonnes/lignes initiales, éditeur de raccourcis et les 8 langues de Soplos.</li><li>Corrigé : le dépôt d'un fichier conserve le focus clavier, -e respecte les guillemets et la copie à la sélection évite les notifications répétées.</li></ul>"
+      it: "<p>File di configurazione persistente, schemi di colori con la tavolozza Soplos, impostazioni per categorie con scorciatoie personalizzabili, interfaccia in 8 lingue e correzione del focus dopo il trascinamento.</p><ul><li>Aggiunto: configurazione persistente in ~/.config/soplos-terminal/config e schemi di colori in themes/.</li><li>Aggiunto: pannello impostazioni per categorie con colonne/righe iniziali, editor scorciatoie e le 8 lingue di Soplos.</li><li>Corretto: al rilascio di un file il focus resta nel terminale, -e rispetta le virgolette e copia alla selezione evita notifiche ripetute.</li></ul>"
+      pt: "<p>Ficheiro de configuração persistente, esquemas de cores com a paleta Soplos, definições por categorias com atalhos personalizáveis, interface em 8 idiomas e correção do foco após arrastar e largar.</p><ul><li>Adicionado: configuração persistente em ~/.config/soplos-terminal/config e esquemas de cores em themes/.</li><li>Adicionado: painel de definições por categorias com colunas/linhas iniciais, editor de atalhos e os 8 idiomas do Soplos.</li><li>Corrigido: ao largar um ficheiro o foco permanece no terminal, -e respeita aspas e copiar ao selecionar evita avisos repetidos.</li></ul>"
+      ro: "<p>Fișier de configurare persistent, scheme de culori cu paleta Soplos, setări pe categorii cu scurtături personalizabile, interfață în 8 limbi și remedierea focusului după glisare.</p><ul><li>Adăugat: configurare persistentă în ~/.config/soplos-terminal/config și scheme de culori în themes/.</li><li>Adăugat: panou de setări pe categorii cu coloane/rânduri inițiale, editor de scurtături și cele 8 limbi Soplos.</li><li>Remediat: la plasarea unui fișier focusul rămâne în terminal, -e respectă ghilimelele și copierea la selecție evită notificările repetate.</li></ul>"
+      ru: "<p>Постоянный файл конфигурации, цветовые схемы с палитрой Soplos, разделы настроек с горячими клавишами, интерфейс на 8 языках и исправление фокуса после перетаскивания.</p><ul><li>Добавлено: сохранение настроек в ~/.config/soplos-terminal/config и цветовые схемы в themes/.</li><li>Добавлено: окно настроек по разделам с размером сетки, редактором клавиш и поддержкой 8 языков Soplos.</li><li>Исправлено: при перетаскивании файла фокус остаётся в терминале, -e учитывает кавычки, а копирование при выделении не спамит уведомлениями.</li></ul>"
   - version: "0.0.5"
     type: stable
     unix-timestamp: 1797292800
