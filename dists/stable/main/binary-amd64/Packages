@@ -669,19 +669,19 @@ Description: Themes and layout manager for Soplos Linux Plasma
  Soplos Look Manager changes how Soplos Linux Tyson looks: global themes, wallpapers, icons, cursors, the panel layout, the start-up screen and the Plasma Login Manager.
 
 Package: soplos-panel
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 12329
+Installed-Size: 12629
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, apt, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-panel/soplos-panel_3.0.0-1_amd64.deb
-Size: 8781824
-SHA256: c6002ecade55f9e9daea6915cb4741eb51f25656a60a28ee60d0028eb35fd1c9
-SHA1: 0f37470815fd37ecce3868b0d353c77b816fb856
-MD5sum: 0aa69905afa099e465463eda0449ee1a
+Filename: pool/main/s/soplos-panel/soplos-panel_3.0.0-2_amd64.deb
+Size: 9081660
+SHA256: 1d94fd43d7c68fe4eb05e63797d5f8f66247b51bf4a261deabdc90f1d95f0ca2
+SHA1: 83e35d010d4736f6344c39832c597141a4a00c58
+MD5sum: 92bc2243ac44a7031827781c9f89b260
 Description: The applications of Soplos Linux in one place
  Discover what each Soplos Linux application does and install the ones that fit your desktop and boot loader.
 
