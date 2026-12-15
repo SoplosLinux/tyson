@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261215T151815
+Time: 20261215T165342
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3956,6 +3956,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "0.0.8"
+    type: stable
+    unix-timestamp: 1797292800
+    description:
+      C: "<p>Fixed terminal bottom padding calculation when maximized so the last row no longer overflows into the panel.</p>"
+      de: "<p>Berechnung des unteren Abstands im maximierten Terminal korrigiert, damit die letzte Zeile nicht mehr in die Leiste ragt.</p>"
+      es: "<p>Corregido el cálculo del margen inferior de la terminal al maximizar para que la última fila no invada el panel.</p>"
+      fr: "<p>Correction du calcul de la marge inférieure du terminal lorsqu'il est maximisé afin que la dernière ligne ne déborde plus sur le panneau.</p>"
+      it: "<p>Corretto il calcolo del margine inferiore del terminale quando massimizzato affinché l'ultima riga non invada il pannello.</p>"
+      pt: "<p>Corrigido o cálculo da margem inferior do terminal ao maximizar para que a última linha não invada o painel.</p>"
+      ro: "<p>Remediat calculul marginii inferioare a terminalului la maximizare pentru ca ultimul rând să nu mai depășească spre panou.</p>"
+      ru: "<p>Исправлен расчёт нижнего отступа терминала при разворачивании на весь экран, чтобы последняя строка не перекрывалась панелью.</p>"
   - version: "0.0.7"
     type: stable
     unix-timestamp: 1797292800

@@ -201,6 +201,18 @@
   </screenshots>
 
   <releases>
+    <release version="0.0.8" date="2026-12-15">
+      <description>
+        <p>Fixed terminal bottom padding calculation when maximized so the last row no longer overflows into the panel.</p>
+        <p xml:lang="es">Corregido el cálculo del margen inferior de la terminal al maximizar para que la última fila no invada el panel.</p>
+        <p xml:lang="fr">Correction du calcul de la marge inférieure du terminal lorsqu'il est maximisé afin que la dernière ligne ne déborde plus sur le panneau.</p>
+        <p xml:lang="de">Berechnung des unteren Abstands im maximierten Terminal korrigiert, damit die letzte Zeile nicht mehr in die Leiste ragt.</p>
+        <p xml:lang="pt">Corrigido o cálculo da margem inferior do terminal ao maximizar para que a última linha não invada o painel.</p>
+        <p xml:lang="it">Corretto il calcolo del margine inferiore del terminale quando massimizzato affinché l'ultima riga non invada il pannello.</p>
+        <p xml:lang="ro">Remediat calculul marginii inferioare a terminalului la maximizare pentru ca ultimul rând să nu mai depășească spre panou.</p>
+        <p xml:lang="ru">Исправлен расчёт нижнего отступа терминала при разворачивании на весь экран, чтобы последняя строка не перекрывалась панелью.</p>
+      </description>
+    </release>
     <release version="0.0.7" date="2026-12-15">
       <description>
         <p>Added AppStream screenshots in all 8 languages and the F1 About dialog.</p>

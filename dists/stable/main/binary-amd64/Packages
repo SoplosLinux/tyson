@@ -891,19 +891,19 @@ Description: Graphical editor for systemd-boot on Soplos Linux
  Configure systemd-boot on Soplos Linux: timeout and default entry, console size, kernel parameters and your own boot entries.
 
 Package: soplos-terminal
-Version: 0.0.7
+Version: 0.0.8
 Architecture: amd64
-Installed-Size: 6118
+Installed-Size: 6120
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-terminal/soplos-terminal_0.0.7_amd64.deb
-Size: 2713250
-SHA256: 2f6d25bd36c885358df02c09c83dc7b938cb572390e6791c6cd72d52e6578e9b
-SHA1: 9ae4a698a3d56217a3c26582d5290b25ca42f80b
-MD5sum: b36bd59adbff88256f6751cc9a7f4e06
+Filename: pool/main/s/soplos-terminal/soplos-terminal_0.0.8_amd64.deb
+Size: 2714128
+SHA256: 35b855e16803b1916e989f3c3abdaf90969566b1565e0e549495c3737fee721f
+SHA1: e30c4f5fdd423201226e2cb1d14deb310a3d0abc
+MD5sum: 50524159594f12e18c5568d89f9f3fbd
 Description: Terminal emulator for Soplos Linux
  Terminal emulator for Soplos Linux with tabs and an overview of them, split panes and images in the kitty graphics protocol, in the style of the other Soplos 3.0 applications.
 
