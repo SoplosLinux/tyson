@@ -95,6 +95,55 @@
   <url type="homepage">https://soplos.org</url>
 
   <releases>
+    <release version="0.0.5" date="2026-12-15">
+      <description>
+        <p>Find, right-click menu, confirm before closing, new window, rename and move tabs, and drag a file to type its path.</p>
+        <p xml:lang="es">Búsqueda, menú de clic derecho, confirmación al cerrar, nueva ventana, renombrar y mover pestañas, y arrastrar un archivo para escribir su ruta.</p>
+        <p xml:lang="fr">Recherche, menu contextuel, confirmation avant fermeture, nouvelle fenêtre, renommer et déplacer les onglets, et glisser un fichier pour écrire son chemin.</p>
+        <p xml:lang="de">Suche, Kontextmenü, Rückfrage vor dem Schließen, neues Fenster, Tabs umbenennen und verschieben, und Dateien ziehen, um den Pfad einzufügen.</p>
+        <p xml:lang="pt">Pesquisa, menu de clique direito, confirmação ao fechar, nova janela, renomear e mover separadores, e arrastar um ficheiro para escrever o caminho.</p>
+        <p xml:lang="it">Ricerca, menu contestuale, conferma alla chiusura, nuova finestra, rinomina e sposta schede, e trascina un file per scriverne il percorso.</p>
+        <p xml:lang="ro">Căutare, meniu contextual, confirmare la închidere, fereastră nouă, redenumirea și mutarea filelor și glisarea unui fișier pentru a scrie calea.</p>
+        <p xml:lang="ru">Поиск, контекстное меню, подтверждение закрытия, новое окно, переименование и перемещение вкладок, перетаскивание файла для вставки пути.</p>
+        <ul>
+          <li>Added: find in the output, a right-click menu, new window, rename and move tabs.</li>
+          <li xml:lang="es">Añadido: búsqueda en la salida, menú de clic derecho, nueva ventana, renombrar y mover pestañas.</li>
+          <li xml:lang="fr">Ajouté : recherche dans la sortie, menu contextuel, nouvelle fenêtre, renommer et déplacer les onglets.</li>
+          <li xml:lang="de">Hinzugefügt: Suche in der Ausgabe, Kontextmenü, neues Fenster, Tabs umbenennen und verschieben.</li>
+          <li xml:lang="pt">Adicionado: pesquisa na saída, menu de clique direito, nova janela, renomear e mover separadores.</li>
+          <li xml:lang="it">Aggiunto: ricerca nell'output, menu contestuale, nuova finestra, rinomina e sposta schede.</li>
+          <li xml:lang="ro">Adăugat: căutare în ieșire, meniu contextual, fereastră nouă, redenumirea și mutarea filelor.</li>
+          <li xml:lang="ru">Добавлено: поиск по выводу, контекстное меню, новое окно, переименование и перемещение вкладок.</li>
+
+          <li>Added: asks before closing when a program is still running.</li>
+          <li xml:lang="es">Añadido: pregunta antes de cerrar si hay un programa en marcha.</li>
+          <li xml:lang="fr">Ajouté : demande confirmation avant de fermer si un programme est en cours.</li>
+          <li xml:lang="de">Hinzugefügt: Rückfrage vor dem Schließen, wenn noch ein Programm läuft.</li>
+          <li xml:lang="pt">Adicionado: pergunta antes de fechar se houver um programa em execução.</li>
+          <li xml:lang="it">Aggiunto: chiede conferma prima di chiudere se un programma è in esecuzione.</li>
+          <li xml:lang="ro">Adăugat: cere confirmare înainte de închidere dacă rulează un program.</li>
+          <li xml:lang="ru">Добавлено: запрос перед закрытием, если программа ещё работает.</li>
+
+          <li>Fixed: dragging a file onto the window types its path.</li>
+          <li xml:lang="es">Corregido: al arrastrar un archivo a la ventana se escribe su ruta.</li>
+          <li xml:lang="fr">Corrigé : glisser un fichier sur la fenêtre écrit son chemin.</li>
+          <li xml:lang="de">Behoben: Eine auf das Fenster gezogene Datei fügt ihren Pfad ein.</li>
+          <li xml:lang="pt">Corrigido: ao arrastar um ficheiro para a janela, o seu caminho é escrito.</li>
+          <li xml:lang="it">Corretto: trascinando un file sulla finestra se ne scrive il percorso.</li>
+          <li xml:lang="ro">Remediat: la glisarea unui fișier pe fereastră se scrie calea lui.</li>
+          <li xml:lang="ru">Исправлено: при перетаскивании файла в окно вставляется его путь.</li>
+
+          <li>Fixed: after closing a tab, the previous one keeps the keyboard.</li>
+          <li xml:lang="es">Corregido: al cerrar una pestaña, la anterior conserva el teclado.</li>
+          <li xml:lang="fr">Corrigé : après la fermeture d'un onglet, le précédent garde le clavier.</li>
+          <li xml:lang="de">Behoben: Nach dem Schließen eines Tabs behält der vorherige die Tastatur.</li>
+          <li xml:lang="pt">Corrigido: ao fechar um separador, o anterior mantém o teclado.</li>
+          <li xml:lang="it">Corretto: dopo aver chiuso una scheda, la precedente mantiene la tastiera.</li>
+          <li xml:lang="ro">Remediat: după închiderea unei file, cea anterioară păstrează tastatura.</li>
+          <li xml:lang="ru">Исправлено: после закрытия вкладки предыдущая сохраняет ввод с клавиатуры.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.0.4" date="2026-12-15">
       <description>
         <p>A message confirms when text is copied, and select all now stops at the last line with text.</p>
@@ -114,15 +163,6 @@
           <li xml:lang="it">Aggiunto: avviso «Copiato negli appunti» quando si copia, come in Ghostty.</li>
           <li xml:lang="ro">Adăugat: mesaj „Copiat în clipboard” la copiere, ca în Ghostty.</li>
           <li xml:lang="ru">Добавлено: сообщение «Скопировано в буфер обмена» при копировании, как в Ghostty.</li>
-
-          <li>Fixed: after closing a tab, the previous one keeps the keyboard.</li>
-          <li xml:lang="es">Corregido: al cerrar una pestaña, la anterior conserva el teclado.</li>
-          <li xml:lang="fr">Corrigé : après la fermeture d'un onglet, le précédent garde le clavier.</li>
-          <li xml:lang="de">Behoben: Nach dem Schließen eines Tabs behält der vorherige die Tastatur.</li>
-          <li xml:lang="pt">Corrigido: ao fechar um separador, o anterior mantém o teclado.</li>
-          <li xml:lang="it">Corretto: dopo aver chiuso una scheda, la precedente mantiene la tastiera.</li>
-          <li xml:lang="ro">Remediat: după închiderea unei file, cea anterioară păstrează tastatura.</li>
-          <li xml:lang="ru">Исправлено: после закрытия вкладки предыдущая сохраняет ввод с клавиатуры.</li>
 
           <li>Fixed: Ctrl+Shift+A no longer selects the empty rows below the prompt.</li>
           <li xml:lang="es">Corregido: Ctrl+Shift+A ya no selecciona las filas vacías bajo el prompt.</li>
