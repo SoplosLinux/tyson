@@ -5,6 +5,9 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
   <project_group>org.soplos</project_group>
+  <developer id="org.soplos">
+    <name>Sergi Perich</name>
+  </developer>
 
   <name>Soplos Terminal</name>
   <name xml:lang="en">Soplos Terminal</name>
@@ -28,13 +31,14 @@
 
   <description>
     <p>
-      Soplos Terminal has tabs with an overview, split panes and images in the
-      kitty graphics protocol, with the look of the other Soplos 3.0
-      applications. It draws with the GPU when there is one and with a 2D
-      canvas when there is not.
+      Soplos Terminal has tabs with an overview, split panes, customizable color
+      schemes and keybindings, persistent configuration and images in the kitty
+      graphics protocol, in the style of the other Soplos 3.0 applications. It
+      draws with the GPU when there is one and with a 2D canvas when there is not.
     </p>
     <p xml:lang="es">
-      Terminal de Soplos tiene pestañas con vista general, paneles divididos e
+      Terminal de Soplos tiene pestañas con vista general, paneles divididos,
+      esquemas de color y atajos personalizables, configuración persistente e
       imágenes con el protocolo gráfico de kitty, con el aspecto de las demás
       aplicaciones 3.0 de Soplos. Dibuja con la GPU si la hay y con un lienzo
       2D si no.
@@ -94,7 +98,121 @@
   </provides>
   <url type="homepage">https://soplos.org</url>
 
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-terminal/main/src-tauri/resources/screenshots/screenshot01.png</image>
+      <caption>Clean translucent window with Soplos colors</caption>
+      <caption xml:lang="es">Ventana translúcida con los colores de Soplos</caption>
+      <caption xml:lang="fr">Fenêtre translucide aux couleurs de Soplos</caption>
+      <caption xml:lang="pt">Janela translúcida com as cores do Soplos</caption>
+      <caption xml:lang="de">Transparentes Fenster in den Farben von Soplos</caption>
+      <caption xml:lang="it">Finestra traslucida con i colori di Soplos</caption>
+      <caption xml:lang="ru">Полупрозрачное окно в цветах Soplos</caption>
+      <caption xml:lang="ro">Fereastră translucidă în culorile Soplos</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-terminal/main/src-tauri/resources/screenshots/screenshot02.png</image>
+      <caption>Crisp image rendering with the kitty graphics protocol</caption>
+      <caption xml:lang="es">Renderizado nítido de imágenes con el protocolo gráfico de kitty</caption>
+      <caption xml:lang="fr">Rendu d'images net grâce au protocole graphique kitty</caption>
+      <caption xml:lang="pt">Renderização nítida de imagens com o protocolo gráfico kitty</caption>
+      <caption xml:lang="de">Gestochen scharfe Bilddarstellung über das Kitty-Grafikprotokoll</caption>
+      <caption xml:lang="it">Rendering nitido delle immagini con il protocollo grafico kitty</caption>
+      <caption xml:lang="ru">Чёткий вывод изображений по графическому протоколу kitty</caption>
+      <caption xml:lang="ro">Redare clară a imaginilor prin protocolul grafic kitty</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-terminal/main/src-tauri/resources/screenshots/screenshot03.png</image>
+      <caption>Horizontal and vertical split panes with draggable dividers</caption>
+      <caption xml:lang="es">Paneles divididos en horizontal y vertical con separadores arrastrables</caption>
+      <caption xml:lang="fr">Panneaux divisés horizontalement et verticalement avec séparateurs déplaçables</caption>
+      <caption xml:lang="pt">Painéis divididos na horizontal e vertical com divisórias arrastáveis</caption>
+      <caption xml:lang="de">Horizontal und vertikal geteilte Bereiche mit verschiebbaren Trennern</caption>
+      <caption xml:lang="it">Pannelli divisi in orizzontale e verticale con divisori trascinabili</caption>
+      <caption xml:lang="ru">Горизонтальное и вертикальное разделение панелей с перетаскиваемыми границами</caption>
+      <caption xml:lang="ro">Panouri împărțite orizontal și vertical cu separatoare glisabile</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-terminal/main/src-tauri/resources/screenshots/screenshot04.png</image>
+      <caption>Live tab overview with htop and btop in Soplos colors</caption>
+      <caption xml:lang="es">Vista general de pestañas en vivo con htop y btop en colores Soplos</caption>
+      <caption xml:lang="fr">Vue d'ensemble des onglets en direct avec htop et btop aux couleurs Soplos</caption>
+      <caption xml:lang="pt">Visão geral de separadores em direto com htop e btop nas cores Soplos</caption>
+      <caption xml:lang="de">Live-Tab-Übersicht mit htop und btop in Soplos-Farben</caption>
+      <caption xml:lang="it">Panoramica schede dal vivo con htop e btop nei colori Soplos</caption>
+      <caption xml:lang="ru">Обзор вкладок в реальном времени с htop и btop в цветах Soplos</caption>
+      <caption xml:lang="ro">Prezentare generală a filelor în timp real cu htop și btop în culorile Soplos</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-terminal/main/src-tauri/resources/screenshots/screenshot05.png</image>
+      <caption>Appearance settings with theme, language and color scheme preview</caption>
+      <caption xml:lang="es">Ajustes de apariencia con tema, idioma y vista previa del esquema de color</caption>
+      <caption xml:lang="fr">Paramètres d'apparence avec thème, langue et aperçu de la palette</caption>
+      <caption xml:lang="pt">Definições de aparência com tema, idioma e pré-visualização do esquema de cores</caption>
+      <caption xml:lang="de">Darstellungseinstellungen mit Thema, Sprache und Farbschema-Vorschau</caption>
+      <caption xml:lang="it">Impostazioni aspetto con tema, lingua e anteprima dello schema colori</caption>
+      <caption xml:lang="ru">Настройки внешнего вида с темой, языком и предпросмотром палитры</caption>
+      <caption xml:lang="ro">Setări de aspect cu temă, limbă și previzualizarea schemei de culori</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-terminal/main/src-tauri/resources/screenshots/screenshot06.png</image>
+      <caption>Font family presets, point size and cursor style</caption>
+      <caption xml:lang="es">Preajustes de tipografía, tamaño en puntos y estilo del cursor</caption>
+      <caption xml:lang="fr">Préréglages de police, taille en points et style du curseur</caption>
+      <caption xml:lang="pt">Predefinições de tipo de letra, tamanho em pontos e estilo do cursor</caption>
+      <caption xml:lang="de">Schriftart-Vorlagen, Punktgröße und Cursor-Stil</caption>
+      <caption xml:lang="it">Predefiniti di carattere, dimensione in punti e stile del cursore</caption>
+      <caption xml:lang="ru">Шаблоны шрифтов, размер в пунктах и стиль курсора</caption>
+      <caption xml:lang="ro">Presetări de font, dimensiune în puncte și stilul cursorului</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-terminal/main/src-tauri/resources/screenshots/screenshot07.png</image>
+      <caption>Terminal and window options: shell, scrollback and initial grid size</caption>
+      <caption xml:lang="es">Opciones de terminal y ventana: shell, historial y tamaño inicial</caption>
+      <caption xml:lang="fr">Options de terminal et fenêtre : shell, historique et taille initiale</caption>
+      <caption xml:lang="pt">Opções de terminal e janela: shell, histórico e tamanho inicial</caption>
+      <caption xml:lang="de">Terminal- und Fensteroptionen: Shell, Verlauf und Startgröße</caption>
+      <caption xml:lang="it">Opzioni terminale e finestra: shell, cronologia e dimensioni iniziali</caption>
+      <caption xml:lang="ru">Параметры терминала и окна: оболочка, история и начальный размер</caption>
+      <caption xml:lang="ro">Opțiuni terminal și fereastră: shell, istoric și dimensiune inițială</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-terminal/main/src-tauri/resources/screenshots/screenshot08.png</image>
+      <caption>Interactive keyboard shortcuts editor</caption>
+      <caption xml:lang="es">Editor interactivo de atajos de teclado</caption>
+      <caption xml:lang="fr">Éditeur interactif de raccourcis clavier</caption>
+      <caption xml:lang="pt">Editor interativo de atalhos de teclado</caption>
+      <caption xml:lang="de">Interaktiver Tastenkürzel-Editor</caption>
+      <caption xml:lang="it">Editor interattivo delle scorciatoie da tastiera</caption>
+      <caption xml:lang="ru">Интерактивный редактор горячих клавиш</caption>
+      <caption xml:lang="ro">Editor interactiv pentru scurtături de tastatură</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/SoplosLinux/soplos-terminal/main/src-tauri/resources/screenshots/screenshot09.png</image>
+      <caption>Automatic WebGL/Canvas renderer and persistent config file</caption>
+      <caption xml:lang="es">Renderizado automático WebGL/Canvas y archivo de configuración persistente</caption>
+      <caption xml:lang="fr">Rendu automatique WebGL/Canvas et fichier de configuration persistant</caption>
+      <caption xml:lang="pt">Renderização automática WebGL/Canvas e ficheiro de configuração persistente</caption>
+      <caption xml:lang="de">Automatischer WebGL/Canvas-Renderer und persistente Konfigurationsdatei</caption>
+      <caption xml:lang="it">Rendering automatico WebGL/Canvas e file di configurazione persistente</caption>
+      <caption xml:lang="ru">Автоматический рендер WebGL/Canvas и файл конфигурации</caption>
+      <caption xml:lang="ro">Randare automată WebGL/Canvas și fișier de configurare persistent</caption>
+    </screenshot>
+  </screenshots>
+
   <releases>
+    <release version="0.0.7" date="2026-12-15">
+      <description>
+        <p>Added AppStream screenshots in all 8 languages and the F1 About dialog.</p>
+        <p xml:lang="es">Añadidas las capturas en AppStream en los 8 idiomas y el diálogo Acerca de con F1.</p>
+        <p xml:lang="fr">Ajout des captures d'écran AppStream dans les 8 langues et de la fenêtre À propos (F1).</p>
+        <p xml:lang="de">AppStream-Screenshots in allen 8 Sprachen und den Info-Dialog (F1) hinzugefügt.</p>
+        <p xml:lang="pt">Adicionadas capturas de ecrã AppStream nos 8 idiomas e o diálogo Sobre (F1).</p>
+        <p xml:lang="it">Aggiunte le schermate AppStream in tutte le 8 lingue e la finestra Informazioni (F1).</p>
+        <p xml:lang="ro">Adăugate capturile de ecran AppStream în toate cele 8 limbi și fereastra Despre (F1).</p>
+        <p xml:lang="ru">Добавлены снимки экрана AppStream на 8 языках и окно «О программе» (F1).</p>
+      </description>
+    </release>
     <release version="0.0.6" date="2026-12-15">
       <description>
         <p>Persistent config file, color schemes with the Soplos palette, categorized settings with custom shortcuts, 8-language interface and drag-and-drop focus fix.</p>

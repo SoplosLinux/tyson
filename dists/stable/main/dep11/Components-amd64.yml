@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261215T142157
+Time: 20261215T144951
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3888,15 +3888,19 @@ Summary:
   ro: "Emulator de terminal pentru Soplos Linux"
   ru: "Эмулятор терминала для Soplos Linux"
 Description:
-  C: "<p>Soplos Terminal has tabs with an overview, split panes and images in the kitty graphics protocol, with the look of the other Soplos 3.0 applications. It draws with the GPU when there is one and with a 2D canvas when there is not.</p>"
+  C: "<p>Soplos Terminal has tabs with an overview, split panes, customizable color schemes and keybindings, persistent configuration and images in the kitty graphics protocol, in the style of the other Soplos 3.0 applications. It draws with the GPU when there is one and with a 2D canvas when there is not.</p>"
   de: "<p>Soplos Terminal bietet Tabs mit Übersicht, geteilte Bereiche und Bilder über das Grafikprotokoll von kitty, im Stil der übrigen Soplos-3.0-Anwendungen. Es zeichnet mit der GPU, wenn vorhanden, sonst mit einer 2D-Zeichenfläche.</p>"
-  es: "<p>Terminal de Soplos tiene pestañas con vista general, paneles divididos e imágenes con el protocolo gráfico de kitty, con el aspecto de las demás aplicaciones 3.0 de Soplos. Dibuja con la GPU si la hay y con un lienzo 2D si no.</p>"
+  es: "<p>Terminal de Soplos tiene pestañas con vista general, paneles divididos, esquemas de color y atajos personalizables, configuración persistente e imágenes con el protocolo gráfico de kitty, con el aspecto de las demás aplicaciones 3.0 de Soplos. Dibuja con la GPU si la hay y con un lienzo 2D si no.</p>"
   fr: "<p>Terminal de Soplos propose des onglets avec vue d'ensemble, des panneaux divisés et des images via le protocole graphique de kitty, dans le style des autres applications 3.0 de Soplos. Il utilise le GPU s'il existe et un canevas 2D sinon.</p>"
   it: "<p>Terminale di Soplos offre schede con panoramica, pannelli divisi e immagini con il protocollo grafico di kitty, con lo stile delle altre applicazioni 3.0 di Soplos. Disegna con la GPU, se presente, altrimenti con un canvas 2D.</p>"
   pt: "<p>O Terminal do Soplos tem separadores com visão geral, painéis divididos e imagens com o protocolo gráfico do kitty, com o aspeto das restantes aplicações 3.0 do Soplos. Desenha com a GPU, se existir, e com uma tela 2D se não existir.</p>"
   ro: "<p>Terminal Soplos are file cu prezentare generală, panouri împărțite și imagini prin protocolul grafic kitty, în stilul celorlalte aplicații Soplos 3.0. Desenează cu GPU-ul, dacă există, iar altfel cu un canvas 2D.</p>"
   ru: "<p>В Терминале Soplos есть вкладки с обзором, разделённые панели и изображения по графическому протоколу kitty, в стиле остальных приложений Soplos 3.0. Он рисует на GPU, если он есть, и на 2D-холсте, если нет.</p>"
 ProjectLicense: "GPL-3.0-or-later"
+Developer:
+  id: "org.soplos"
+  name:
+    C: "Sergi Perich"
 Url:
   homepage: "https://soplos.org"
 Categories:
@@ -3940,6 +3944,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "0.0.7"
+    type: stable
+    unix-timestamp: 1797292800
+    description:
+      C: "<p>Added AppStream screenshots in all 8 languages and the F1 About dialog.</p>"
+      de: "<p>AppStream-Screenshots in allen 8 Sprachen und den Info-Dialog (F1) hinzugefügt.</p>"
+      es: "<p>Añadidas las capturas en AppStream en los 8 idiomas y el diálogo Acerca de con F1.</p>"
+      fr: "<p>Ajout des captures d'écran AppStream dans les 8 langues et de la fenêtre À propos (F1).</p>"
+      it: "<p>Aggiunte le schermate AppStream in tutte le 8 lingue e la finestra Informazioni (F1).</p>"
+      pt: "<p>Adicionadas capturas de ecrã AppStream nos 8 idiomas e o diálogo Sobre (F1).</p>"
+      ro: "<p>Adăugate capturile de ecran AppStream în toate cele 8 limbi și fereastra Despre (F1).</p>"
+      ru: "<p>Добавлены снимки экрана AppStream на 8 языках и окно «О программе» (F1).</p>"
   - version: "0.0.6"
     type: stable
     unix-timestamp: 1797292800
