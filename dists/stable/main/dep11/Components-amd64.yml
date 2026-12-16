@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261215T165342
+Time: 20261216T161602
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3956,6 +3956,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "0.0.9"
+    type: stable
+    unix-timestamp: 1797379200
+    description:
+      C: "<p>Fixed black boxes behind recoloured text on virtual GPUs, more reliable copy on Wayland, and character grid alignment after fonts load.</p>"
+      de: "<p>Schwarze Kästen hinter umgefärbtem Text auf virtuellen GPUs behoben, zuverlässigeres Kopieren unter Wayland und Zeichenraster nach dem Laden der Schriften ausgerichtet.</p>"
+      es: "<p>Corregidas las cajas negras tras el texto recoloreado en GPU virtuales, copiado más fiable en Wayland y alineación de la rejilla de caracteres tras cargar las fuentes.</p>"
+      fr: "<p>Correction des cadres noirs derrière le texte recoloré sur GPU virtuels, copie plus fiable sous Wayland et alignement de la grille de caractères après le chargement des polices.</p>"
+      it: "<p>Corretti i riquadri neri dietro il testo ricolorato su GPU virtuali, copia più affidabile su Wayland e allineamento della griglia dei caratteri dopo il caricamento dei font.</p>"
+      pt: "<p>Corrigidas as caixas pretas atrás do texto recolorido em GPUs virtuais, cópia mais fiável no Wayland e alinhamento da grelha de caracteres após carregar as fontes.</p>"
+      ro: "<p>Remediate casetele negre din spatele textului recolorat pe GPU-uri virtuale, copiere mai fiabilă pe Wayland și aliniere a grilei de caractere după încărcarea fonturilor.</p>"
+      ru: "<p>Исправлены чёрные рамки за перекрашенным текстом на виртуальных GPU, надёжнее копирование в Wayland и выравнивание сетки символов после загрузки шрифтов.</p>"
   - version: "0.0.8"
     type: stable
     unix-timestamp: 1797292800

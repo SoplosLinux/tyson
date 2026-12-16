@@ -201,6 +201,18 @@
   </screenshots>
 
   <releases>
+    <release version="0.0.9" date="2026-12-16">
+      <description>
+        <p>Fixed black boxes behind recoloured text on virtual GPUs, more reliable copy on Wayland, and character grid alignment after fonts load.</p>
+        <p xml:lang="es">Corregidas las cajas negras tras el texto recoloreado en GPU virtuales, copiado más fiable en Wayland y alineación de la rejilla de caracteres tras cargar las fuentes.</p>
+        <p xml:lang="fr">Correction des cadres noirs derrière le texte recoloré sur GPU virtuels, copie plus fiable sous Wayland et alignement de la grille de caractères après le chargement des polices.</p>
+        <p xml:lang="de">Schwarze Kästen hinter umgefärbtem Text auf virtuellen GPUs behoben, zuverlässigeres Kopieren unter Wayland und Zeichenraster nach dem Laden der Schriften ausgerichtet.</p>
+        <p xml:lang="pt">Corrigidas as caixas pretas atrás do texto recolorido em GPUs virtuais, cópia mais fiável no Wayland e alinhamento da grelha de caracteres após carregar as fontes.</p>
+        <p xml:lang="it">Corretti i riquadri neri dietro il testo ricolorato su GPU virtuali, copia più affidabile su Wayland e allineamento della griglia dei caratteri dopo il caricamento dei font.</p>
+        <p xml:lang="ro">Remediate casetele negre din spatele textului recolorat pe GPU-uri virtuale, copiere mai fiabilă pe Wayland și aliniere a grilei de caractere după încărcarea fonturilor.</p>
+        <p xml:lang="ru">Исправлены чёрные рамки за перекрашенным текстом на виртуальных GPU, надёжнее копирование в Wayland и выравнивание сетки символов после загрузки шрифтов.</p>
+      </description>
+    </release>
     <release version="0.0.8" date="2026-12-15">
       <description>
         <p>Fixed terminal bottom padding calculation when maximized so the last row no longer overflows into the panel.</p>
