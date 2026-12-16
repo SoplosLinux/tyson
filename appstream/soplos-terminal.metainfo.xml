@@ -201,6 +201,60 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.0" date="2026-12-17">
+      <description>
+        <p>Soplos Terminal now has its own terminal engine.</p>
+        <p xml:lang="es">Soplos Terminal tiene ahora su propio motor de terminal.</p>
+        <p xml:lang="de">Soplos Terminal hat jetzt eine eigene Terminal-Engine.</p>
+        <p xml:lang="fr">Soplos Terminal dispose désormais de son propre moteur de terminal.</p>
+        <p xml:lang="it">Soplos Terminal ha ora un proprio motore di terminale.</p>
+        <p xml:lang="pt">O Soplos Terminal tem agora o seu próprio motor de terminal.</p>
+        <p xml:lang="ro">Soplos Terminal are acum propriul motor de terminal.</p>
+        <p xml:lang="ru">Soplos Terminal теперь использует собственный движок терминала.</p>
+        <ul>
+          <li>Escape sequences are interpreted in Rust, without xterm.js: screen, scrollback, alternate screen, colors, mouse, bracketed paste and hyperlinks.</li>
+          <li xml:lang="es">Las secuencias de escape se interpretan en Rust, sin xterm.js: pantalla, historial, pantalla alternativa, colores, ratón, pegado entre corchetes y enlaces.</li>
+          <li xml:lang="de">Escape-Sequenzen werden in Rust ausgewertet, ohne xterm.js: Bildschirm, Verlauf, alternativer Bildschirm, Farben, Maus, Bracketed Paste und Hyperlinks.</li>
+          <li xml:lang="fr">Les séquences d'échappement sont interprétées en Rust, sans xterm.js : écran, historique, écran alternatif, couleurs, souris, collage encadré et liens.</li>
+          <li xml:lang="it">Le sequenze di escape sono interpretate in Rust, senza xterm.js: schermo, cronologia, schermo alternativo, colori, mouse, incolla tra parentesi e collegamenti.</li>
+          <li xml:lang="pt">As sequências de escape são interpretadas em Rust, sem xterm.js: ecrã, histórico, ecrã alternativo, cores, rato, colagem delimitada e ligações.</li>
+          <li xml:lang="ro">Secvențele de escape sunt interpretate în Rust, fără xterm.js: ecran, istoric, ecran alternativ, culori, mouse, lipire încadrată și linkuri.</li>
+          <li xml:lang="ru">Управляющие последовательности обрабатываются в Rust, без xterm.js: экран, история, альтернативный экран, цвета, мышь, вставка в скобках и ссылки.</li>
+          <li>Own renderer with WebGL or a 2D canvas; box drawing and powerline separators fill the cell, so lines join whatever the font.</li>
+          <li xml:lang="es">Renderizador propio con WebGL o canvas 2D; los caracteres de cajas y los separadores powerline llenan la celda, así que las líneas se unen sea cual sea la fuente.</li>
+          <li xml:lang="de">Eigener Renderer mit WebGL oder 2D-Canvas; Rahmenzeichen und Powerline-Trenner füllen die Zelle, sodass Linien unabhängig von der Schrift verbunden sind.</li>
+          <li xml:lang="fr">Moteur de rendu propre avec WebGL ou un canevas 2D ; les caractères de cadre et les séparateurs powerline remplissent la cellule, les lignes se rejoignent quelle que soit la police.</li>
+          <li xml:lang="it">Renderer proprio con WebGL o canvas 2D; i caratteri di riquadro e i separatori powerline riempiono la cella, così le linee si uniscono con qualsiasi carattere.</li>
+          <li xml:lang="pt">Renderizador próprio com WebGL ou canvas 2D; os caracteres de caixa e os separadores powerline preenchem a célula, pelo que as linhas se unem seja qual for o tipo de letra.</li>
+          <li xml:lang="ro">Randare proprie cu WebGL sau canvas 2D; caracterele de chenar și separatorii powerline umplu celula, astfel încât liniile se unesc indiferent de font.</li>
+          <li xml:lang="ru">Собственный рендерер на WebGL или 2D canvas; символы рамок и разделители powerline заполняют ячейку, поэтому линии соединяются при любом шрифте.</li>
+          <li>Fixed black boxes behind underlined text with the GPU renderer, on virtual machines and on real hardware.</li>
+          <li xml:lang="es">Corregidas las cajas negras detrás del texto subrayado con el renderizador por GPU, en máquinas virtuales y en hardware real.</li>
+          <li xml:lang="de">Schwarze Kästen hinter unterstrichenem Text mit dem GPU-Renderer behoben, in virtuellen Maschinen und auf echter Hardware.</li>
+          <li xml:lang="fr">Correction des cadres noirs derrière le texte souligné avec le rendu GPU, en machine virtuelle et sur matériel réel.</li>
+          <li xml:lang="it">Corretti i riquadri neri dietro il testo sottolineato con il renderer GPU, su macchine virtuali e su hardware reale.</li>
+          <li xml:lang="pt">Corrigidas as caixas pretas atrás do texto sublinhado com o renderizador por GPU, em máquinas virtuais e em hardware real.</li>
+          <li xml:lang="ro">Remediate casetele negre din spatele textului subliniat cu randarea pe GPU, în mașini virtuale și pe hardware real.</li>
+          <li xml:lang="ru">Исправлены чёрные прямоугольники за подчёркнутым текстом при отрисовке на GPU, в виртуальных машинах и на реальном оборудовании.</li>
+          <li>Fixed typed text appearing at the end of the line after a zsh suggestion in tiling compositors such as Sway: the shell now gets the real size of the window.</li>
+          <li xml:lang="es">Corregido el texto tecleado que aparecía al final de la línea tras una sugerencia de zsh en compositores en mosaico como Sway: el shell recibe ahora el tamaño real de la ventana.</li>
+          <li xml:lang="de">Behoben, dass eingegebener Text nach einem zsh-Vorschlag in Tiling-Compositors wie Sway am Zeilenende erschien: Die Shell erhält jetzt die tatsächliche Fenstergröße.</li>
+          <li xml:lang="fr">Correction du texte saisi qui apparaissait en fin de ligne après une suggestion de zsh dans les compositeurs en mosaïque comme Sway : le shell reçoit désormais la taille réelle de la fenêtre.</li>
+          <li xml:lang="it">Corretto il testo digitato che compariva a fine riga dopo un suggerimento di zsh nei compositor a tasselli come Sway: la shell riceve ora la dimensione reale della finestra.</li>
+          <li xml:lang="pt">Corrigido o texto escrito que aparecia no fim da linha após uma sugestão do zsh em compositores em mosaico como o Sway: a shell recebe agora o tamanho real da janela.</li>
+          <li xml:lang="ro">Remediat textul tastat care apărea la sfârșitul liniei după o sugestie zsh în compozitoarele de tip mozaic precum Sway: shell-ul primește acum dimensiunea reală a ferestrei.</li>
+          <li xml:lang="ru">Исправлено появление вводимого текста в конце строки после подсказки zsh в тайловых композиторах, таких как Sway: оболочка теперь получает реальный размер окна.</li>
+          <li>Images of the kitty graphics protocol stay anchored to their line and are removed with the screen they belong to.</li>
+          <li xml:lang="es">Las imágenes del protocolo gráfico de kitty quedan ancladas a su línea y se retiran con la pantalla a la que pertenecen.</li>
+          <li xml:lang="de">Bilder des kitty-Grafikprotokolls bleiben an ihrer Zeile verankert und werden mit ihrem Bildschirm entfernt.</li>
+          <li xml:lang="fr">Les images du protocole graphique de kitty restent ancrées à leur ligne et sont retirées avec l'écran auquel elles appartiennent.</li>
+          <li xml:lang="it">Le immagini del protocollo grafico di kitty restano ancorate alla loro riga e vengono rimosse con lo schermo a cui appartengono.</li>
+          <li xml:lang="pt">As imagens do protocolo gráfico do kitty ficam ancoradas à sua linha e são removidas com o ecrã a que pertencem.</li>
+          <li xml:lang="ro">Imaginile protocolului grafic kitty rămân ancorate la linia lor și sunt eliminate odată cu ecranul căruia îi aparțin.</li>
+          <li xml:lang="ru">Изображения графического протокола kitty привязаны к своей строке и удаляются вместе со своим экраном.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.0.9" date="2026-12-16">
       <description>
         <p>Fixed black boxes behind recoloured text on virtual GPUs, more reliable copy on Wayland, and character grid alignment after fonts load.</p>
