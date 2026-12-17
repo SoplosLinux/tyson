@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261217T005134
+Time: 20261217T054922
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4934,6 +4934,18 @@ Screenshots:
       width: 1000
       height: 760
 Releases:
+  - version: "3.0.0-3"
+    type: stable
+    unix-timestamp: 1797465600
+    description:
+      C: "<p>Support for Soplos Linux Sway live sessions.</p><ul><li>Added: Sway edition detection, live keyboard and resolution switching, Thunar bookmarks and soplos-terminal rescue support.</li></ul>"
+      de: "<p>Unterstützung für die Live-Sitzung von Soplos Linux Sway.</p><ul><li>Neu: Sway-Erkennung, Live-Wechsel von Tastatur und Auflösung, Thunar-Lesezeichen und soplos-terminal-Unterstützung.</li></ul>"
+      es: "<p>Soporte para la sesión live de Soplos Linux Sway.</p><ul><li>Añadido: detección de Sway, cambio de teclado y resolución en vivo, marcadores de Thunar y soporte de soplos-terminal en rescate.</li></ul>"
+      fr: "<p>Prise en charge de la session live de Soplos Linux Sway.</p><ul><li>Ajouté : détection de Sway, changement de clavier et de résolution en direct, signets Thunar et prise en charge de soplos-terminal.</li></ul>"
+      it: "<p>Supporto per la sessione live di Soplos Linux Sway.</p><ul><li>Aggiunto: rilevamento di Sway, cambio tastiera e risoluzione dal vivo, segnalibri di Thunar e supporto a soplos-terminal.</li></ul>"
+      pt: "<p>Suporte para a sessão live do Soplos Linux Sway.</p><ul><li>Adicionado: deteção do Sway, alteração de teclado e resolução ao vivo, marcadores do Thunar e suporte ao soplos-terminal.</li></ul>"
+      ro: "<p>Suport pentru sesiunea live Soplos Linux Sway.</p><ul><li>Adăugat: detectare Sway, schimbare tastatură și rezoluție live, marcaje Thunar și suport pentru soplos-terminal.</li></ul>"
+      ru: "<p>Поддержка live-сеанса Soplos Linux Sway.</p><ul><li>Добавлено: определение Sway, переключение раскладки и разрешения на лету, закладки Thunar и поддержка soplos-terminal.</li></ul>"
   - version: "3.0.0-2"
     type: stable
     unix-timestamp: 1796774400
