@@ -1015,20 +1015,20 @@ Description: Welcome screen for Soplos Linux
  A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks.
 
 Package: soplos-welcome-live
-Version: 3.0.0-3
+Version: 3.0.0-4
 Architecture: amd64
-Installed-Size: 7579
+Installed-Size: 7582
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: sudo, pkexec | policykit-1, util-linux, locales, x11-xkb-utils, xdg-user-dirs, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: gparted, soplos-linux-installer, numlockx
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-welcome-live/soplos-welcome-live_3.0.0-3_amd64.deb
-Size: 4044794
-SHA256: 9ef392f4b761c3f63a1d2029750858aa50adfd159aeb944ab23b59e2d35ed2ca
-SHA1: a3885a7213199f183e9e9ae880c4a5fd2a2a0941
-MD5sum: a743c398c085bee1e20a4065d25caf35
+Filename: pool/main/s/soplos-welcome-live/soplos-welcome-live_3.0.0-4_amd64.deb
+Size: 4045784
+SHA256: 766a368207830bff54fa373c033c408ba2ec7f1c5ce234f2b6a0cc77dcc8947a
+SHA1: 460e360e2396d20a373368131908fe18df3de215
+MD5sum: 572077c618861d04fa134b209f4d95ec
 Description: Welcome screen for Soplos Linux live sessions
  The welcome screen of the Soplos Linux live session. Install Soplos Linux, repair an installed system, partition disks, and change the language and keyboard of the live session.
 

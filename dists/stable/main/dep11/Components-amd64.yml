@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261217T055017
+Time: 20261217T061817
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4970,6 +4970,18 @@ Screenshots:
       width: 1000
       height: 760
 Releases:
+  - version: "3.0.0-4"
+    type: stable
+    unix-timestamp: 1797465600
+    description:
+      C: "<p>The name of the Sway edition is translated on the cover.</p><ul><li>Fixed: the cover showed the raw text home.editions.sway instead of the name of the edition.</li><li>Fixed: the language selector of the Language page now changes the language of the interface too.</li></ul>"
+      de: "<p>Der Name der Sway-Edition wird auf dem Startbild übersetzt angezeigt.</p><ul><li>Behoben: Das Startbild zeigte den Rohtext home.editions.sway statt des Editionsnamens.</li><li>Behoben: Die Sprachauswahl der Seite Sprache ändert jetzt auch die Sprache der Oberfläche.</li></ul>"
+      es: "<p>El nombre de la edición Sway aparece traducido en la portada.</p><ul><li>Corregido: la portada mostraba el texto sin traducir home.editions.sway en lugar del nombre de la edición.</li><li>Corregido: el selector de idioma de la página Idioma ahora cambia también el idioma de la interfaz.</li></ul>"
+      fr: "<p>Le nom de l’édition Sway est traduit sur la page d’accueil.</p><ul><li>Corrigé : la page d’accueil affichait le texte brut home.editions.sway au lieu du nom de l’édition.</li><li>Corrigé : le sélecteur de langue de la page Langue change désormais aussi la langue de l’interface.</li></ul>"
+      it: "<p>Il nome dell’edizione Sway è tradotto nella copertina.</p><ul><li>Corretto: la copertina mostrava il testo grezzo home.editions.sway invece del nome dell’edizione.</li><li>Corretto: il selettore della lingua della pagina Lingua ora cambia anche la lingua dell’interfaccia.</li></ul>"
+      pt: "<p>O nome da edição Sway aparece traduzido na capa.</p><ul><li>Corrigido: a capa mostrava o texto sem tradução home.editions.sway em vez do nome da edição.</li><li>Corrigido: o seletor de idioma da página Idioma agora também altera o idioma da interface.</li></ul>"
+      ro: "<p>Numele ediției Sway apare tradus pe copertă.</p><ul><li>Corectat: coperta afișa textul brut home.editions.sway în loc de numele ediției.</li><li>Corectat: selectorul de limbă din pagina Limbă schimbă acum și limba interfeței.</li></ul>"
+      ru: "<p>Название выпуска Sway переведено на обложке.</p><ul><li>Исправлено: на обложке вместо названия выпуска отображался необработанный текст home.editions.sway.</li><li>Исправлено: переключатель языка на странице «Язык» теперь меняет и язык интерфейса.</li></ul>"
   - version: "3.0.0-3"
     type: stable
     unix-timestamp: 1797465600

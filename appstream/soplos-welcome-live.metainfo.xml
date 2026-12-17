@@ -220,6 +220,36 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-4" date="2026-12-17">
+      <description>
+        <p>The name of the Sway edition is translated on the cover.</p>
+        <p xml:lang="es">El nombre de la edición Sway aparece traducido en la portada.</p>
+        <p xml:lang="fr">Le nom de l’édition Sway est traduit sur la page d’accueil.</p>
+        <p xml:lang="pt">O nome da edição Sway aparece traduzido na capa.</p>
+        <p xml:lang="de">Der Name der Sway-Edition wird auf dem Startbild übersetzt angezeigt.</p>
+        <p xml:lang="it">Il nome dell’edizione Sway è tradotto nella copertina.</p>
+        <p xml:lang="ro">Numele ediției Sway apare tradus pe copertă.</p>
+        <p xml:lang="ru">Название выпуска Sway переведено на обложке.</p>
+        <ul>
+          <li>Fixed: the cover showed the raw text home.editions.sway instead of the name of the edition.</li>
+          <li xml:lang="es">Corregido: la portada mostraba el texto sin traducir home.editions.sway en lugar del nombre de la edición.</li>
+          <li xml:lang="fr">Corrigé : la page d’accueil affichait le texte brut home.editions.sway au lieu du nom de l’édition.</li>
+          <li xml:lang="pt">Corrigido: a capa mostrava o texto sem tradução home.editions.sway em vez do nome da edição.</li>
+          <li xml:lang="de">Behoben: Das Startbild zeigte den Rohtext home.editions.sway statt des Editionsnamens.</li>
+          <li xml:lang="it">Corretto: la copertina mostrava il testo grezzo home.editions.sway invece del nome dell’edizione.</li>
+          <li xml:lang="ro">Corectat: coperta afișa textul brut home.editions.sway în loc de numele ediției.</li>
+          <li xml:lang="ru">Исправлено: на обложке вместо названия выпуска отображался необработанный текст home.editions.sway.</li>
+          <li>Fixed: the language selector of the Language page now changes the language of the interface too.</li>
+          <li xml:lang="es">Corregido: el selector de idioma de la página Idioma ahora cambia también el idioma de la interfaz.</li>
+          <li xml:lang="fr">Corrigé : le sélecteur de langue de la page Langue change désormais aussi la langue de l’interface.</li>
+          <li xml:lang="pt">Corrigido: o seletor de idioma da página Idioma agora também altera o idioma da interface.</li>
+          <li xml:lang="de">Behoben: Die Sprachauswahl der Seite Sprache ändert jetzt auch die Sprache der Oberfläche.</li>
+          <li xml:lang="it">Corretto: il selettore della lingua della pagina Lingua ora cambia anche la lingua dell’interfaccia.</li>
+          <li xml:lang="ro">Corectat: selectorul de limbă din pagina Limbă schimbă acum și limba interfeței.</li>
+          <li xml:lang="ru">Исправлено: переключатель языка на странице «Язык» теперь меняет и язык интерфейса.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-3" date="2026-12-17">
       <description>
         <p>Support for Soplos Linux Sway live sessions.</p>
