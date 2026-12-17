@@ -276,6 +276,72 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.1-2" date="2026-12-17">
+      <description>
+        <p>The data of the Sway edition is now installed with the package.</p>
+        <p xml:lang="es">Los datos de la edición Sway ahora se instalan con el paquete.</p>
+        <p xml:lang="fr">Les données de l’édition Sway sont désormais installées avec le paquet.</p>
+        <p xml:lang="pt">Os dados da edição Sway agora são instalados com o pacote.</p>
+        <p xml:lang="de">Die Daten der Sway-Edition werden jetzt mit dem Paket installiert.</p>
+        <p xml:lang="it">I dati dell’edizione Sway ora vengono installati con il pacchetto.</p>
+        <p xml:lang="ro">Datele ediției Sway sunt acum instalate împreună cu pachetul.</p>
+        <p xml:lang="ru">Данные выпуска Sway теперь устанавливаются вместе с пакетом.</p>
+        <ul>
+          <li>Fixed: sway.json was missing from the package, so the Sway edition data was not installed in /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="es">Corregido: faltaba sway.json en el paquete, por lo que los datos de la edición Sway no se instalaban en /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="fr">Corrigé : sway.json manquait dans le paquet, les données de l’édition Sway n’étaient donc pas installées dans /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="pt">Corrigido: faltava o sway.json no pacote, por isso os dados da edição Sway não eram instalados em /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="de">Behoben: sway.json fehlte im Paket, daher wurden die Daten der Sway-Edition nicht in /usr/share/soplos-linux-installer/editions/ installiert.</li>
+          <li xml:lang="it">Corretto: sway.json mancava nel pacchetto, quindi i dati dell’edizione Sway non venivano installati in /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="ro">Corectat: lipsea sway.json din pachet, așa că datele ediției Sway nu erau instalate în /usr/share/soplos-linux-installer/editions/.</li>
+          <li xml:lang="ru">Исправлено: в пакете отсутствовал sway.json, поэтому данные выпуска Sway не устанавливались в /usr/share/soplos-linux-installer/editions/.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.1-1" date="2026-12-17">
+      <description>
+        <p>Support for installing Soplos Linux Sway.</p>
+        <p xml:lang="es">Soporte para instalar Soplos Linux Sway.</p>
+        <p xml:lang="fr">Prise en charge de l’installation de Soplos Linux Sway.</p>
+        <p xml:lang="pt">Suporte para instalar o Soplos Linux Sway.</p>
+        <p xml:lang="de">Unterstützung für die Installation von Soplos Linux Sway.</p>
+        <p xml:lang="it">Supporto per l’installazione di Soplos Linux Sway.</p>
+        <p xml:lang="ro">Suport pentru instalarea Soplos Linux Sway.</p>
+        <p xml:lang="ru">Поддержка установки Soplos Linux Sway.</p>
+        <ul>
+          <li>Added: Sway edition metadata, greetd live autologin cleanup and live keyboard switching via swaymsg.</li>
+          <li xml:lang="es">Añadido: ficha de edición Sway, limpieza de autologin de greetd y cambio de teclado en vivo con swaymsg.</li>
+          <li xml:lang="fr">Ajouté : métadonnées de l’édition Sway, nettoyage de la connexion automatique greetd et clavier en direct via swaymsg.</li>
+          <li xml:lang="pt">Adicionado: metadados da edição Sway, limpeza de autologin do greetd e troca de teclado ao vivo via swaymsg.</li>
+          <li xml:lang="de">Neu: Sway-Editionsdaten, Bereinigung des greetd-Autologins und Live-Tastaturwechsel über swaymsg.</li>
+          <li xml:lang="it">Aggiunto: metadati dell’edizione Sway, pulizia dell’autologin di greetd e cambio tastiera dal vivo tramite swaymsg.</li>
+          <li xml:lang="ro">Adăugat: metadate pentru ediția Sway, curățare autologin greetd și schimbare tastatură live prin swaymsg.</li>
+          <li xml:lang="ru">Добавлено: метаданные выпуска Sway, очистка автовхода greetd и переключение раскладки через swaymsg.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="3.0.1" date="2026-12-15">
+      <description>
+        <p>The Wi-Fi you used during the installation is kept in the installed system.</p>
+        <p xml:lang="es">La wifi que usaste durante la instalación se conserva en el sistema instalado.</p>
+        <p xml:lang="fr">Le Wi-Fi que tu as utilisé pendant l’installation est conservé dans le système installé.</p>
+        <p xml:lang="pt">A rede Wi-Fi que usaste durante a instalação fica guardada no sistema instalado.</p>
+        <p xml:lang="de">Das WLAN, das du während der Installation benutzt hast, bleibt im installierten System erhalten.</p>
+        <p xml:lang="it">Il Wi-Fi che hai usato durante l’installazione viene mantenuto nel sistema installato.</p>
+        <p xml:lang="ru">Сеть Wi-Fi, которой ты пользовался во время установки, сохраняется в установленной системе.</p>
+        <p xml:lang="ro">Rețeaua Wi-Fi pe care ai folosit-o în timpul instalării este păstrată în sistemul instalat.</p>
+        <ul>
+          <li>Fixed: the network connections of the live session, Wi-Fi passwords included, are copied to the installed system, so you do not have to enter them again after the first restart.</li>
+          <li xml:lang="es">Corregido: las conexiones de red de la sesión live, contraseñas de wifi incluidas, se copian al sistema instalado, así que no tienes que escribirlas de nuevo tras el primer reinicio.</li>
+          <li xml:lang="fr">Corrigé : les connexions réseau de la session live, mots de passe Wi-Fi compris, sont copiées dans le système installé, donc tu n’as pas à les saisir de nouveau après le premier redémarrage.</li>
+          <li xml:lang="pt">Corrigido: as ligações de rede da sessão live, incluindo as palavras-passe do Wi-Fi, são copiadas para o sistema instalado, por isso não tens de as introduzir de novo após o primeiro reinício.</li>
+          <li xml:lang="de">Behoben: Die Netzwerkverbindungen der Live-Sitzung, einschließlich der WLAN-Passwörter, werden in das installierte System kopiert, sodass du sie nach dem ersten Neustart nicht erneut eingeben musst.</li>
+          <li xml:lang="it">Risolto: le connessioni di rete della sessione live, password Wi-Fi comprese, vengono copiate nel sistema installato, così non devi inserirle di nuovo dopo il primo riavvio.</li>
+          <li xml:lang="ru">Исправлено: сетевые подключения live-сессии, включая пароли Wi-Fi, копируются в установленную систему, поэтому после первой перезагрузки их не нужно вводить заново.</li>
+          <li xml:lang="ro">Corectat: conexiunile de rețea ale sesiunii live, inclusiv parolele Wi-Fi, sunt copiate în sistemul instalat, așa că nu trebuie să le introduci din nou după prima repornire.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-9" date="2026-12-11">
       <description>
         <p>Nothing of GRUB is left with Limine or systemd-boot, the presentation shows the new apps, and the installer speaks informally in every language.</p>
