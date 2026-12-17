@@ -276,6 +276,36 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.1-3" date="2026-12-17">
+      <description>
+        <p>The presentation shown during the installation now includes the Sway edition and Soplos Terminal.</p>
+        <p xml:lang="es">La presentación que se ve durante la instalación incluye ahora la edición Sway y Soplos Terminal.</p>
+        <p xml:lang="fr">La présentation affichée pendant l’installation inclut désormais l’édition Sway et Soplos Terminal.</p>
+        <p xml:lang="pt">A apresentação mostrada durante a instalação inclui agora a edição Sway e o Soplos Terminal.</p>
+        <p xml:lang="de">Die Präsentation während der Installation enthält jetzt die Sway-Edition und Soplos Terminal.</p>
+        <p xml:lang="it">La presentazione mostrata durante l’installazione include ora l’edizione Sway e Soplos Terminal.</p>
+        <p xml:lang="ro">Prezentarea afișată în timpul instalării include acum ediția Sway și Soplos Terminal.</p>
+        <p xml:lang="ru">Презентация во время установки теперь включает выпуск Sway и Soplos Terminal.</p>
+        <ul>
+          <li>Added: the presentation shows the Sway edition, with its own drawing and two scenes, and Soplos Terminal after Store; the closing wall has the 22 apps.</li>
+          <li xml:lang="es">Añadido: la presentación muestra la edición Sway, con su propio dibujo y dos escenas, y Soplos Terminal después de Store; el muro final tiene las 22 apps.</li>
+          <li xml:lang="fr">Ajouté : la présentation montre l’édition Sway, avec son propre dessin et deux scènes, et Soplos Terminal après Store ; le mur final réunit les 22 applications.</li>
+          <li xml:lang="pt">Adicionado: a apresentação mostra a edição Sway, com o seu próprio desenho e duas cenas, e o Soplos Terminal depois da Store; o mural final tem as 22 aplicações.</li>
+          <li xml:lang="de">Hinzugefügt: Die Präsentation zeigt die Sway-Edition mit eigener Zeichnung und zwei Szenen sowie Soplos Terminal nach der Store; die Abschlusswand zeigt alle 22 Apps.</li>
+          <li xml:lang="it">Aggiunto: la presentazione mostra l’edizione Sway, con un disegno proprio e due scene, e Soplos Terminal dopo Store; il muro finale riunisce le 22 app.</li>
+          <li xml:lang="ro">Adăugat: prezentarea arată ediția Sway, cu desenul ei și două scene, și Soplos Terminal după Store; peretele final are cele 22 de aplicații.</li>
+          <li xml:lang="ru">Добавлено: презентация показывает выпуск Sway с собственным рисунком и двумя сценами, а также Soplos Terminal после Store; на заключительной стене все 22 приложения.</li>
+          <li>Changed: the texts no longer say three editions or three desktops, and the footer of the sidebar shows Sway when it is the edition being installed.</li>
+          <li xml:lang="es">Cambiado: los textos ya no hablan de tres ediciones ni de tres escritorios, y el pie de la barra lateral muestra Sway cuando es la edición que se instala.</li>
+          <li xml:lang="fr">Modifié : les textes ne parlent plus de trois éditions ni de trois bureaux, et le pied de la barre latérale affiche Sway quand c’est l’édition installée.</li>
+          <li xml:lang="pt">Alterado: os textos já não falam de três edições nem de três ambientes, e o rodapé da barra lateral mostra o Sway quando é a edição que se instala.</li>
+          <li xml:lang="de">Geändert: Die Texte sprechen nicht mehr von drei Editionen oder drei Desktops, und die Fußzeile der Seitenleiste zeigt Sway, wenn es die installierte Edition ist.</li>
+          <li xml:lang="it">Modificato: i testi non parlano più di tre edizioni né di tre desktop, e il piè di pagina della barra laterale mostra Sway quando è l’edizione che si installa.</li>
+          <li xml:lang="ro">Modificat: textele nu mai vorbesc despre trei ediții sau trei desktopuri, iar subsolul barei laterale arată Sway când este ediția care se instalează.</li>
+          <li xml:lang="ru">Изменено: в текстах больше нет трёх редакций и трёх рабочих столов, а в нижней части боковой панели показывается Sway, когда устанавливается этот выпуск.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.1-2" date="2026-12-17">
       <description>
         <p>The data of the Sway edition is now installed with the package.</p>
