@@ -201,6 +201,18 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.1" date="2026-12-17">
+      <description>
+        <p>Fixed space and printable key handling in WebKitGTK so spaces are no longer sent as non-breaking spaces.</p>
+        <p xml:lang="es">Corregido el manejo de la tecla espacio y caracteres imprimibles en WebKitGTK para evitar el envío de espacios duros.</p>
+        <p xml:lang="fr">Correction de la gestion de la touche espace et des caractères imprimables dans WebKitGTK pour éviter l'envoi d'espaces insécables.</p>
+        <p xml:lang="de">Behandlung der Leertaste und druckbarer Zeichen in WebKitGTK korrigiert, damit keine geschützten Leerzeichen gesendet werden.</p>
+        <p xml:lang="pt">Corrigido o tratamento da tecla espaço e caracteres imprimíveis no WebKitGTK para evitar o envio de espaços rígidos.</p>
+        <p xml:lang="it">Corretta la gestione del tasto spazio e dei caratteri stampabili in WebKitGTK per evitare l'invio di spazi unificatori.</p>
+        <p xml:lang="ro">Remediată gestionarea tastei spațiu și a caracterelor imprimabile în WebKitGTK pentru a evita trimiterea de spații fără întrerupere.</p>
+        <p xml:lang="ru">Исправлена обработка клавиши пробела и печатных символов в WebKitGTK, чтобы избежать отправки неразрывных пробелов.</p>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-12-17">
       <description>
         <p>Soplos Terminal now has its own terminal engine.</p>

@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261216T232946
+Time: 20261217T005134
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3956,6 +3956,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "0.1.1"
+    type: stable
+    unix-timestamp: 1797465600
+    description:
+      C: "<p>Fixed space and printable key handling in WebKitGTK so spaces are no longer sent as non-breaking spaces.</p>"
+      de: "<p>Behandlung der Leertaste und druckbarer Zeichen in WebKitGTK korrigiert, damit keine geschützten Leerzeichen gesendet werden.</p>"
+      es: "<p>Corregido el manejo de la tecla espacio y caracteres imprimibles en WebKitGTK para evitar el envío de espacios duros.</p>"
+      fr: "<p>Correction de la gestion de la touche espace et des caractères imprimables dans WebKitGTK pour éviter l'envoi d'espaces insécables.</p>"
+      it: "<p>Corretta la gestione del tasto spazio e dei caratteri stampabili in WebKitGTK per evitare l'invio di spazi unificatori.</p>"
+      pt: "<p>Corrigido o tratamento da tecla espaço e caracteres imprimíveis no WebKitGTK para evitar o envio de espaços rígidos.</p>"
+      ro: "<p>Remediată gestionarea tastei spațiu și a caracterelor imprimabile în WebKitGTK pentru a evita trimiterea de spații fără întrerupere.</p>"
+      ru: "<p>Исправлена обработка клавиши пробела и печатных символов в WebKitGTK, чтобы избежать отправки неразрывных пробелов.</p>"
   - version: "0.1.0"
     type: stable
     unix-timestamp: 1797465600
