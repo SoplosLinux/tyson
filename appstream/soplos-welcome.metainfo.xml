@@ -254,6 +254,52 @@
   </developer>
 
   <releases>
+    <release version="3.0.1-1" date="2026-12-18">
+      <description>
+        <p>Sway gets its own Customization tab, and only the boot loader editor of the system is shown.</p>
+        <p xml:lang="es">Sway tiene su propia pestaña de Personalización, y solo se muestra el editor del gestor de arranque del sistema.</p>
+        <p xml:lang="fr">Sway a son propre onglet Personnalisation, et seul l'éditeur du chargeur d'amorçage du système est affiché.</p>
+        <p xml:lang="pt">O Sway tem o seu próprio separador de Personalização, e só é mostrado o editor do gestor de arranque do sistema.</p>
+        <p xml:lang="de">Sway hat seinen eigenen Anpassungs-Bereich, und es wird nur der Editor für den Bootloader des Systems angezeigt.</p>
+        <p xml:lang="it">Sway ha la propria scheda Personalizzazione e viene mostrato solo l'editor del boot loader del sistema.</p>
+        <p xml:lang="ru">У Sway теперь своя вкладка «Персонализация», а показывается только редактор загрузчика, установленного в системе.</p>
+        <p xml:lang="ro">Sway are propria filă Personalizare și este afișat doar editorul încărcătorului de pornire al sistemului.</p>
+        <ul>
+          <li>Added: Sway is a desktop of its own in Customization. It shows the boot loader editor, Plymouth Manager and LucidGlyph, and no Theme Manager, which customizes Xfce. It has no block of desktop settings, because Sway has none.</li>
+          <li>Changed: only the editor of the boot loader of the system is shown, and the other two are no longer drawn greyed out.</li>
+          <li>Changed: a desktop that Welcome does not know no longer takes the tools of Xfce; it gets the same tools as Sway.</li>
+          <li>Changed: the Soplos tools of Customization go back to four columns.</li>
+          <li xml:lang="es">Añadido: Sway es un escritorio propio en Personalización. Muestra el editor del gestor de arranque, Plymouth Manager y LucidGlyph, y no el Theme Manager, que personaliza Xfce. No tiene bloque de ajustes del escritorio, porque Sway no los tiene.</li>
+          <li xml:lang="es">Cambiado: solo se muestra el editor del gestor de arranque del sistema, y los otros dos ya no se dibujan en gris.</li>
+          <li xml:lang="es">Cambiado: un escritorio que Welcome no conoce ya no toma las herramientas de Xfce; recibe las mismas que Sway.</li>
+          <li xml:lang="es">Cambiado: las herramientas Soplos de Personalización vuelven a estar en cuatro columnas.</li>
+          <li xml:lang="fr">Ajouté : Sway est un bureau à part entière dans Personnalisation. Il affiche l'éditeur du chargeur d'amorçage, Plymouth Manager et LucidGlyph, mais pas Theme Manager, qui personnalise Xfce. Il n'a pas de bloc de réglages du bureau, car Sway n'en a pas.</li>
+          <li xml:lang="fr">Modifié : seul l'éditeur du chargeur d'amorçage du système est affiché, et les deux autres ne sont plus affichés en grisé.</li>
+          <li xml:lang="fr">Modifié : un bureau que Welcome ne connaît pas ne reprend plus les outils de Xfce ; il reçoit les mêmes que Sway.</li>
+          <li xml:lang="fr">Modifié : les outils Soplos de Personnalisation repassent sur quatre colonnes.</li>
+          <li xml:lang="pt">Adicionado: o Sway é um ambiente de trabalho próprio em Personalização. Mostra o editor do gestor de arranque, o Plymouth Manager e o LucidGlyph, e não o Theme Manager, que personaliza o Xfce. Não tem bloco de definições do ambiente de trabalho, porque o Sway não as tem.</li>
+          <li xml:lang="pt">Alterado: só é mostrado o editor do gestor de arranque do sistema, e os outros dois já não aparecem a cinzento.</li>
+          <li xml:lang="pt">Alterado: um ambiente de trabalho que o Welcome não conhece já não assume as ferramentas do Xfce; recebe as mesmas do Sway.</li>
+          <li xml:lang="pt">Alterado: as ferramentas Soplos de Personalização voltam a estar em quatro colunas.</li>
+          <li xml:lang="de">Hinzugefügt: Sway ist unter Anpassung ein eigener Desktop. Er zeigt den Bootloader-Editor, Plymouth Manager und LucidGlyph, aber nicht den Theme Manager, der Xfce anpasst. Einen Block mit Desktop-Einstellungen gibt es nicht, da Sway keine hat.</li>
+          <li xml:lang="de">Geändert: Es wird nur der Editor für den Bootloader des Systems angezeigt; die beiden anderen erscheinen nicht mehr ausgegraut.</li>
+          <li xml:lang="de">Geändert: Ein Desktop, den Welcome nicht kennt, übernimmt nicht mehr die Werkzeuge von Xfce; er erhält dieselben wie Sway.</li>
+          <li xml:lang="de">Geändert: Die Soplos-Werkzeuge unter Anpassung stehen wieder in vier Spalten.</li>
+          <li xml:lang="it">Aggiunto: Sway è un desktop a sé in Personalizzazione. Mostra l'editor del boot loader, Plymouth Manager e LucidGlyph, e non Theme Manager, che personalizza Xfce. Non ha un blocco di impostazioni del desktop, perché Sway non ne ha.</li>
+          <li xml:lang="it">Modificato: viene mostrato solo l'editor del boot loader del sistema, e gli altri due non compaiono più in grigio.</li>
+          <li xml:lang="it">Modificato: un desktop che Welcome non conosce non prende più gli strumenti di Xfce; riceve gli stessi di Sway.</li>
+          <li xml:lang="it">Modificato: gli strumenti Soplos di Personalizzazione tornano su quattro colonne.</li>
+          <li xml:lang="ru">Добавлено: Sway стал отдельным рабочим столом в разделе «Персонализация». Показываются редактор загрузчика, Plymouth Manager и LucidGlyph, но не Theme Manager, который настраивает Xfce. Блока настроек рабочего стола нет, потому что у Sway их нет.</li>
+          <li xml:lang="ru">Изменено: показывается только редактор загрузчика, установленного в системе, а два других больше не отображаются неактивными.</li>
+          <li xml:lang="ru">Изменено: неизвестный Welcome рабочий стол больше не получает инструменты Xfce, а получает те же, что и Sway.</li>
+          <li xml:lang="ru">Изменено: инструменты Soplos в разделе «Персонализация» снова расположены в четыре столбца.</li>
+          <li xml:lang="ro">Adăugat: Sway este un mediu desktop distinct în Personalizare. Afișează editorul încărcătorului de pornire, Plymouth Manager și LucidGlyph, dar nu Theme Manager, care personalizează Xfce. Nu are bloc de setări ale desktopului, pentru că Sway nu are.</li>
+          <li xml:lang="ro">Modificat: este afișat doar editorul încărcătorului de pornire al sistemului, iar celelalte două nu mai apar estompate.</li>
+          <li xml:lang="ro">Modificat: un desktop pe care Welcome nu îl cunoaște nu mai preia instrumentele Xfce; primește aceleași instrumente ca Sway.</li>
+          <li xml:lang="ro">Modificat: instrumentele Soplos din Personalizare revin pe patru coloane.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.1" date="2026-12-11">
       <description>
         <p>The banners at the top of the pages no longer show colored stripes with WebKitGTK 2.54.</p>
