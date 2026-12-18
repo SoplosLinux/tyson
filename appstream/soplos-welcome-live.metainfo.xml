@@ -220,6 +220,60 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-5" date="2026-12-18">
+      <description>
+        <p>The screen resolution card works on GNOME and on Xfce over Wayland.</p>
+        <p xml:lang="es">La tarjeta de resolución de pantalla funciona en GNOME y en Xfce sobre Wayland.</p>
+        <p xml:lang="fr">La carte de résolution d’écran fonctionne sous GNOME et sous Xfce sur Wayland.</p>
+        <p xml:lang="pt">O cartão de resolução do ecrã funciona no GNOME e no Xfce sobre Wayland.</p>
+        <p xml:lang="de">Die Karte für die Bildschirmauflösung funktioniert unter GNOME und unter Xfce auf Wayland.</p>
+        <p xml:lang="it">La scheda della risoluzione dello schermo funziona su GNOME e su Xfce su Wayland.</p>
+        <p xml:lang="ro">Cardul de rezoluție a ecranului funcționează pe GNOME și pe Xfce sub Wayland.</p>
+        <p xml:lang="ru">Карточка разрешения экрана работает в GNOME и в Xfce на Wayland.</p>
+        <ul>
+          <li>Fixed: on GNOME (the Boro edition, always on Wayland) the screen resolution card said it was not available on this desktop. It now shows the list of modes of the connected displays and the current one.</li>
+          <li xml:lang="es">Corregido: en GNOME (la edición Boro, siempre en Wayland) la tarjeta de resolución de pantalla decía que no estaba disponible en este escritorio. Ahora muestra la lista de modos de las pantallas conectadas y el actual.</li>
+          <li xml:lang="fr">Corrigé : sous GNOME (l’édition Boro, toujours sous Wayland), la carte de résolution d’écran indiquait qu’elle n’était pas disponible sur ce bureau. Elle affiche désormais la liste des modes des écrans connectés et le mode actuel.</li>
+          <li xml:lang="pt">Corrigido: no GNOME (a edição Boro, sempre em Wayland) o cartão de resolução do ecrã indicava que não estava disponível neste ambiente de trabalho. Agora mostra a lista de modos dos ecrãs ligados e o atual.</li>
+          <li xml:lang="de">Behoben: Unter GNOME (der Boro-Edition, immer unter Wayland) meldete die Karte für die Bildschirmauflösung, auf diesem Desktop nicht verfügbar zu sein. Sie zeigt jetzt die Liste der Modi der angeschlossenen Bildschirme und den aktuellen an.</li>
+          <li xml:lang="it">Corretto: su GNOME (l’edizione Boro, sempre su Wayland) la scheda della risoluzione dello schermo indicava di non essere disponibile su questo desktop. Ora mostra l’elenco delle modalità degli schermi collegati e quella attuale.</li>
+          <li xml:lang="ro">Corectat: pe GNOME (ediția Boro, mereu pe Wayland) cardul de rezoluție a ecranului indica faptul că nu este disponibil pe acest desktop. Acum afișează lista modurilor ecranelor conectate și modul curent.</li>
+          <li xml:lang="ru">Исправлено: в GNOME (выпуск Boro, всегда на Wayland) карточка разрешения экрана сообщала, что недоступна на этом рабочем столе. Теперь она показывает список режимов подключённых экранов и текущий режим.</li>
+          <li>Added: the resolution is changed through the Mutter display service (org.gnome.Mutter.DisplayConfig), the same route the 2.x version used, so it works on Wayland without extra tools.</li>
+          <li xml:lang="es">Añadido: la resolución se cambia mediante el servicio de pantallas de Mutter (org.gnome.Mutter.DisplayConfig), la misma vía que usaba la versión 2.x, así que funciona en Wayland sin herramientas adicionales.</li>
+          <li xml:lang="fr">Ajouté : la résolution est modifiée via le service d’affichage de Mutter (org.gnome.Mutter.DisplayConfig), la même voie que celle de la version 2.x, ce qui fonctionne sous Wayland sans outil supplémentaire.</li>
+          <li xml:lang="pt">Adicionado: a resolução é alterada através do serviço de ecrãs do Mutter (org.gnome.Mutter.DisplayConfig), a mesma via que a versão 2.x usava, pelo que funciona em Wayland sem ferramentas adicionais.</li>
+          <li xml:lang="de">Hinzugefügt: Die Auflösung wird über den Anzeigedienst von Mutter (org.gnome.Mutter.DisplayConfig) geändert, denselben Weg wie in Version 2.x, sodass es unter Wayland ohne zusätzliche Werkzeuge funktioniert.</li>
+          <li xml:lang="it">Aggiunto: la risoluzione viene cambiata tramite il servizio schermi di Mutter (org.gnome.Mutter.DisplayConfig), la stessa via usata dalla versione 2.x, quindi funziona su Wayland senza strumenti aggiuntivi.</li>
+          <li xml:lang="ro">Adăugat: rezoluția se schimbă prin serviciul de ecrane al Mutter (org.gnome.Mutter.DisplayConfig), aceeași cale pe care o folosea versiunea 2.x, deci funcționează pe Wayland fără instrumente suplimentare.</li>
+          <li xml:lang="ru">Добавлено: разрешение меняется через службу экранов Mutter (org.gnome.Mutter.DisplayConfig) — тем же способом, что и в версии 2.x, поэтому оно работает в Wayland без дополнительных инструментов.</li>
+          <li>Changed: when the size is changed, the position, scale, rotation and primary display of every screen are kept; only the mode is replaced.</li>
+          <li xml:lang="es">Cambiado: al cambiar el tamaño se conservan la posición, la escala, la rotación y la pantalla principal de cada monitor; solo se sustituye el modo.</li>
+          <li xml:lang="fr">Modifié : lors du changement de taille, la position, l’échelle, la rotation et l’écran principal de chaque moniteur sont conservés ; seul le mode est remplacé.</li>
+          <li xml:lang="pt">Alterado: ao mudar o tamanho, a posição, a escala, a rotação e o ecrã principal de cada monitor são mantidos; só o modo é substituído.</li>
+          <li xml:lang="de">Geändert: Beim Ändern der Größe bleiben Position, Skalierung, Drehung und Hauptbildschirm jedes Monitors erhalten; nur der Modus wird ersetzt.</li>
+          <li xml:lang="it">Modificato: quando si cambia la dimensione vengono mantenuti posizione, scala, rotazione e schermo principale di ogni monitor; viene sostituita solo la modalità.</li>
+          <li xml:lang="ro">Modificat: la schimbarea dimensiunii se păstrează poziția, scara, rotația și ecranul principal al fiecărui monitor; se înlocuiește doar modul.</li>
+          <li xml:lang="ru">Изменено: при смене размера положение, масштаб, поворот и основной экран каждого монитора сохраняются; заменяется только режим.</li>
+          <li>Changed: when a size is offered with several refresh rates, the highest one is chosen, and the change is saved as the display configuration of the session.</li>
+          <li xml:lang="es">Cambiado: cuando un tamaño se ofrece con varias frecuencias de refresco se elige la más alta, y el cambio queda guardado como configuración de pantalla de la sesión.</li>
+          <li xml:lang="fr">Modifié : lorsqu’une taille est proposée avec plusieurs fréquences de rafraîchissement, la plus élevée est choisie, et le changement est enregistré comme configuration d’affichage de la session.</li>
+          <li xml:lang="pt">Alterado: quando um tamanho é oferecido com várias taxas de atualização, é escolhida a mais alta, e a alteração fica guardada como configuração de ecrã da sessão.</li>
+          <li xml:lang="de">Geändert: Wird eine Größe mit mehreren Bildwiederholraten angeboten, wird die höchste gewählt, und die Änderung wird als Anzeigekonfiguration der Sitzung gespeichert.</li>
+          <li xml:lang="it">Modificato: quando una dimensione è offerta con più frequenze di aggiornamento viene scelta la più alta, e la modifica viene salvata come configurazione dello schermo della sessione.</li>
+          <li xml:lang="ro">Modificat: când o dimensiune este oferită cu mai multe rate de reîmprospătare, se alege cea mai mare, iar schimbarea este salvată ca configurație de ecran a sesiunii.</li>
+          <li xml:lang="ru">Изменено: если размер доступен с несколькими частотами обновления, выбирается наивысшая, а изменение сохраняется как конфигурация экранов сеанса.</li>
+          <li>Added: on Xfce over Wayland (the Tyron edition with the xfwl4 compositor) the card was not available either. It now lists the modes and changes the resolution with wlr-randr, through the wlr-output-management protocol that xfwl4 implements.</li>
+          <li xml:lang="es">Añadido: en Xfce sobre Wayland (la edición Tyron con el compositor xfwl4) la tarjeta tampoco estaba disponible. Ahora lista los modos y cambia la resolución con wlr-randr, mediante el protocolo wlr-output-management que implementa xfwl4.</li>
+          <li xml:lang="fr">Ajouté : sous Xfce sur Wayland (l’édition Tyron avec le compositeur xfwl4), la carte n’était pas non plus disponible. Elle liste désormais les modes et change la résolution avec wlr-randr, via le protocole wlr-output-management que xfwl4 implémente.</li>
+          <li xml:lang="pt">Adicionado: no Xfce sobre Wayland (a edição Tyron com o compositor xfwl4) o cartão também não estava disponível. Agora lista os modos e altera a resolução com o wlr-randr, através do protocolo wlr-output-management que o xfwl4 implementa.</li>
+          <li xml:lang="de">Hinzugefügt: Unter Xfce auf Wayland (der Tyron-Edition mit dem Compositor xfwl4) war die Karte ebenfalls nicht verfügbar. Sie listet jetzt die Modi auf und ändert die Auflösung mit wlr-randr über das Protokoll wlr-output-management, das xfwl4 implementiert.</li>
+          <li xml:lang="it">Aggiunto: su Xfce su Wayland (l’edizione Tyron con il compositor xfwl4) la scheda non era disponibile nemmeno. Ora elenca le modalità e cambia la risoluzione con wlr-randr, tramite il protocollo wlr-output-management che xfwl4 implementa.</li>
+          <li xml:lang="ro">Adăugat: pe Xfce sub Wayland (ediția Tyron cu compozitorul xfwl4) cardul nu era disponibil nici el. Acum listează modurile și schimbă rezoluția cu wlr-randr, prin protocolul wlr-output-management pe care îl implementează xfwl4.</li>
+          <li xml:lang="ru">Добавлено: в Xfce на Wayland (выпуск Tyron с композитором xfwl4) карточка также была недоступна. Теперь она показывает режимы и меняет разрешение с помощью wlr-randr через протокол wlr-output-management, который реализует xfwl4.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-4" date="2026-12-17">
       <description>
         <p>The name of the Sway edition is translated on the cover.</p>
