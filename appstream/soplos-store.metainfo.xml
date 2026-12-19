@@ -326,6 +326,73 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-2" date="2026-12-19">
+      <description>
+        <p>This release makes search find apps in any language, even with accents or a typo, and names desktops such as Sway correctly in the sidebar footer.</p>
+        <p xml:lang="es">Esta versión hace que la búsqueda encuentre las aplicaciones en cualquier idioma, incluso con tildes o una errata, y nombra correctamente escritorios como Sway en el pie de la barra lateral.</p>
+        <p xml:lang="fr">Cette version permet à la recherche de trouver les applications dans n’importe quelle langue, même avec des accents ou une faute de frappe, et nomme correctement les bureaux comme Sway dans le pied de la barre latérale.</p>
+        <p xml:lang="de">Diese Version sorgt dafür, dass die Suche Anwendungen in jeder Sprache findet, auch mit Akzenten oder einem Tippfehler, und benennt Desktops wie Sway in der Fußzeile der Seitenleiste richtig.</p>
+        <p xml:lang="pt">Esta versão faz com que a pesquisa encontre aplicações em qualquer idioma, mesmo com acentos ou um erro de escrita, e nomeia corretamente ambientes de trabalho como o Sway no rodapé da barra lateral.</p>
+        <p xml:lang="it">Questa versione fa sì che la ricerca trovi le applicazioni in qualsiasi lingua, anche con accenti o un errore di battitura, e nomina correttamente desktop come Sway nel piè di pagina della barra laterale.</p>
+        <p xml:lang="ro">Această versiune face ca și căutarea să găsească aplicațiile în orice limbă, chiar cu diacritice sau o greșeală de scriere, și denumește corect desktopuri precum Sway în subsolul barei laterale.</p>
+        <p xml:lang="ru">В этой версии поиск находит приложения на любом языке, даже с диакритическими знаками или опечаткой, а рабочие среды вроде Sway правильно называются в нижней части боковой панели.</p>
+        <ul>
+          <li>Fixed: search looks at the names, summaries and keywords of every language of an app, not only the language of the session.</li>
+          <li xml:lang="es">Corregido: la búsqueda mira los nombres, resúmenes y palabras clave de todos los idiomas de una aplicación, no solo el idioma de la sesión.</li>
+          <li xml:lang="fr">Corrigé : la recherche examine les noms, les résumés et les mots-clés de toutes les langues d’une application, pas seulement la langue de la session.</li>
+          <li xml:lang="de">Behoben: Die Suche berücksichtigt die Namen, Zusammenfassungen und Schlüsselwörter aller Sprachen einer Anwendung, nicht nur die Sprache der Sitzung.</li>
+          <li xml:lang="pt">Corrigido: a pesquisa procura nos nomes, resumos e palavras-chave de todos os idiomas de uma aplicação, e não só no idioma da sessão.</li>
+          <li xml:lang="it">Risolto: la ricerca guarda i nomi, i riassunti e le parole chiave di tutte le lingue di un’applicazione, non solo la lingua della sessione.</li>
+          <li xml:lang="ro">Corectat: căutarea se uită la numele, rezumatele și cuvintele-cheie din toate limbile unei aplicații, nu doar la limba sesiunii.</li>
+          <li xml:lang="ru">Исправлено: поиск учитывает названия, краткие описания и ключевые слова приложения на всех языках, а не только на языке сеанса.</li>
+
+          <li>Fixed: Flatpak apps are found by their translated name, such as “colisión” for Collision.</li>
+          <li xml:lang="es">Corregido: las aplicaciones Flatpak se encuentran por su nombre traducido, como «colisión» para Collision.</li>
+          <li xml:lang="fr">Corrigé : les applications Flatpak sont trouvées par leur nom traduit, comme « colisión » pour Collision.</li>
+          <li xml:lang="de">Behoben: Flatpak-Anwendungen werden über ihren übersetzten Namen gefunden, etwa „colisión“ für Collision.</li>
+          <li xml:lang="pt">Corrigido: as aplicações Flatpak são encontradas pelo nome traduzido, como «colisión» para o Collision.</li>
+          <li xml:lang="it">Risolto: le applicazioni Flatpak si trovano con il nome tradotto, come «colisión» per Collision.</li>
+          <li xml:lang="ro">Corectat: aplicațiile Flatpak sunt găsite după numele tradus, de exemplu „colisión” pentru Collision.</li>
+          <li xml:lang="ru">Исправлено: приложения Flatpak находятся по переведённому названию, например «colisión» для Collision.</li>
+
+          <li>Fixed: search ignores accents and capital letters.</li>
+          <li xml:lang="es">Corregido: la búsqueda ignora las tildes y las mayúsculas.</li>
+          <li xml:lang="fr">Corrigé : la recherche ignore les accents et les majuscules.</li>
+          <li xml:lang="de">Behoben: Die Suche ignoriert Akzente und Groß- und Kleinschreibung.</li>
+          <li xml:lang="pt">Corrigido: a pesquisa ignora acentos e maiúsculas.</li>
+          <li xml:lang="it">Risolto: la ricerca ignora accenti e maiuscole.</li>
+          <li xml:lang="ro">Corectat: căutarea ignoră diacriticele și majusculele.</li>
+          <li xml:lang="ru">Исправлено: поиск игнорирует диакритические знаки и регистр букв.</li>
+
+          <li>Fixed: search tolerates a typo in the name of an app.</li>
+          <li xml:lang="es">Corregido: la búsqueda tolera una errata en el nombre de una aplicación.</li>
+          <li xml:lang="fr">Corrigé : la recherche tolère une faute de frappe dans le nom d’une application.</li>
+          <li xml:lang="de">Behoben: Die Suche toleriert einen Tippfehler im Namen einer Anwendung.</li>
+          <li xml:lang="pt">Corrigido: a pesquisa tolera um erro de escrita no nome de uma aplicação.</li>
+          <li xml:lang="it">Risolto: la ricerca tollera un errore di battitura nel nome di un’applicazione.</li>
+          <li xml:lang="ro">Corectat: căutarea tolerează o greșeală de scriere în numele unei aplicații.</li>
+          <li xml:lang="ru">Исправлено: поиск допускает опечатку в названии приложения.</li>
+
+          <li>Fixed: results found in any language are listed before the loose matches of Flathub.</li>
+          <li xml:lang="es">Corregido: los resultados encontrados en cualquier idioma aparecen antes que las coincidencias vagas de Flathub.</li>
+          <li xml:lang="fr">Corrigé : les résultats trouvés dans n’importe quelle langue sont listés avant les correspondances approximatives de Flathub.</li>
+          <li xml:lang="de">Behoben: In einer beliebigen Sprache gefundene Ergebnisse stehen vor den groben Treffern von Flathub.</li>
+          <li xml:lang="pt">Corrigido: os resultados encontrados em qualquer idioma aparecem antes das correspondências vagas do Flathub.</li>
+          <li xml:lang="it">Risolto: i risultati trovati in qualsiasi lingua compaiono prima delle corrispondenze approssimative di Flathub.</li>
+          <li xml:lang="ro">Corectat: rezultatele găsite în orice limbă apar înaintea potrivirilor vagi din Flathub.</li>
+          <li xml:lang="ru">Исправлено: результаты, найденные на любом языке, показываются раньше неточных совпадений Flathub.</li>
+
+          <li>Changed: Sway, the fourth Soplos desktop, is recognised: the sidebar footer names it and the light or dark theme is also read from the GTK settings file.</li>
+          <li xml:lang="es">Cambiado: se reconoce Sway, el cuarto escritorio de Soplos: el pie de la barra lateral lo nombra y el tema claro u oscuro también se lee del archivo de ajustes de GTK.</li>
+          <li xml:lang="fr">Modifié : Sway, le quatrième bureau de Soplos, est reconnu : le pied de la barre latérale le nomme et le thème clair ou sombre est aussi lu dans le fichier de réglages de GTK.</li>
+          <li xml:lang="de">Geändert: Sway, der vierte Soplos-Desktop, wird erkannt: Die Fußzeile der Seitenleiste nennt ihn, und das helle oder dunkle Design wird auch aus der GTK-Einstellungsdatei gelesen.</li>
+          <li xml:lang="pt">Alterado: o Sway, o quarto ambiente de trabalho do Soplos, é reconhecido: o rodapé da barra lateral nomeia-o e o tema claro ou escuro também é lido do ficheiro de definições do GTK.</li>
+          <li xml:lang="it">Modificato: Sway, il quarto desktop di Soplos, viene riconosciuto: il piè di pagina della barra laterale lo nomina e il tema chiaro o scuro viene letto anche dal file delle impostazioni di GTK.</li>
+          <li xml:lang="ro">Modificat: Sway, al patrulea desktop Soplos, este recunoscut: subsolul barei laterale îl denumește, iar tema deschisă sau închisă este citită și din fișierul de setări GTK.</li>
+          <li xml:lang="ru">Изменено: распознаётся Sway, четвёртая рабочая среда Soplos: нижняя часть боковой панели называет её, а светлая или тёмная тема также читается из файла настроек GTK.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-12-09">
       <description>
         <p>On virtual machines, this release keeps WebKitGTK 2.54 rendering active and uses shared memory instead of disabling DMA-BUF, avoiding blank or partially painted windows. Store descriptions and screenshots have been updated.</p>
