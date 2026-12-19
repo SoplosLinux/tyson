@@ -561,25 +561,26 @@ Description: GRUB theme package for Soplos Linux Tyson.
  Build date: 2026-09-28
 
 Package: soplos-icons
-Version: 1.0.0-9
+Version: 1.0.1
 Architecture: all
+Recommends: tela-soplos-icons
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://github.com/SoplosLinux/soplos-icons
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-icons/soplos-icons_1.0.0-9_all.deb
-Size: 423356
-SHA256: bebf615d8b217c309bd5b71f8191a4788784ec033b2c45920ab6a82b09fb909e
-SHA1: b0b2b59e15e7758ef28cacc0af69a7b5b8b755bd
-MD5sum: 92bfe2906a47e300b69179ce9095a724
+Filename: pool/main/s/soplos-icons/soplos-icons_1.0.1_all.deb
+Size: 423616
+SHA256: 2d04e0c795102970d04aede9b3242f31844889df8706bdfd932a8dfe5ca4b451
+SHA1: 94eef3d23351f6cfc914d31683a692aec6a704d5
+MD5sum: e3a071c9a44716317c15f8bf787a1196
 Description: Soplos Icons, the original icon theme of Soplos Linux
  An original SVG icon theme in amber, orange, red and graphite, installed in
- /usr/share/icons/Soplos. It depends on no other package. Icons it does not
- have are looked for in the Adwaita, Breeze and hicolor themes, when they are
- installed.
+ /usr/share/icons/Soplos. Icons it does not have are looked for in the Tela
+ Soplos (recommended package), Adwaita, Breeze and hicolor themes, when they
+ are installed.
  .
  Artwork by Sergi Perich and Juanjo Menent.
- Build date: 2026-12-18
+ Build date: 2026-12-19
 
 Package: soplos-kernel-installer
 Version: 3.0.0-8
