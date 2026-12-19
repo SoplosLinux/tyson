@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261219T011603
+Time: 20261219T013315
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -2331,6 +2331,18 @@ Provides:
   binaries:
     - "soplos-panel"
 Releases:
+  - version: "3.0.0-3"
+    type: stable
+    unix-timestamp: 1797638400
+    description:
+      C: "<p>Soplos Sway Ricing is now included in the catalog.</p><ul><li>Added Soplos Sway Ricing to the Customize category, for the Sway desktop, with its screenshots and description.</li></ul>"
+      de: "<p>Soplos Sway Ricing ist jetzt im Katalog enthalten.</p><ul><li>Soplos Sway Ricing zur Kategorie Anpassen für den Sway-Desktop mit Bildschirmfotos und Beschreibung hinzugefügt.</li></ul>"
+      es: "<p>Soplos Sway Ricing se incluye ahora en el catálogo.</p><ul><li>Añadido Soplos Sway Ricing a la categoría Personalizar, para el escritorio Sway, con sus capturas y descripción.</li></ul>"
+      fr: "<p>Soplos Sway Ricing est désormais inclus dans le catalogue.</p><ul><li>Ajout de Soplos Sway Ricing à la catégorie Personnaliser, pour le bureau Sway, avec ses captures et sa description.</li></ul>"
+      it: "<p>Soplos Sway Ricing è ora incluso nel catalogo.</p><ul><li>Aggiunto Soplos Sway Ricing alla categoria Personalizza, per il desktop Sway, con schermate e descrizione.</li></ul>"
+      pt: "<p>O Soplos Sway Ricing está agora incluído no catálogo.</p><ul><li>Adicionado o Soplos Sway Ricing à categoria Personalizar, para o ambiente Sway, com as suas capturas e descrição.</li></ul>"
+      ro: "<p>Soplos Sway Ricing este acum inclus în catalog.</p><ul><li>Soplos Sway Ricing a fost adăugat în categoria Personalizare, pentru desktopul Sway, cu capturile și descrierea sa.</li></ul>"
+      ru: "<p>Soplos Sway Ricing теперь включён в каталог.</p><ul><li>Soplos Sway Ricing добавлен в категорию «Персонализация» для рабочего стола Sway со снимками экрана и описанием.</li></ul>"
   - version: "3.0.0-2"
     type: stable
     unix-timestamp: 1797292800
