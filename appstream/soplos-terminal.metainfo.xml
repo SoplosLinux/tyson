@@ -201,345 +201,79 @@
   </screenshots>
 
   <releases>
-    <release version="0.1.1" date="2026-12-17">
+    <release version="3.0.0" date="2026-12-19">
       <description>
-        <p>Fixed space and printable key handling in WebKitGTK so spaces are no longer sent as non-breaking spaces.</p>
-        <p xml:lang="es">Corregido el manejo de la tecla espacio y caracteres imprimibles en WebKitGTK para evitar el envío de espacios duros.</p>
-        <p xml:lang="fr">Correction de la gestion de la touche espace et des caractères imprimables dans WebKitGTK pour éviter l'envoi d'espaces insécables.</p>
-        <p xml:lang="de">Behandlung der Leertaste und druckbarer Zeichen in WebKitGTK korrigiert, damit keine geschützten Leerzeichen gesendet werden.</p>
-        <p xml:lang="pt">Corrigido o tratamento da tecla espaço e caracteres imprimíveis no WebKitGTK para evitar o envio de espaços rígidos.</p>
-        <p xml:lang="it">Corretta la gestione del tasto spazio e dei caratteri stampabili in WebKitGTK per evitare l'invio di spazi unificatori.</p>
-        <p xml:lang="ro">Remediată gestionarea tastei spațiu și a caracterelor imprimabile în WebKitGTK pentru a evita trimiterea de spații fără întrerupere.</p>
-        <p xml:lang="ru">Исправлена обработка клавиши пробела и печатных символов в WebKitGTK, чтобы избежать отправки неразрывных пробелов.</p>
-      </description>
-    </release>
-    <release version="0.1.0" date="2026-12-17">
-      <description>
-        <p>Soplos Terminal now has its own terminal engine.</p>
-        <p xml:lang="es">Soplos Terminal tiene ahora su propio motor de terminal.</p>
-        <p xml:lang="de">Soplos Terminal hat jetzt eine eigene Terminal-Engine.</p>
-        <p xml:lang="fr">Soplos Terminal dispose désormais de son propre moteur de terminal.</p>
-        <p xml:lang="it">Soplos Terminal ha ora un proprio motore di terminale.</p>
-        <p xml:lang="pt">O Soplos Terminal tem agora o seu próprio motor de terminal.</p>
-        <p xml:lang="ro">Soplos Terminal are acum propriul motor de terminal.</p>
-        <p xml:lang="ru">Soplos Terminal теперь использует собственный движок терминала.</p>
+        <p>First production release: a fast terminal with its own engine, in the style of the other Soplos 3.0 applications.</p>
+        <p xml:lang="es">Primera versión de producción: una terminal rápida con motor propio, con el estilo de las demás aplicaciones 3.0 de Soplos.</p>
+        <p xml:lang="fr">Première version de production : un terminal rapide avec son propre moteur, dans le style des autres applications Soplos 3.0.</p>
+        <p xml:lang="de">Erste Produktionsversion: ein schnelles Terminal mit eigener Engine, im Stil der übrigen Soplos-3.0-Anwendungen.</p>
+        <p xml:lang="pt">Primeira versão de produção: um terminal rápido com motor próprio, ao estilo das restantes aplicações Soplos 3.0.</p>
+        <p xml:lang="it">Prima versione di produzione: un terminale veloce con motore proprio, nello stile delle altre applicazioni Soplos 3.0.</p>
+        <p xml:lang="ro">Prima versiune de producție: un terminal rapid, cu motor propriu, în stilul celorlalte aplicații Soplos 3.0.</p>
+        <p xml:lang="ru">Первая производственная версия: быстрый терминал с собственным движком в стиле остальных приложений Soplos 3.0.</p>
         <ul>
-          <li>Escape sequences are interpreted in Rust, without xterm.js: screen, scrollback, alternate screen, colors, mouse, bracketed paste and hyperlinks.</li>
-          <li xml:lang="es">Las secuencias de escape se interpretan en Rust, sin xterm.js: pantalla, historial, pantalla alternativa, colores, ratón, pegado entre corchetes y enlaces.</li>
-          <li xml:lang="de">Escape-Sequenzen werden in Rust ausgewertet, ohne xterm.js: Bildschirm, Verlauf, alternativer Bildschirm, Farben, Maus, Bracketed Paste und Hyperlinks.</li>
-          <li xml:lang="fr">Les séquences d'échappement sont interprétées en Rust, sans xterm.js : écran, historique, écran alternatif, couleurs, souris, collage encadré et liens.</li>
-          <li xml:lang="it">Le sequenze di escape sono interpretate in Rust, senza xterm.js: schermo, cronologia, schermo alternativo, colori, mouse, incolla tra parentesi e collegamenti.</li>
-          <li xml:lang="pt">As sequências de escape são interpretadas em Rust, sem xterm.js: ecrã, histórico, ecrã alternativo, cores, rato, colagem delimitada e ligações.</li>
-          <li xml:lang="ro">Secvențele de escape sunt interpretate în Rust, fără xterm.js: ecran, istoric, ecran alternativ, culori, mouse, lipire încadrată și linkuri.</li>
-          <li xml:lang="ru">Управляющие последовательности обрабатываются в Rust, без xterm.js: экран, история, альтернативный экран, цвета, мышь, вставка в скобках и ссылки.</li>
-          <li>Own renderer with WebGL or a 2D canvas; box drawing and powerline separators fill the cell, so lines join whatever the font.</li>
-          <li xml:lang="es">Renderizador propio con WebGL o canvas 2D; los caracteres de cajas y los separadores powerline llenan la celda, así que las líneas se unen sea cual sea la fuente.</li>
-          <li xml:lang="de">Eigener Renderer mit WebGL oder 2D-Canvas; Rahmenzeichen und Powerline-Trenner füllen die Zelle, sodass Linien unabhängig von der Schrift verbunden sind.</li>
-          <li xml:lang="fr">Moteur de rendu propre avec WebGL ou un canevas 2D ; les caractères de cadre et les séparateurs powerline remplissent la cellule, les lignes se rejoignent quelle que soit la police.</li>
-          <li xml:lang="it">Renderer proprio con WebGL o canvas 2D; i caratteri di riquadro e i separatori powerline riempiono la cella, così le linee si uniscono con qualsiasi carattere.</li>
-          <li xml:lang="pt">Renderizador próprio com WebGL ou canvas 2D; os caracteres de caixa e os separadores powerline preenchem a célula, pelo que as linhas se unem seja qual for o tipo de letra.</li>
-          <li xml:lang="ro">Randare proprie cu WebGL sau canvas 2D; caracterele de chenar și separatorii powerline umplu celula, astfel încât liniile se unesc indiferent de font.</li>
-          <li xml:lang="ru">Собственный рендерер на WebGL или 2D canvas; символы рамок и разделители powerline заполняют ячейку, поэтому линии соединяются при любом шрифте.</li>
-          <li>Fixed black boxes behind underlined text with the GPU renderer, on virtual machines and on real hardware.</li>
-          <li xml:lang="es">Corregidas las cajas negras detrás del texto subrayado con el renderizador por GPU, en máquinas virtuales y en hardware real.</li>
-          <li xml:lang="de">Schwarze Kästen hinter unterstrichenem Text mit dem GPU-Renderer behoben, in virtuellen Maschinen und auf echter Hardware.</li>
-          <li xml:lang="fr">Correction des cadres noirs derrière le texte souligné avec le rendu GPU, en machine virtuelle et sur matériel réel.</li>
-          <li xml:lang="it">Corretti i riquadri neri dietro il testo sottolineato con il renderer GPU, su macchine virtuali e su hardware reale.</li>
-          <li xml:lang="pt">Corrigidas as caixas pretas atrás do texto sublinhado com o renderizador por GPU, em máquinas virtuais e em hardware real.</li>
-          <li xml:lang="ro">Remediate casetele negre din spatele textului subliniat cu randarea pe GPU, în mașini virtuale și pe hardware real.</li>
-          <li xml:lang="ru">Исправлены чёрные прямоугольники за подчёркнутым текстом при отрисовке на GPU, в виртуальных машинах и на реальном оборудовании.</li>
-          <li>Fixed typed text appearing at the end of the line after a zsh suggestion in tiling compositors such as Sway: the shell now gets the real size of the window.</li>
-          <li xml:lang="es">Corregido el texto tecleado que aparecía al final de la línea tras una sugerencia de zsh en compositores en mosaico como Sway: el shell recibe ahora el tamaño real de la ventana.</li>
-          <li xml:lang="de">Behoben, dass eingegebener Text nach einem zsh-Vorschlag in Tiling-Compositors wie Sway am Zeilenende erschien: Die Shell erhält jetzt die tatsächliche Fenstergröße.</li>
-          <li xml:lang="fr">Correction du texte saisi qui apparaissait en fin de ligne après une suggestion de zsh dans les compositeurs en mosaïque comme Sway : le shell reçoit désormais la taille réelle de la fenêtre.</li>
-          <li xml:lang="it">Corretto il testo digitato che compariva a fine riga dopo un suggerimento di zsh nei compositor a tasselli come Sway: la shell riceve ora la dimensione reale della finestra.</li>
-          <li xml:lang="pt">Corrigido o texto escrito que aparecia no fim da linha após uma sugestão do zsh em compositores em mosaico como o Sway: a shell recebe agora o tamanho real da janela.</li>
-          <li xml:lang="ro">Remediat textul tastat care apărea la sfârșitul liniei după o sugestie zsh în compozitoarele de tip mozaic precum Sway: shell-ul primește acum dimensiunea reală a ferestrei.</li>
-          <li xml:lang="ru">Исправлено появление вводимого текста в конце строки после подсказки zsh в тайловых композиторах, таких как Sway: оболочка теперь получает реальный размер окна.</li>
-          <li>Images of the kitty graphics protocol stay anchored to their line and are removed with the screen they belong to.</li>
-          <li xml:lang="es">Las imágenes del protocolo gráfico de kitty quedan ancladas a su línea y se retiran con la pantalla a la que pertenecen.</li>
-          <li xml:lang="de">Bilder des kitty-Grafikprotokolls bleiben an ihrer Zeile verankert und werden mit ihrem Bildschirm entfernt.</li>
-          <li xml:lang="fr">Les images du protocole graphique de kitty restent ancrées à leur ligne et sont retirées avec l'écran auquel elles appartiennent.</li>
-          <li xml:lang="it">Le immagini del protocollo grafico di kitty restano ancorate alla loro riga e vengono rimosse con lo schermo a cui appartengono.</li>
-          <li xml:lang="pt">As imagens do protocolo gráfico do kitty ficam ancoradas à sua linha e são removidas com o ecrã a que pertencem.</li>
-          <li xml:lang="ro">Imaginile protocolului grafic kitty rămân ancorate la linia lor și sunt eliminate odată cu ecranul căruia îi aparțin.</li>
-          <li xml:lang="ru">Изображения графического протокола kitty привязаны к своей строке и удаляются вместе со своим экраном.</li>
-        </ul>
-      </description>
-    </release>
-    <release version="0.0.9" date="2026-12-16">
-      <description>
-        <p>Fixed black boxes behind recoloured text on virtual GPUs, more reliable copy on Wayland, and character grid alignment after fonts load.</p>
-        <p xml:lang="es">Corregidas las cajas negras tras el texto recoloreado en GPU virtuales, copiado más fiable en Wayland y alineación de la rejilla de caracteres tras cargar las fuentes.</p>
-        <p xml:lang="fr">Correction des cadres noirs derrière le texte recoloré sur GPU virtuels, copie plus fiable sous Wayland et alignement de la grille de caractères après le chargement des polices.</p>
-        <p xml:lang="de">Schwarze Kästen hinter umgefärbtem Text auf virtuellen GPUs behoben, zuverlässigeres Kopieren unter Wayland und Zeichenraster nach dem Laden der Schriften ausgerichtet.</p>
-        <p xml:lang="pt">Corrigidas as caixas pretas atrás do texto recolorido em GPUs virtuais, cópia mais fiável no Wayland e alinhamento da grelha de caracteres após carregar as fontes.</p>
-        <p xml:lang="it">Corretti i riquadri neri dietro il testo ricolorato su GPU virtuali, copia più affidabile su Wayland e allineamento della griglia dei caratteri dopo il caricamento dei font.</p>
-        <p xml:lang="ro">Remediate casetele negre din spatele textului recolorat pe GPU-uri virtuale, copiere mai fiabilă pe Wayland și aliniere a grilei de caractere după încărcarea fonturilor.</p>
-        <p xml:lang="ru">Исправлены чёрные рамки за перекрашенным текстом на виртуальных GPU, надёжнее копирование в Wayland и выравнивание сетки символов после загрузки шрифтов.</p>
-      </description>
-    </release>
-    <release version="0.0.8" date="2026-12-15">
-      <description>
-        <p>Fixed terminal bottom padding calculation when maximized so the last row no longer overflows into the panel.</p>
-        <p xml:lang="es">Corregido el cálculo del margen inferior de la terminal al maximizar para que la última fila no invada el panel.</p>
-        <p xml:lang="fr">Correction du calcul de la marge inférieure du terminal lorsqu'il est maximisé afin que la dernière ligne ne déborde plus sur le panneau.</p>
-        <p xml:lang="de">Berechnung des unteren Abstands im maximierten Terminal korrigiert, damit die letzte Zeile nicht mehr in die Leiste ragt.</p>
-        <p xml:lang="pt">Corrigido o cálculo da margem inferior do terminal ao maximizar para que a última linha não invada o painel.</p>
-        <p xml:lang="it">Corretto il calcolo del margine inferiore del terminale quando massimizzato affinché l'ultima riga non invada il pannello.</p>
-        <p xml:lang="ro">Remediat calculul marginii inferioare a terminalului la maximizare pentru ca ultimul rând să nu mai depășească spre panou.</p>
-        <p xml:lang="ru">Исправлен расчёт нижнего отступа терминала при разворачивании на весь экран, чтобы последняя строка не перекрывалась панелью.</p>
-      </description>
-    </release>
-    <release version="0.0.7" date="2026-12-15">
-      <description>
-        <p>Added AppStream screenshots in all 8 languages and the F1 About dialog.</p>
-        <p xml:lang="es">Añadidas las capturas en AppStream en los 8 idiomas y el diálogo Acerca de con F1.</p>
-        <p xml:lang="fr">Ajout des captures d'écran AppStream dans les 8 langues et de la fenêtre À propos (F1).</p>
-        <p xml:lang="de">AppStream-Screenshots in allen 8 Sprachen und den Info-Dialog (F1) hinzugefügt.</p>
-        <p xml:lang="pt">Adicionadas capturas de ecrã AppStream nos 8 idiomas e o diálogo Sobre (F1).</p>
-        <p xml:lang="it">Aggiunte le schermate AppStream in tutte le 8 lingue e la finestra Informazioni (F1).</p>
-        <p xml:lang="ro">Adăugate capturile de ecran AppStream în toate cele 8 limbi și fereastra Despre (F1).</p>
-        <p xml:lang="ru">Добавлены снимки экрана AppStream на 8 языках и окно «О программе» (F1).</p>
-      </description>
-    </release>
-    <release version="0.0.6" date="2026-12-15">
-      <description>
-        <p>Persistent config file, color schemes with the Soplos palette, categorized settings with custom shortcuts, 8-language interface and drag-and-drop focus fix.</p>
-        <p xml:lang="es">Archivo de configuración persistente, esquemas de color con la paleta Soplos, ajustes por categorías con atajos personalizables, interfaz en 8 idiomas y foco tras arrastrar y soltar.</p>
-        <p xml:lang="fr">Fichier de configuration persistant, palettes de couleurs avec la palette Soplos, paramètres par catégories avec raccourcis personnalisables, interface en 8 langues et correction du focus après glisser-déposer.</p>
-        <p xml:lang="de">Persistente Konfigurationsdatei, Farbschemata mit der Soplos-Palette, kategorisierte Einstellungen mit eigenen Kürzeln, Oberfläche in 8 Sprachen und Fokus-Korrektur nach Drag-and-Drop.</p>
-        <p xml:lang="pt">Ficheiro de configuração persistente, esquemas de cores com a paleta Soplos, definições por categorias com atalhos personalizáveis, interface em 8 idiomas e correção do foco após arrastar e largar.</p>
-        <p xml:lang="it">File di configurazione persistente, schemi di colori con la tavolozza Soplos, impostazioni per categorie con scorciatoie personalizzabili, interfaccia in 8 lingue e correzione del focus dopo il trascinamento.</p>
-        <p xml:lang="ro">Fișier de configurare persistent, scheme de culori cu paleta Soplos, setări pe categorii cu scurtături personalizabile, interfață în 8 limbi și remedierea focusului după glisare.</p>
-        <p xml:lang="ru">Постоянный файл конфигурации, цветовые схемы с палитрой Soplos, разделы настроек с горячими клавишами, интерфейс на 8 языках и исправление фокуса после перетаскивания.</p>
-        <ul>
-          <li>Added: persistent configuration in ~/.config/soplos-terminal/config and custom color schemes in themes/.</li>
-          <li xml:lang="es">Añadido: configuración persistente en ~/.config/soplos-terminal/config y esquemas de color en themes/.</li>
-          <li xml:lang="fr">Ajouté : configuration persistante dans ~/.config/soplos-terminal/config et palettes dans themes/.</li>
-          <li xml:lang="de">Hinzugefügt: persistente Konfiguration in ~/.config/soplos-terminal/config und Farbschemata in themes/.</li>
-          <li xml:lang="pt">Adicionado: configuração persistente em ~/.config/soplos-terminal/config e esquemas de cores em themes/.</li>
-          <li xml:lang="it">Aggiunto: configurazione persistente in ~/.config/soplos-terminal/config e schemi di colori in themes/.</li>
-          <li xml:lang="ro">Adăugat: configurare persistentă în ~/.config/soplos-terminal/config și scheme de culori în themes/.</li>
-          <li xml:lang="ru">Добавлено: сохранение настроек в ~/.config/soplos-terminal/config и цветовые схемы в themes/.</li>
+          <li>Tabs with a live overview, and split panes with draggable dividers.</li>
+          <li xml:lang="es">Pestañas con vista general en directo y paneles divididos con separadores arrastrables.</li>
+          <li xml:lang="fr">Onglets avec vue d'ensemble en direct et panneaux divisés à séparateurs déplaçables.</li>
+          <li xml:lang="de">Tabs mit Live-Übersicht und geteilte Bereiche mit verschiebbaren Trennern.</li>
+          <li xml:lang="pt">Separadores com visão geral em direto e painéis divididos com divisórias arrastáveis.</li>
+          <li xml:lang="it">Schede con panoramica in tempo reale e pannelli divisi con divisori trascinabili.</li>
+          <li xml:lang="ro">File cu prezentare generală în timp real și panouri împărțite cu separatoare glisabile.</li>
+          <li xml:lang="ru">Вкладки с обзором в реальном времени и разделённые панели с перетаскиваемыми границами.</li>
 
-          <li>Added: categorized settings modal with initial columns/rows, interactive shortcut editor and 8 native Soplos languages.</li>
-          <li xml:lang="es">Añadido: panel de ajustes por categorías con columnas/filas iniciales, editor de atajos y los 8 idiomas nativos de Soplos.</li>
-          <li xml:lang="fr">Ajouté : fenêtre de paramètres par catégories avec colonnes/lignes initiales, éditeur de raccourcis et les 8 langues de Soplos.</li>
-          <li xml:lang="de">Hinzugefügt: kategorisierte Einstellungen mit Startspalten/-zeilen, Kürzel-Editor und den 8 Soplos-Sprachen.</li>
-          <li xml:lang="pt">Adicionado: painel de definições por categorias com colunas/linhas iniciais, editor de atalhos e os 8 idiomas do Soplos.</li>
-          <li xml:lang="it">Aggiunto: pannello impostazioni per categorie con colonne/righe iniziali, editor scorciatoie e le 8 lingue di Soplos.</li>
-          <li xml:lang="ro">Adăugat: panou de setări pe categorii cu coloane/rânduri inițiale, editor de scurtături și cele 8 limbi Soplos.</li>
-          <li xml:lang="ru">Добавлено: окно настроек по разделам с размером сетки, редактором клавиш и поддержкой 8 языков Soplos.</li>
+          <li>Own terminal engine written in Rust, with its own WebGL and 2D renderer.</li>
+          <li xml:lang="es">Motor de terminal propio escrito en Rust, con renderizador propio WebGL y 2D.</li>
+          <li xml:lang="fr">Moteur de terminal propre écrit en Rust, avec son propre rendu WebGL et 2D.</li>
+          <li xml:lang="de">Eigene, in Rust geschriebene Terminal-Engine mit eigenem WebGL- und 2D-Renderer.</li>
+          <li xml:lang="pt">Motor de terminal próprio escrito em Rust, com renderizador próprio WebGL e 2D.</li>
+          <li xml:lang="it">Motore di terminale proprio scritto in Rust, con renderer WebGL e 2D propri.</li>
+          <li xml:lang="ro">Motor de terminal propriu scris în Rust, cu randare proprie WebGL și 2D.</li>
+          <li xml:lang="ru">Собственный движок терминала на Rust со своим рендером WebGL и 2D.</li>
 
-          <li>Fixed: dropping a file keeps keyboard focus in the terminal, -e respects quotes, and copy on select avoids toast spam.</li>
-          <li xml:lang="es">Corregido: al soltar un archivo se mantiene el foco en la terminal, -e respeta comillas y copiar al seleccionar evita avisos repetidos.</li>
-          <li xml:lang="fr">Corrigé : le dépôt d'un fichier conserve le focus clavier, -e respecte les guillemets et la copie à la sélection évite les notifications répétées.</li>
-          <li xml:lang="de">Behoben: Beim Ablegen einer Datei bleibt der Fokus im Terminal, -e beachtet Anführungszeichen und Kopieren bei Auswahl vermeidet Meldungsflut.</li>
-          <li xml:lang="pt">Corrigido: ao largar um ficheiro o foco permanece no terminal, -e respeita aspas e copiar ao selecionar evita avisos repetidos.</li>
-          <li xml:lang="it">Corretto: al rilascio di un file il focus resta nel terminale, -e rispetta le virgolette e copia alla selezione evita notifiche ripetute.</li>
-          <li xml:lang="ro">Remediat: la plasarea unui fișier focusul rămâne în terminal, -e respectă ghilimelele și copierea la selecție evită notificările repetate.</li>
-          <li xml:lang="ru">Исправлено: при перетаскивании файла фокус остаётся в терминале, -e учитывает кавычки, а копирование при выделении не спамит уведомлениями.</li>
-        </ul>
-      </description>
-    </release>
-    <release version="0.0.5" date="2026-12-15">
-      <description>
-        <p>Find, right-click menu, confirm before closing, new window, rename and move tabs, and drag a file to type its path.</p>
-        <p xml:lang="es">Búsqueda, menú de clic derecho, confirmación al cerrar, nueva ventana, renombrar y mover pestañas, y arrastrar un archivo para escribir su ruta.</p>
-        <p xml:lang="fr">Recherche, menu contextuel, confirmation avant fermeture, nouvelle fenêtre, renommer et déplacer les onglets, et glisser un fichier pour écrire son chemin.</p>
-        <p xml:lang="de">Suche, Kontextmenü, Rückfrage vor dem Schließen, neues Fenster, Tabs umbenennen und verschieben, und Dateien ziehen, um den Pfad einzufügen.</p>
-        <p xml:lang="pt">Pesquisa, menu de clique direito, confirmação ao fechar, nova janela, renomear e mover separadores, e arrastar um ficheiro para escrever o caminho.</p>
-        <p xml:lang="it">Ricerca, menu contestuale, conferma alla chiusura, nuova finestra, rinomina e sposta schede, e trascina un file per scriverne il percorso.</p>
-        <p xml:lang="ro">Căutare, meniu contextual, confirmare la închidere, fereastră nouă, redenumirea și mutarea filelor și glisarea unui fișier pentru a scrie calea.</p>
-        <p xml:lang="ru">Поиск, контекстное меню, подтверждение закрытия, новое окно, переименование и перемещение вкладок, перетаскивание файла для вставки пути.</p>
-        <ul>
-          <li>Added: find in the output, a right-click menu, new window, rename and move tabs.</li>
-          <li xml:lang="es">Añadido: búsqueda en la salida, menú de clic derecho, nueva ventana, renombrar y mover pestañas.</li>
-          <li xml:lang="fr">Ajouté : recherche dans la sortie, menu contextuel, nouvelle fenêtre, renommer et déplacer les onglets.</li>
-          <li xml:lang="de">Hinzugefügt: Suche in der Ausgabe, Kontextmenü, neues Fenster, Tabs umbenennen und verschieben.</li>
-          <li xml:lang="pt">Adicionado: pesquisa na saída, menu de clique direito, nova janela, renomear e mover separadores.</li>
-          <li xml:lang="it">Aggiunto: ricerca nell'output, menu contestuale, nuova finestra, rinomina e sposta schede.</li>
-          <li xml:lang="ro">Adăugat: căutare în ieșire, meniu contextual, fereastră nouă, redenumirea și mutarea filelor.</li>
-          <li xml:lang="ru">Добавлено: поиск по выводу, контекстное меню, новое окно, переименование и перемещение вкладок.</li>
+          <li>Crisp images with the kitty graphics protocol, as in Ghostty.</li>
+          <li xml:lang="es">Imágenes nítidas con el protocolo gráfico de kitty, como en Ghostty.</li>
+          <li xml:lang="fr">Images nettes via le protocole graphique de kitty, comme dans Ghostty.</li>
+          <li xml:lang="de">Gestochen scharfe Bilder über das Grafikprotokoll von kitty, wie in Ghostty.</li>
+          <li xml:lang="pt">Imagens nítidas com o protocolo gráfico do kitty, como no Ghostty.</li>
+          <li xml:lang="it">Immagini nitide con il protocollo grafico di kitty, come in Ghostty.</li>
+          <li xml:lang="ro">Imagini clare prin protocolul grafic kitty, ca în Ghostty.</li>
+          <li xml:lang="ru">Чёткие изображения по графическому протоколу kitty, как в Ghostty.</li>
 
-          <li>Added: asks before closing when a program is still running.</li>
-          <li xml:lang="es">Añadido: pregunta antes de cerrar si hay un programa en marcha.</li>
-          <li xml:lang="fr">Ajouté : demande confirmation avant de fermer si un programme est en cours.</li>
-          <li xml:lang="de">Hinzugefügt: Rückfrage vor dem Schließen, wenn noch ein Programm läuft.</li>
-          <li xml:lang="pt">Adicionado: pergunta antes de fechar se houver um programa em execução.</li>
-          <li xml:lang="it">Aggiunto: chiede conferma prima di chiudere se un programma è in esecuzione.</li>
-          <li xml:lang="ro">Adăugat: cere confirmare înainte de închidere dacă rulează un program.</li>
-          <li xml:lang="ru">Добавлено: запрос перед закрытием, если программа ещё работает.</li>
+          <li>Color schemes, shortcuts editor, persistent configuration and 8 languages.</li>
+          <li xml:lang="es">Esquemas de color, editor de atajos, configuración persistente y 8 idiomas.</li>
+          <li xml:lang="fr">Palettes de couleurs, éditeur de raccourcis, configuration persistante et 8 langues.</li>
+          <li xml:lang="de">Farbschemata, Tastenkürzel-Editor, dauerhafte Konfiguration und 8 Sprachen.</li>
+          <li xml:lang="pt">Esquemas de cores, editor de atalhos, configuração persistente e 8 idiomas.</li>
+          <li xml:lang="it">Schemi di colori, editor di scorciatoie, configurazione persistente e 8 lingue.</li>
+          <li xml:lang="ro">Scheme de culori, editor de scurtături, configurare persistentă și 8 limbi.</li>
+          <li xml:lang="ru">Цветовые схемы, редактор горячих клавиш, постоянная конфигурация и 8 языков.</li>
 
-          <li>Fixed: dragging a file onto the window types its path.</li>
-          <li xml:lang="es">Corregido: al arrastrar un archivo a la ventana se escribe su ruta.</li>
-          <li xml:lang="fr">Corrigé : glisser un fichier sur la fenêtre écrit son chemin.</li>
-          <li xml:lang="de">Behoben: Eine auf das Fenster gezogene Datei fügt ihren Pfad ein.</li>
-          <li xml:lang="pt">Corrigido: ao arrastar um ficheiro para a janela, o seu caminho é escrito.</li>
-          <li xml:lang="it">Corretto: trascinando un file sulla finestra se ne scrive il percorso.</li>
-          <li xml:lang="ro">Remediat: la glisarea unui fișier pe fereastră se scrie calea lui.</li>
-          <li xml:lang="ru">Исправлено: при перетаскивании файла в окно вставляется его путь.</li>
+          <li>Find in the output, right-click menu and drag files to type their path.</li>
+          <li xml:lang="es">Búsqueda en la salida, menú de clic derecho y arrastrar archivos para escribir su ruta.</li>
+          <li xml:lang="fr">Recherche dans la sortie, menu contextuel et glisser des fichiers pour écrire leur chemin.</li>
+          <li xml:lang="de">Suche in der Ausgabe, Kontextmenü und Dateien ziehen, um den Pfad einzufügen.</li>
+          <li xml:lang="pt">Pesquisa na saída, menu de clique direito e arrastar ficheiros para escrever o caminho.</li>
+          <li xml:lang="it">Ricerca nell'output, menu contestuale e trascinamento di file per scriverne il percorso.</li>
+          <li xml:lang="ro">Căutare în ieșire, meniu contextual și glisarea fișierelor pentru a scrie calea.</li>
+          <li xml:lang="ru">Поиск по выводу, контекстное меню и перетаскивание файлов для вставки пути.</li>
 
-          <li>Fixed: after closing a tab, the previous one keeps the keyboard.</li>
-          <li xml:lang="es">Corregido: al cerrar una pestaña, la anterior conserva el teclado.</li>
-          <li xml:lang="fr">Corrigé : après la fermeture d'un onglet, le précédent garde le clavier.</li>
-          <li xml:lang="de">Behoben: Nach dem Schließen eines Tabs behält der vorherige die Tastatur.</li>
-          <li xml:lang="pt">Corrigido: ao fechar um separador, o anterior mantém o teclado.</li>
-          <li xml:lang="it">Corretto: dopo aver chiuso una scheda, la precedente mantiene la tastiera.</li>
-          <li xml:lang="ro">Remediat: după închiderea unei file, cea anterioară păstrează tastatura.</li>
-          <li xml:lang="ru">Исправлено: после закрытия вкладки предыдущая сохраняет ввод с клавиатуры.</li>
-        </ul>
-      </description>
-    </release>
-    <release version="0.0.4" date="2026-12-15">
-      <description>
-        <p>A message confirms when text is copied, and select all now stops at the last line with text.</p>
-        <p xml:lang="es">Un aviso confirma cuando se copia texto, y seleccionar todo llega solo hasta la última línea con texto.</p>
-        <p xml:lang="fr">Un message confirme la copie du texte, et tout sélectionner s'arrête à la dernière ligne contenant du texte.</p>
-        <p xml:lang="de">Eine Meldung bestätigt das Kopieren von Text, und Alles auswählen endet bei der letzten Zeile mit Text.</p>
-        <p xml:lang="pt">Um aviso confirma quando o texto é copiado, e selecionar tudo termina na última linha com texto.</p>
-        <p xml:lang="it">Un avviso conferma la copia del testo e seleziona tutto si ferma all'ultima riga con testo.</p>
-        <p xml:lang="ro">Un mesaj confirmă copierea textului, iar selectarea totală se oprește la ultima linie cu text.</p>
-        <p xml:lang="ru">Сообщение подтверждает копирование текста, а «Выделить всё» заканчивается на последней строке с текстом.</p>
-        <ul>
-          <li>Added: a "Copied to clipboard" message when text is copied, as in Ghostty.</li>
-          <li xml:lang="es">Añadido: aviso «Copiado al portapapeles» al copiar texto, como en Ghostty.</li>
-          <li xml:lang="fr">Ajouté : message « Copié dans le presse-papiers » lors de la copie, comme dans Ghostty.</li>
-          <li xml:lang="de">Hinzugefügt: Meldung „In die Zwischenablage kopiert“ beim Kopieren, wie in Ghostty.</li>
-          <li xml:lang="pt">Adicionado: aviso «Copiado para a área de transferência» ao copiar texto, como no Ghostty.</li>
-          <li xml:lang="it">Aggiunto: avviso «Copiato negli appunti» quando si copia, come in Ghostty.</li>
-          <li xml:lang="ro">Adăugat: mesaj „Copiat în clipboard” la copiere, ca în Ghostty.</li>
-          <li xml:lang="ru">Добавлено: сообщение «Скопировано в буфер обмена» при копировании, как в Ghostty.</li>
+          <li>Open in a folder, run commands with -e and use it as the system terminal.</li>
+          <li xml:lang="es">Abrir en una carpeta, ejecutar comandos con -e y usarla como terminal del sistema.</li>
+          <li xml:lang="fr">Ouverture dans un dossier, commandes avec -e et utilisation comme terminal du système.</li>
+          <li xml:lang="de">In einem Ordner öffnen, Befehle mit -e ausführen und als Systemterminal verwenden.</li>
+          <li xml:lang="pt">Abrir numa pasta, executar comandos com -e e usar como terminal do sistema.</li>
+          <li xml:lang="it">Apertura in una cartella, comandi con -e e uso come terminale di sistema.</li>
+          <li xml:lang="ro">Deschidere într-un dosar, comenzi cu -e și utilizare ca terminal al sistemului.</li>
+          <li xml:lang="ru">Открытие в папке, команды с -e и использование как системного терминала.</li>
 
-          <li>Fixed: Ctrl+Shift+A no longer selects the empty rows below the prompt.</li>
-          <li xml:lang="es">Corregido: Ctrl+Shift+A ya no selecciona las filas vacías bajo el prompt.</li>
-          <li xml:lang="fr">Corrigé : Ctrl+Maj+A ne sélectionne plus les lignes vides sous l'invite.</li>
-          <li xml:lang="de">Behoben: Strg+Umschalt+A wählt die leeren Zeilen unter der Eingabe nicht mehr aus.</li>
-          <li xml:lang="pt">Corrigido: Ctrl+Shift+A já não seleciona as linhas vazias abaixo do prompt.</li>
-          <li xml:lang="it">Corretto: Ctrl+Maiusc+A non seleziona più le righe vuote sotto il prompt.</li>
-          <li xml:lang="ro">Remediat: Ctrl+Shift+A nu mai selectează rândurile goale de sub prompt.</li>
-          <li xml:lang="ru">Исправлено: Ctrl+Shift+A больше не выделяет пустые строки под приглашением.</li>
-        </ul>
-      </description>
-    </release>
-    <release version="0.0.3" date="2026-12-14">
-      <description>
-        <p>Usable as the default terminal: it runs commands with -e, registers as the system terminal, and the shell setting is simpler.</p>
-        <p xml:lang="es">Utilizable como terminal predeterminada: ejecuta comandos con -e, se registra como terminal del sistema y el ajuste del shell es más sencillo.</p>
-        <p xml:lang="fr">Utilisable comme terminal par défaut : exécute des commandes avec -e, s'enregistre comme terminal du système et le réglage du shell est plus simple.</p>
-        <p xml:lang="de">Als Standardterminal nutzbar: führt Befehle mit -e aus, registriert sich als Systemterminal, und die Shell-Einstellung ist einfacher.</p>
-        <p xml:lang="pt">Utilizável como terminal predefinido: executa comandos com -e, regista-se como terminal do sistema e a definição da shell é mais simples.</p>
-        <p xml:lang="it">Utilizzabile come terminale predefinito: esegue comandi con -e, si registra come terminale di sistema e l'impostazione della shell è più semplice.</p>
-        <p xml:lang="ro">Utilizabil ca terminal implicit: rulează comenzi cu -e, se înregistrează ca terminal al sistemului, iar setarea shell-ului este mai simplă.</p>
-        <p xml:lang="ru">Можно сделать терминалом по умолчанию: запускает команды с -e, регистрируется как системный терминал, настройка оболочки стала проще.</p>
-        <ul>
-          <li>Added: run a command with -e, as "Run in terminal" expects.</li>
-          <li xml:lang="es">Añadido: ejecutar un comando con -e, como espera "Ejecutar en terminal".</li>
-          <li xml:lang="fr">Ajouté : exécuter une commande avec -e, comme l'attend « Exécuter dans un terminal ».</li>
-          <li xml:lang="de">Hinzugefügt: Befehl mit -e ausführen, wie es „Im Terminal ausführen“ erwartet.</li>
-          <li xml:lang="pt">Adicionado: executar um comando com -e, como espera "Executar no terminal".</li>
-          <li xml:lang="it">Aggiunto: eseguire un comando con -e, come si aspetta «Esegui nel terminale».</li>
-          <li xml:lang="ro">Adăugat: rularea unei comenzi cu -e, așa cum se așteaptă „Rulează în terminal”.</li>
-          <li xml:lang="ru">Добавлено: запуск команды с -e, как ожидает «Запустить в терминале».</li>
-
-          <li>Added: registered as the system terminal emulator (x-terminal-emulator).</li>
-          <li xml:lang="es">Añadido: registrada como emulador de terminal del sistema (x-terminal-emulator).</li>
-          <li xml:lang="fr">Ajouté : enregistré comme émulateur de terminal du système (x-terminal-emulator).</li>
-          <li xml:lang="de">Hinzugefügt: als Terminalemulator des Systems registriert (x-terminal-emulator).</li>
-          <li xml:lang="pt">Adicionado: registado como emulador de terminal do sistema (x-terminal-emulator).</li>
-          <li xml:lang="it">Aggiunto: registrato come emulatore di terminale di sistema (x-terminal-emulator).</li>
-          <li xml:lang="ro">Adăugat: înregistrat ca emulator de terminal al sistemului (x-terminal-emulator).</li>
-          <li xml:lang="ru">Добавлено: регистрация как системного эмулятора терминала (x-terminal-emulator).</li>
-
-          <li>Changed: the shell setting takes plain names such as bash or zsh, not paths.</li>
-          <li xml:lang="es">Cambiado: el ajuste del shell admite nombres simples como bash o zsh, no rutas.</li>
-          <li xml:lang="fr">Modifié : le réglage du shell accepte des noms simples comme bash ou zsh, pas des chemins.</li>
-          <li xml:lang="de">Geändert: Die Shell-Einstellung nimmt einfache Namen wie bash oder zsh, keine Pfade.</li>
-          <li xml:lang="pt">Alterado: a definição da shell aceita nomes simples como bash ou zsh, não caminhos.</li>
-          <li xml:lang="it">Modificato: l'impostazione della shell accetta nomi semplici come bash o zsh, non percorsi.</li>
-          <li xml:lang="ro">Modificat: setarea shell-ului acceptă nume simple precum bash sau zsh, nu căi.</li>
-          <li xml:lang="ru">Изменено: в настройке оболочки достаточно имени, например bash или zsh, а не пути.</li>
-        </ul>
-      </description>
-    </release>
-    <release version="0.0.2" date="2026-12-14">
-      <description>
-        <p>Fixes from the first tests: full screen, select all, several windows, open in a folder and a larger default font.</p>
-        <p xml:lang="es">Correcciones de las primeras pruebas: pantalla completa, seleccionar todo, varias ventanas, abrir en una carpeta y una fuente mayor por defecto.</p>
-        <p xml:lang="fr">Corrections des premiers tests : plein écran, tout sélectionner, plusieurs fenêtres, ouverture dans un dossier et police plus grande par défaut.</p>
-        <p xml:lang="de">Korrekturen aus den ersten Tests: Vollbild, alles auswählen, mehrere Fenster, Öffnen in einem Ordner und größere Standardschrift.</p>
-        <p xml:lang="pt">Correções dos primeiros testes: ecrã inteiro, selecionar tudo, várias janelas, abrir numa pasta e fonte maior por defeito.</p>
-        <p xml:lang="it">Correzioni dai primi test: schermo intero, seleziona tutto, più finestre, apertura in una cartella e carattere predefinito più grande.</p>
-        <p xml:lang="ro">Corecturi din primele teste: ecran complet, selectare totală, mai multe ferestre, deschidere într-un dosar și font implicit mai mare.</p>
-        <p xml:lang="ru">Исправления по первым тестам: полный экран, выделить всё, несколько окон, открытие в папке и более крупный шрифт по умолчанию.</p>
-        <ul>
-          <li>Added: F11 for full screen, Ctrl+Shift+A to select all, and opening in a given folder.</li>
-          <li xml:lang="es">Añadido: F11 para pantalla completa, Ctrl+Shift+A para seleccionar todo y apertura en una carpeta indicada.</li>
-          <li xml:lang="fr">Ajouté : F11 pour le plein écran, Ctrl+Maj+A pour tout sélectionner et ouverture dans un dossier donné.</li>
-          <li xml:lang="de">Hinzugefügt: F11 für Vollbild, Strg+Umschalt+A zum Auswählen und Öffnen in einem angegebenen Ordner.</li>
-          <li xml:lang="pt">Adicionado: F11 para ecrã inteiro, Ctrl+Shift+A para selecionar tudo e abertura numa pasta indicada.</li>
-          <li xml:lang="it">Aggiunto: F11 per lo schermo intero, Ctrl+Maiusc+A per selezionare tutto e apertura in una cartella indicata.</li>
-          <li xml:lang="ro">Adăugat: F11 pentru ecran complet, Ctrl+Shift+A pentru selectare totală și deschidere într-un dosar indicat.</li>
-          <li xml:lang="ru">Добавлено: F11 для полного экрана, Ctrl+Shift+A для выделения всего и открытие в указанной папке.</li>
-
-          <li>Changed: the font size is in points, like other terminals, and each launch opens its own window.</li>
-          <li xml:lang="es">Cambiado: el tamaño de fuente va en puntos, como otras terminales, y cada lanzamiento abre su propia ventana.</li>
-          <li xml:lang="fr">Modifié : la taille de police est en points, comme les autres terminaux, et chaque lancement ouvre sa propre fenêtre.</li>
-          <li xml:lang="de">Geändert: Die Schriftgröße ist in Punkt wie bei anderen Terminals, und jeder Start öffnet ein eigenes Fenster.</li>
-          <li xml:lang="pt">Alterado: o tamanho da fonte é em pontos, como noutros terminais, e cada arranque abre a sua própria janela.</li>
-          <li xml:lang="it">Modificato: la dimensione del carattere è in punti, come negli altri terminali, e ogni avvio apre una finestra propria.</li>
-          <li xml:lang="ro">Modificat: dimensiunea fontului este în puncte, ca în alte terminale, iar fiecare pornire deschide propria fereastră.</li>
-          <li xml:lang="ru">Изменено: размер шрифта в пунктах, как в других терминалах, и каждый запуск открывает своё окно.</li>
-
-          <li>Fixed: the keyboard returns to the shell when the window regains focus.</li>
-          <li xml:lang="es">Corregido: el teclado vuelve al shell cuando la ventana recupera el foco.</li>
-          <li xml:lang="fr">Corrigé : le clavier revient au shell quand la fenêtre retrouve le focus.</li>
-          <li xml:lang="de">Behoben: Die Tastatur kehrt zur Shell zurück, wenn das Fenster den Fokus zurückerhält.</li>
-          <li xml:lang="pt">Corrigido: o teclado volta ao shell quando a janela recupera o foco.</li>
-          <li xml:lang="it">Corretto: la tastiera torna alla shell quando la finestra riprende il focus.</li>
-          <li xml:lang="ro">Remediat: tastatura revine la shell când fereastra recapătă focusul.</li>
-          <li xml:lang="ru">Исправлено: клавиатура возвращается в оболочку, когда окно снова получает фокус.</li>
-        </ul>
-      </description>
-    </release>
-    <release version="0.0.1" date="2026-12-13">
-      <description>
-        <p>First release of the Tauri version: tabs with an overview, split panes and images in the kitty graphics protocol, in the style of the other 3.0 applications.</p>
-        <p xml:lang="es">Primera versión de la edición Tauri: pestañas con vista general, paneles divididos e imágenes con el protocolo gráfico de kitty, con el estilo de las demás aplicaciones 3.0.</p>
-        <p xml:lang="fr">Première version de l'édition Tauri : onglets avec vue d'ensemble, panneaux divisés et images via le protocole graphique de kitty, dans le style des autres applications 3.0.</p>
-        <p xml:lang="de">Erste Version der Tauri-Ausgabe: Tabs mit Übersicht, geteilte Bereiche und Bilder über das Grafikprotokoll von kitty, im Stil der übrigen 3.0-Anwendungen.</p>
-        <p xml:lang="pt">Primeira versão da edição Tauri: separadores com visão geral, painéis divididos e imagens com o protocolo gráfico do kitty, ao estilo das restantes aplicações 3.0.</p>
-        <p xml:lang="it">Prima versione dell'edizione Tauri: schede con panoramica, pannelli divisi e immagini con il protocollo grafico di kitty, nello stile delle altre applicazioni 3.0.</p>
-        <p xml:lang="ro">Prima versiune a ediției Tauri: file cu prezentare generală, panouri împărțite și imagini prin protocolul grafic kitty, în stilul celorlalte aplicații 3.0.</p>
-        <p xml:lang="ru">Первая версия на Tauri: вкладки с обзором, разделённые панели и изображения по графическому протоколу kitty, в стиле остальных приложений 3.0.</p>
-        <ul>
-          <li>Added: tabs with a live overview, and split panes with draggable dividers.</li>
-          <li xml:lang="es">Añadido: pestañas con vista general en directo y paneles divididos con separadores arrastrables.</li>
-          <li xml:lang="fr">Ajouté : onglets avec vue d'ensemble en direct et panneaux divisés à séparateurs déplaçables.</li>
-          <li xml:lang="de">Hinzugefügt: Tabs mit Live-Übersicht und geteilte Bereiche mit verschiebbaren Trennern.</li>
-          <li xml:lang="pt">Adicionado: separadores com visão geral em direto e painéis divididos com divisórias arrastáveis.</li>
-          <li xml:lang="it">Aggiunto: schede con panoramica in tempo reale e pannelli divisi con divisori trascinabili.</li>
-          <li xml:lang="ro">Adăugat: file cu prezentare generală în timp real și panouri împărțite cu separatoare glisabile.</li>
-          <li xml:lang="ru">Добавлено: вкладки с обзором в реальном времени и разделённые панели с перетаскиваемыми разделителями.</li>
-
-          <li>Added: images in full quality with the kitty graphics protocol, as in Ghostty, and fastfetch shows its logo.</li>
-          <li xml:lang="es">Añadido: imágenes en plena calidad con el protocolo gráfico de kitty, como en Ghostty, y fastfetch muestra su logo.</li>
-          <li xml:lang="fr">Ajouté : images en pleine qualité via le protocole graphique de kitty, comme dans Ghostty, et fastfetch affiche son logo.</li>
-          <li xml:lang="de">Hinzugefügt: Bilder in voller Qualität über das Grafikprotokoll von kitty, wie in Ghostty, und fastfetch zeigt sein Logo.</li>
-          <li xml:lang="pt">Adicionado: imagens em plena qualidade com o protocolo gráfico do kitty, como no Ghostty, e o fastfetch mostra o seu logótipo.</li>
-          <li xml:lang="it">Aggiunto: immagini a piena qualità con il protocollo grafico di kitty, come in Ghostty, e fastfetch mostra il suo logo.</li>
-          <li xml:lang="ro">Adăugat: imagini la calitate maximă prin protocolul grafic kitty, ca în Ghostty, iar fastfetch își afișează sigla.</li>
-          <li xml:lang="ru">Добавлено: изображения в полном качестве по графическому протоколу kitty, как в Ghostty, и fastfetch показывает свой логотип.</li>
-
-          <li>Added: automatic rendering with the GPU or a 2D canvas, and settings for theme, font, opacity, cursor and shell.</li>
-          <li xml:lang="es">Añadido: dibujo automático con la GPU o con un lienzo 2D, y ajustes de tema, fuente, opacidad, cursor y shell.</li>
-          <li xml:lang="fr">Ajouté : rendu automatique par le GPU ou un canevas 2D, et réglages du thème, de la police, de l'opacité, du curseur et du shell.</li>
-          <li xml:lang="de">Hinzugefügt: automatische Darstellung mit der GPU oder einer 2D-Zeichenfläche sowie Einstellungen für Thema, Schrift, Deckkraft, Cursor und Shell.</li>
-          <li xml:lang="pt">Adicionado: desenho automático com a GPU ou uma tela 2D, e definições de tema, tipo de letra, opacidade, cursor e shell.</li>
-          <li xml:lang="it">Aggiunto: disegno automatico con la GPU o con un canvas 2D e impostazioni di tema, carattere, opacità, cursore e shell.</li>
-          <li xml:lang="ro">Adăugat: randare automată cu GPU-ul sau cu un canvas 2D și setări pentru temă, font, opacitate, cursor și shell.</li>
-          <li xml:lang="ru">Добавлено: автоматическая отрисовка на GPU или 2D-холсте и настройки темы, шрифта, прозрачности, курсора и оболочки.</li>
+          <li>Asks before closing when a program is still running.</li>
+          <li xml:lang="es">Pregunta antes de cerrar si hay un programa en marcha.</li>
+          <li xml:lang="fr">Demande confirmation avant de fermer si un programme est en cours.</li>
+          <li xml:lang="de">Fragt vor dem Schließen nach, wenn noch ein Programm läuft.</li>
+          <li xml:lang="pt">Pergunta antes de fechar se houver um programa em execução.</li>
+          <li xml:lang="it">Chiede conferma prima di chiudere se un programma è in esecuzione.</li>
+          <li xml:lang="ro">Cere confirmare înainte de închidere dacă rulează un program.</li>
+          <li xml:lang="ru">Запрос перед закрытием, если программа ещё работает.</li>
         </ul>
       </description>
     </release>
