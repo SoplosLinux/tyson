@@ -254,6 +254,52 @@
   </developer>
 
   <releases>
+    <release version="3.0.1-2" date="2026-12-19">
+      <description>
+        <p>Welcome recognizes Sway, and Customization offers Sway Ricing there.</p>
+        <p xml:lang="es">Welcome reconoce Sway, y Personalización le ofrece Sway Ricing.</p>
+        <p xml:lang="fr">Welcome reconnaît Sway, et Personnalisation y propose Sway Ricing.</p>
+        <p xml:lang="pt">O Welcome reconhece o Sway, e a Personalização oferece-lhe o Sway Ricing.</p>
+        <p xml:lang="de">Welcome erkennt Sway, und Anpassung bietet dort Sway Ricing an.</p>
+        <p xml:lang="it">Welcome riconosce Sway e Personalizzazione gli offre Sway Ricing.</p>
+        <p xml:lang="ru">Welcome теперь распознаёт Sway, а раздел «Персонализация» предлагает там Sway Ricing.</p>
+        <p xml:lang="ro">Welcome recunoaște Sway, iar Personalizare oferă acolo Sway Ricing.</p>
+        <ul>
+          <li>Fixed: Welcome did not recognize Sway, and the footer of the window showed no desktop. It now shows Sway.</li>
+          <li>Added: in Customization, Sway Ricing, the customizer of Sway, is offered in Sway, as Theme Manager, Look Manager and Layout Switcher are in Xfce, Plasma and GNOME. It is not offered in any other desktop, because it needs Sway.</li>
+          <li>Added: Software has its own page for Sway: the programs of Xfce, without the button that integrates Snap in the Whisker Menu, which only exists in Xfce.</li>
+          <li>Changed: Customization and Software read the desktop from the same detection as the footer of the window.</li>
+          <li xml:lang="es">Corregido: Welcome no reconocía Sway y el pie de la ventana no mostraba ningún escritorio. Ahora muestra Sway.</li>
+          <li xml:lang="es">Añadido: en Personalización, Sway Ricing, el personalizador de Sway, se ofrece en Sway, como Theme Manager, Look Manager y Layout Switcher en Xfce, Plasma y GNOME. No se ofrece en ningún otro escritorio, porque necesita Sway.</li>
+          <li xml:lang="es">Añadido: Software tiene una página propia para Sway: los programas de Xfce, sin el botón que integra Snap en el menú Whisker, que solo existe en Xfce.</li>
+          <li xml:lang="es">Cambiado: Personalización y Software leen el escritorio de la misma detección que el pie de la ventana.</li>
+          <li xml:lang="fr">Corrigé : Welcome ne reconnaissait pas Sway et le pied de la fenêtre n'affichait aucun bureau. Il affiche désormais Sway.</li>
+          <li xml:lang="fr">Ajouté : dans Personnalisation, Sway Ricing, le personnalisateur de Sway, est proposé dans Sway, comme Theme Manager, Look Manager et Layout Switcher le sont dans Xfce, Plasma et GNOME. Il n'est proposé dans aucun autre bureau, car il a besoin de Sway.</li>
+          <li xml:lang="fr">Ajouté : Logiciels a une page propre à Sway : les programmes de Xfce, sans le bouton qui intègre Snap au menu Whisker, qui n'existe que dans Xfce.</li>
+          <li xml:lang="fr">Modifié : Personnalisation et Logiciels lisent le bureau avec la même détection que le pied de la fenêtre.</li>
+          <li xml:lang="pt">Corrigido: o Welcome não reconhecia o Sway e o rodapé da janela não mostrava nenhum ambiente de trabalho. Agora mostra Sway.</li>
+          <li xml:lang="pt">Adicionado: na Personalização, o Sway Ricing, o personalizador do Sway, é oferecido no Sway, como o Theme Manager, o Look Manager e o Layout Switcher no Xfce, Plasma e GNOME. Não é oferecido em nenhum outro ambiente de trabalho, porque precisa do Sway.</li>
+          <li xml:lang="pt">Adicionado: o Software tem uma página própria para o Sway: os programas do Xfce, sem o botão que integra o Snap no menu Whisker, que só existe no Xfce.</li>
+          <li xml:lang="pt">Alterado: a Personalização e o Software leem o ambiente de trabalho da mesma deteção que o rodapé da janela.</li>
+          <li xml:lang="de">Behoben: Welcome erkannte Sway nicht, und die Fußzeile des Fensters zeigte keinen Desktop an. Jetzt zeigt sie Sway.</li>
+          <li xml:lang="de">Hinzugefügt: Unter Anpassung wird in Sway Sway Ricing, der Anpasser von Sway, angeboten, so wie Theme Manager, Look Manager und Layout Switcher in Xfce, Plasma und GNOME. In keinem anderen Desktop wird es angeboten, weil es Sway benötigt.</li>
+          <li xml:lang="de">Hinzugefügt: Software hat für Sway eine eigene Seite: die Programme von Xfce, ohne die Schaltfläche, die Snap ins Whisker-Menü einbindet, das es nur in Xfce gibt.</li>
+          <li xml:lang="de">Geändert: Anpassung und Software lesen den Desktop aus derselben Erkennung wie die Fußzeile des Fensters.</li>
+          <li xml:lang="it">Risolto: Welcome non riconosceva Sway e il piè di pagina della finestra non mostrava alcun desktop. Ora mostra Sway.</li>
+          <li xml:lang="it">Aggiunto: in Personalizzazione, Sway Ricing, il personalizzatore di Sway, viene offerto in Sway, come Theme Manager, Look Manager e Layout Switcher in Xfce, Plasma e GNOME. Non viene offerto in nessun altro desktop, perché richiede Sway.</li>
+          <li xml:lang="it">Aggiunto: Software ha una pagina propria per Sway: i programmi di Xfce, senza il pulsante che integra Snap nel menu Whisker, che esiste solo in Xfce.</li>
+          <li xml:lang="it">Modificato: Personalizzazione e Software leggono il desktop dallo stesso rilevamento del piè di pagina della finestra.</li>
+          <li xml:lang="ru">Исправлено: Welcome не распознавал Sway, и в нижней строке окна не отображался рабочий стол. Теперь там показывается Sway.</li>
+          <li xml:lang="ru">Добавлено: в разделе «Персонализация» в Sway предлагается Sway Ricing, настройщик Sway, как Theme Manager, Look Manager и Layout Switcher в Xfce, Plasma и GNOME. В других рабочих столах он не предлагается, потому что ему нужен Sway.</li>
+          <li xml:lang="ru">Добавлено: у раздела «Программы» есть отдельная страница для Sway: программы Xfce, но без кнопки, которая встраивает Snap в меню Whisker, существующее только в Xfce.</li>
+          <li xml:lang="ru">Изменено: разделы «Персонализация» и «Программы» определяют рабочий стол тем же способом, что и нижняя строка окна.</li>
+          <li xml:lang="ro">Corectat: Welcome nu recunoștea Sway, iar subsolul ferestrei nu afișa niciun desktop. Acum afișează Sway.</li>
+          <li xml:lang="ro">Adăugat: în Personalizare, Sway Ricing, personalizatorul pentru Sway, este oferit în Sway, așa cum Theme Manager, Look Manager și Layout Switcher sunt oferite în Xfce, Plasma și GNOME. Nu este oferit în niciun alt desktop, pentru că are nevoie de Sway.</li>
+          <li xml:lang="ro">Adăugat: Software are o pagină proprie pentru Sway: programele din Xfce, fără butonul care integrează Snap în meniul Whisker, care există doar în Xfce.</li>
+          <li xml:lang="ro">Modificat: Personalizare și Software citesc desktopul din aceeași detectare ca subsolul ferestrei.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.1-1" date="2026-12-18">
       <description>
         <p>Sway gets its own Customization tab, and only the boot loader editor of the system is shown.</p>
