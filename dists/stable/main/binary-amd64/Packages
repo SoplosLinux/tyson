@@ -822,19 +822,19 @@ Description: Advanced APT repository manager for Soplos Linux
  Manage, optimize and configure APT software repositories for Soplos Linux: enable/disable repos, modernize legacy .list files to DEB822 .sources, find the fastest mirrors, and manage GPG signing keys.
 
 Package: soplos-store
-Version: 3.0.0-2
+Version: 3.0.0-3
 Architecture: amd64
-Installed-Size: 10253
+Installed-Size: 10261
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, fwupd, appstream, packagekit, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-store/soplos-store_3.0.0-2_amd64.deb
-Size: 5562270
-SHA256: 77ef4d97a27c28c5fb65c5b61f1596e2ff70fcac3845db22811c3ac19e48aab0
-SHA1: 9f7095d3788b817066005e57af485ea169f6864d
-MD5sum: de6177ce2d4fad7064b01dcd920b75cf
+Filename: pool/main/s/soplos-store/soplos-store_3.0.0-3_amd64.deb
+Size: 5564326
+SHA256: 853b7d6dd9642061571394b3854d6811741a3691e70fdd23cbbc8c445c8a541c
+SHA1: 5cc3cea05178c25c4c300eb0b3a5600a2d304692
+MD5sum: 600d01ee6b45f92724146db4bb4ac9c5
 Description: Software store for Soplos Linux
  Find, install, update and remove applications from APT, Flatpak, Snap and AppImages in one place.
 

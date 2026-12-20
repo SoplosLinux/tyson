@@ -326,6 +326,46 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-3" date="2026-12-20">
+      <description>
+        <p>This release fixes the update icon and notifications that stayed after upgrading. Log out and in after installing it so the new notifier replaces the running one.</p>
+        <p xml:lang="es">Esta versión corrige el icono y las notificaciones de actualizaciones que seguían apareciendo después de actualizar. Cierra la sesión y vuelve a entrar tras instalarla para que el nuevo notificador sustituya al que está en marcha.</p>
+        <p xml:lang="fr">Cette version corrige l’icône et les notifications de mises à jour qui restaient après une mise à jour. Fermez puis rouvrez la session après l’installation pour que le nouveau notificateur remplace celui en cours d’exécution.</p>
+        <p xml:lang="de">Diese Version behebt das Aktualisierungssymbol und die Benachrichtigungen, die nach einer Aktualisierung bestehen blieben. Melden Sie sich nach der Installation ab und wieder an, damit der neue Benachrichtiger den laufenden ersetzt.</p>
+        <p xml:lang="pt">Esta versão corrige o ícone e as notificações de atualizações que permaneciam depois de atualizar. Termine a sessão e volte a entrar após a instalação para que o novo notificador substitua o que está em execução.</p>
+        <p xml:lang="it">Questa versione corregge l’icona e le notifiche degli aggiornamenti che rimanevano dopo aver aggiornato. Dopo l’installazione esci dalla sessione e rientra, così il nuovo notificatore sostituisce quello in esecuzione.</p>
+        <p xml:lang="ro">Această versiune corectează pictograma și notificările de actualizare care rămâneau după actualizare. Deconectați-vă și conectați-vă din nou după instalare, pentru ca noul notificator să îl înlocuiască pe cel care rulează.</p>
+        <p xml:lang="ru">Эта версия исправляет значок и уведомления об обновлениях, которые оставались после обновления. После установки выйдите из сеанса и войдите снова, чтобы новый уведомитель заменил запущенный.</p>
+        <ul>
+          <li>Fixed: the tray icon and the notifications no longer stay after the updates were installed from a terminal or another program.</li>
+          <li xml:lang="es">Corregido: el icono de la bandeja y las notificaciones ya no se quedan después de instalar las actualizaciones desde una terminal u otro programa.</li>
+          <li xml:lang="fr">Corrigé : l’icône de la zone de notification et les notifications ne restent plus après l’installation des mises à jour depuis un terminal ou un autre programme.</li>
+          <li xml:lang="de">Behoben: Das Symbol im Systemabschnitt und die Benachrichtigungen bleiben nicht mehr bestehen, nachdem die Aktualisierungen über ein Terminal oder ein anderes Programm installiert wurden.</li>
+          <li xml:lang="pt">Corrigido: o ícone da área de notificação e as notificações já não permanecem depois de instalar as atualizações a partir de um terminal ou de outro programa.</li>
+          <li xml:lang="it">Risolto: l’icona nell’area di notifica e le notifiche non rimangono più dopo aver installato gli aggiornamenti da un terminale o da un altro programma.</li>
+          <li xml:lang="ro">Corectat: pictograma din zona de notificare și notificările nu mai rămân după instalarea actualizărilor dintr-un terminal sau din alt program.</li>
+          <li xml:lang="ru">Исправлено: значок в трее и уведомления больше не остаются после установки обновлений из терминала или другой программы.</li>
+
+          <li>Changed: while updates are announced, the notifier looks again as soon as apt, Flatpak or Snap packages change, without refreshing the package lists or asking for a password.</li>
+          <li xml:lang="es">Cambiado: mientras anuncia actualizaciones, el notificador vuelve a comprobar en cuanto cambian los paquetes de apt, Flatpak o Snap, sin refrescar las listas ni pedir contraseña.</li>
+          <li xml:lang="fr">Modifié : tant que des mises à jour sont annoncées, le notificateur vérifie de nouveau dès que les paquets apt, Flatpak ou Snap changent, sans actualiser les listes ni demander de mot de passe.</li>
+          <li xml:lang="de">Geändert: Solange Aktualisierungen gemeldet werden, prüft der Benachrichtiger erneut, sobald sich apt-, Flatpak- oder Snap-Pakete ändern, ohne die Paketlisten zu aktualisieren oder ein Passwort zu verlangen.</li>
+          <li xml:lang="pt">Alterado: enquanto anuncia atualizações, o notificador volta a verificar assim que os pacotes apt, Flatpak ou Snap mudam, sem atualizar as listas nem pedir palavra-passe.</li>
+          <li xml:lang="it">Modificato: finché annuncia aggiornamenti, il notificatore ricontrolla non appena cambiano i pacchetti apt, Flatpak o Snap, senza aggiornare gli elenchi dei pacchetti né chiedere la password.</li>
+          <li xml:lang="ro">Modificat: cât timp anunță actualizări, notificatorul verifică din nou imediat ce se schimbă pachetele apt, Flatpak sau Snap, fără a reîmprospăta listele și fără a cere parola.</li>
+          <li xml:lang="ru">Изменено: пока объявлены обновления, уведомитель проверяет их заново, как только меняются пакеты apt, Flatpak или Snap, не обновляя списки пакетов и не запрашивая пароль.</li>
+
+          <li>Changed: the notifier reads the result every minute instead of every five, and waits for an upgrade to finish before looking again.</li>
+          <li xml:lang="es">Cambiado: el notificador lee el resultado cada minuto en lugar de cada cinco, y espera a que termine una actualización antes de volver a comprobar.</li>
+          <li xml:lang="fr">Modifié : le notificateur lit le résultat chaque minute au lieu de toutes les cinq minutes et attend la fin d’une mise à jour avant de vérifier de nouveau.</li>
+          <li xml:lang="de">Geändert: Der Benachrichtiger liest das Ergebnis jede Minute statt alle fünf Minuten und wartet das Ende einer Aktualisierung ab, bevor er erneut prüft.</li>
+          <li xml:lang="pt">Alterado: o notificador lê o resultado a cada minuto em vez de a cada cinco, e espera que uma atualização termine antes de voltar a verificar.</li>
+          <li xml:lang="it">Modificato: il notificatore legge il risultato ogni minuto invece che ogni cinque e attende la fine di un aggiornamento prima di ricontrollare.</li>
+          <li xml:lang="ro">Modificat: notificatorul citește rezultatul în fiecare minut în loc de la fiecare cinci și așteaptă terminarea unei actualizări înainte de a verifica din nou.</li>
+          <li xml:lang="ru">Изменено: уведомитель читает результат каждую минуту, а не раз в пять минут, и дожидается окончания обновления перед повторной проверкой.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-2" date="2026-12-19">
       <description>
         <p>This release makes search find apps in any language, even with accents or a typo, and names desktops such as Sway correctly in the sidebar footer.</p>
