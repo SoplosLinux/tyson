@@ -6,56 +6,56 @@ Label: SoplosLinux
 Suite: stable
 Codename: stable
 Version: 1.0
-Date: Sun, 20 Dec 2026 12:42:30 UTC
+Date: Sun, 20 Dec 2026 12:56:22 UTC
 Architectures: amd64
 Components: main
 Description: Repositorio APT Oficial de Soplos Linux Tyson
 MD5Sum:
- db3f80cfecd48dbf35aaea523ff5c867 51010 main/binary-amd64/Packages
- 130ee6ab977e138918d8f47fa5eced0c 17127 main/binary-amd64/Packages.gz
+ 8fa79866ac91cdcf225eb95c938ba685 51010 main/binary-amd64/Packages
+ 93b5cfa4aee4724549e3a2dd78f2c104 17128 main/binary-amd64/Packages.gz
  28a4f92c73b997be7d923c36571d475a 163 main/binary-amd64/Release
- 97de58c36940c647ba2b325f06cde226 9222922 main/Contents-amd64
- ceb7d52f222f110267c97c41be0783de 602045 main/Contents-amd64.gz
- 046caf99c9dcb905676c8b4e9aebde2a 546513 main/dep11/Components-amd64.yml
- 62e61b7ef82fa7b47e32d20c51e894ce 159389 main/dep11/Components-amd64.yml.gz
+ fab2e25cd9d98569c0288594924371dc 9223309 main/Contents-amd64
+ 5fc19263e7554e7900cf5766ac3de387 602084 main/Contents-amd64.gz
+ 0f464cd1ad401008db6836809c9abe32 546513 main/dep11/Components-amd64.yml
+ 84b5ef3f292d8c762a299148794a43a0 159389 main/dep11/Components-amd64.yml.gz
  7c84bb3a94f603d8a1e6dc7c8067e4ed 81920 main/dep11/icons-48x48.tar
  ab58b0c6664e254bb33c3394ebe13d4d 112640 main/dep11/icons-64x64.tar
  e3fff0a984d938ca5fa5070c4361cf86 296960 main/dep11/icons-128x128.tar
 SHA1:
- c0dac98150e4a69e02b510976cf4481fe628a9a3 51010 main/binary-amd64/Packages
- 64211920609c35691c3185e27717bea5d11bfbed 17127 main/binary-amd64/Packages.gz
+ a9f000a270107e434b21d579798a46ff44510703 51010 main/binary-amd64/Packages
+ 7e1d959e6d81c5cad1af6835a6f3af143ea78406 17128 main/binary-amd64/Packages.gz
  fdfc34c88d9b3768cca0f724ad953c0fc0eabcc6 163 main/binary-amd64/Release
- c6f8c68df6c5860ea9500029469c484a65dbef23 9222922 main/Contents-amd64
- 807acdae6d6ef353f2d45d1e83e872d6e1b10b61 602045 main/Contents-amd64.gz
- e5576510937f9bdfb7f4cddc529b7fe8996efc2f 546513 main/dep11/Components-amd64.yml
- 8a7e11c61e06f0965617ae94d9d4d64adb0307d6 159389 main/dep11/Components-amd64.yml.gz
+ e7e20cad11e607b34c4ce352b41939a4d8272497 9223309 main/Contents-amd64
+ d53257895ec54f2304eabe3a587cebac46bfe2d1 602084 main/Contents-amd64.gz
+ af3ad370b056d7a4f891bb229c90f21ffefc089a 546513 main/dep11/Components-amd64.yml
+ d476317ea1ff883c798c70c3227e657ec7904b13 159389 main/dep11/Components-amd64.yml.gz
  71aebf32a22862a2042f92749b8f701404d061ec 81920 main/dep11/icons-48x48.tar
  071923f831776ad5ec6ac9ca5f097d482e14f44f 112640 main/dep11/icons-64x64.tar
  c2fc4d58748480f3324c4cff4a6aa6fb939f2e52 296960 main/dep11/icons-128x128.tar
 SHA256:
- 013e8de7e7327bc4caf6a81d9229a817d1eb7e590abfde1e6413c398b859a38b 51010 main/binary-amd64/Packages
- e5d143d0b30b4c145b29a25903c94f0e8a6be7cf1f5824feaae537d20703afe9 17127 main/binary-amd64/Packages.gz
+ 96d90f89469037f5ab2738e8243dff45deeb44914af630d617b08d0cb106e234 51010 main/binary-amd64/Packages
+ 34fb87c7c91bd0e28e91be9a78c0d89a7a2fcc6631c372c284fb14bea7f1f531 17128 main/binary-amd64/Packages.gz
  4d93d68ac0c23048f7b7b4cc35ae9930f6bbdc017ce28da0c2dda22abd5ad11e 163 main/binary-amd64/Release
- ed34c6ce1501d316badf43bffe35535fee0b1390babecd7c78f1f5e8085e2631 9222922 main/Contents-amd64
- 8854f76c9f980b55305e3edf7b6d603d55b82d78f319fa796ae99cbc3be2d396 602045 main/Contents-amd64.gz
- 2f30ab3ef2c514537eb4208a2cfdd0c6162f973ef440252edb60bd0473ba904e 546513 main/dep11/Components-amd64.yml
- 604f9b7c6d5d6d7300460c29480a544abfeefd0626b2b01576a9391927506baf 159389 main/dep11/Components-amd64.yml.gz
+ c46b4ac07fb630d2d2db90310a86ab91479e26eb9dcfd8ce2e00af9fa62346b0 9223309 main/Contents-amd64
+ e090bee424d3e4156f0d0bbc61f4476c94622ce75ea8024c83053c43a007ace8 602084 main/Contents-amd64.gz
+ 76f80997c3ea0eb01b6a6d9904c9c89086864f91bb1f6df8d67330c50e236d96 546513 main/dep11/Components-amd64.yml
+ 62d2791ac87e733a37b69468baacb8898bd0f2720edd2dd6390cd3b5e726a611 159389 main/dep11/Components-amd64.yml.gz
  8e2607ec9e971c9bdaf8768489307074c205c7a9f10cf6d2c90fdd1b27380795 81920 main/dep11/icons-48x48.tar
  155907786d6bccac5e9539ca559882a18f561452be6f300cefcbd9535fd52d93 112640 main/dep11/icons-64x64.tar
  adacc8519d3e41990c3bfcf4332dfa8e99088279956d9a5d2ce6cf26df440fb5 296960 main/dep11/icons-128x128.tar
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEGfD0EIDZtAmGkhEmiEVBnx3uS2QFAmsnzTgACgkQiEVBnx3u
-S2RW5w/9EjFQfMz3bzzob/5QBZ+VGl5IA+KFoZtE0GQKDarpmCez6T0an8CnTG6m
-F00+eT2kqqATfZroHp+1uf1J+tVh6CeAGjy23wxDJvJL5VJ8VX3KLkxPOUYyVWv3
-G5MsQMOeqMNTenQVAyfNXaKOJWm88Ms3BSuh/40+UG+NnzzJXMm4X90z+Qn5sUFH
-yQJRB7hI9MtzxJADCdJxmibGBStrE24gCD7J6hy38LEfrmDoEAq32RGZrda4sBVA
-4jMoLjwILC1CvQVMoDfm1tL+Yl3LgsMwcOepiIgfkZKNXFH0GYgdA2bUKu9i6uBX
-K8LXRqIIjT34LcKBNru4z3jAnqjKd3zADgJcfAjU1USujVE5LiBI4NiYaco+As1+
-TLxPVwefhFWVF7lve8wjQgV3KiOaYR5P3PEiQfnpJL6c8lbTo889darEpoXCgG7F
-i7XMFueQdrgCKbJuktFU8j9QIg5We9cbZoqsRwzVQyC4Go0t6JYPE797j/RYemS5
-90j8jopSRAoYJ8Tmd8v5evdF0SDb739n0bn61gYgpR2nt3r+g1njADGJE/vvnxhK
-2sc/YPvqdQexeHlaPCPAFLehKsdDVlTw0VPSpi30jjpIaX6D+T9hDGUQ9y7LGso7
-ye5+wSh2BW7iKcmE1AKFYoJPIO6H4l577L9T/Zzbw9tK+tkNoCQ=
-=BHYc
+iQIzBAEBCgAdFiEEGfD0EIDZtAmGkhEmiEVBnx3uS2QFAmsn0HgACgkQiEVBnx3u
+S2Ss2xAAiJ2pw9ugPu7X+9Ovbs6bsq6LYeewOnDI/5AXox1tdUNk2MxyoRYZqBna
+HUeDQsHcYsrtqZfiuoTU6yxFO94ga7Aw1lLJrhiDf5k+CovYMbEuMVtztBWppaUT
+MifY/NbvVoEPla79yqGs6wTGd/DF9pVZz4lS9GaipLK6abFKRWs2T6EVsuGVWtei
+tRK/3IkiDLvFX/RCrO9i/VwBYyRHgW1k7EQGl7knzLZCQnyWC36ayqJgyo9HeaZE
+pryJ7VEyn0g28X4v3WcqhX+aXTAPEbdGEwO5M21IUpp0kpIOMg0MDbDM5z5OKBc7
+tobOXk0jdGi43y5ov+5bfhEEr5kr+J4/YqIwwHpPkPGJBl+FZF3hFZViFS0xCsJg
+4Fq/ilOPdjTUbFeWkpdckz9046msynpM6w8sc8V3QguLlkSRLz/si3KdQZ1wHiC9
+Je11Z1yVfkqPK1PWTVBRDu3lGCNUfIWGhGK9AHu8O09ItLfwEWXi8IMbwfMcvLKH
+6WzPw002HorMt5Is/eS7hJ+hp2/BuBV5OIMOZOfa+kOahVacCkFivzKAyYsMZbqZ
+TkKXVfjN21sFUrek3+Apivunr8gMuuppmemZo+fuZWH7sMPUrsaxIFz/QJlZKg3t
+0BxaJeKCGTueBt7gpQTLXN50jXa5UhENr3tdvrbM5HHnVe3iSFE=
+=GKsj
 -----END PGP SIGNATURE-----
