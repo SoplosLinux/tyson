@@ -180,6 +180,36 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-9" date="2026-12-21">
+      <description>
+        <p>The kernels it builds show the boot splash on every computer.</p>
+        <p xml:lang="es">Los kernels que compila muestran la pantalla de arranque en todos los equipos.</p>
+        <p xml:lang="fr">Les noyaux qu'il compile affichent l'écran de démarrage sur tous les ordinateurs.</p>
+        <p xml:lang="pt">Os kernels que compila mostram o ecrã de arranque em todos os computadores.</p>
+        <p xml:lang="de">Die Kernel, die er baut, zeigen den Startbildschirm auf jedem Computer.</p>
+        <p xml:lang="it">I kernel che compila mostrano la schermata di avvio su tutti i computer.</p>
+        <p xml:lang="ru">Собранные им ядра показывают заставку загрузки на любом компьютере.</p>
+        <p xml:lang="ro">Nucleele pe care le compilează afișează ecranul de pornire pe orice calculator.</p>
+        <ul>
+          <li>Fixed: on some computers Plymouth showed a row of # signs instead of the theme, or nothing, because the kernels had no early framebuffer (DRM_SIMPLEDRM and SYSFB_SIMPLEFB) and Plymouth had to wait for the graphics driver, a module. Both options are now on in every kernel the program builds, and the build warns if either is dropped. Kernels already published have to be built again.</li>
+          <li xml:lang="es">Corregido: en algunos equipos Plymouth mostraba una fila de # en lugar del tema, o nada, porque los kernels no tenían framebuffer temprano (DRM_SIMPLEDRM y SYSFB_SIMPLEFB) y Plymouth tenía que esperar al driver de la gráfica, que es un módulo. Ambas opciones están ahora activadas en todos los kernels que compila el programa, y la compilación avisa si alguna se pierde. Los kernels ya publicados hay que compilarlos de nuevo.</li>
+          <li xml:lang="fr">Corrigé : sur certains ordinateurs Plymouth affichait une rangée de # au lieu du thème, ou rien, car les noyaux n'avaient pas de framebuffer précoce (DRM_SIMPLEDRM et SYSFB_SIMPLEFB) et Plymouth devait attendre le pilote graphique, qui est un module. Les deux options sont maintenant activées dans chaque noyau compilé par le programme, et la compilation avertit si l'une est perdue. Les noyaux déjà publiés doivent être recompilés.</li>
+          <li xml:lang="pt">Corrigido: em alguns computadores o Plymouth mostrava uma fila de # em vez do tema, ou nada, porque os kernels não tinham framebuffer inicial (DRM_SIMPLEDRM e SYSFB_SIMPLEFB) e o Plymouth tinha de esperar pelo driver gráfico, que é um módulo. Ambas as opções estão agora ativadas em todos os kernels que o programa compila, e a compilação avisa se alguma se perder. Os kernels já publicados têm de ser compilados de novo.</li>
+          <li xml:lang="de">Behoben: Auf manchen Computern zeigte Plymouth eine Reihe von # statt des Themes oder nichts, weil den Kerneln ein früher Framebuffer (DRM_SIMPLEDRM und SYSFB_SIMPLEFB) fehlte und Plymouth auf den Grafiktreiber, ein Modul, warten musste. Beide Optionen sind jetzt in jedem vom Programm gebauten Kernel aktiviert, und der Build warnt, wenn eine verloren geht. Bereits veröffentlichte Kernel müssen neu gebaut werden.</li>
+          <li xml:lang="it">Risolto: su alcuni computer Plymouth mostrava una riga di # al posto del tema, o niente, perché i kernel non avevano un framebuffer precoce (DRM_SIMPLEDRM e SYSFB_SIMPLEFB) e Plymouth doveva aspettare il driver grafico, che è un modulo. Entrambe le opzioni sono ora attive in ogni kernel compilato dal programma, e la compilazione avvisa se una va persa. I kernel già pubblicati vanno ricompilati.</li>
+          <li xml:lang="ru">Исправлено: на некоторых компьютерах Plymouth показывал ряд знаков # вместо темы или ничего, потому что в ядрах не было раннего фреймбуфера (DRM_SIMPLEDRM и SYSFB_SIMPLEFB), и Plymouth приходилось ждать графический драйвер, который является модулем. Обе опции теперь включены в каждом собираемом программой ядре, и сборка предупреждает, если одна из них пропала. Уже опубликованные ядра нужно собрать заново.</li>
+          <li xml:lang="ro">Corectat: pe unele calculatoare Plymouth afișa un rând de # în loc de temă, sau nimic, deoarece nucleele nu aveau framebuffer timpuriu (DRM_SIMPLEDRM și SYSFB_SIMPLEFB), iar Plymouth trebuia să aștepte driverul grafic, care este un modul. Ambele opțiuni sunt acum activate în fiecare nucleu compilat de program, iar compilarea avertizează dacă una se pierde. Nucleele deja publicate trebuie compilate din nou.</li>
+          <li>Added: NVIDIA drivers 550, 580, 590 and 610 on Linux 7.4. The patches applied to the DKMS sources before the module is built now include the ones for 7.4, which removed DRM reset hooks, VM_SPECIAL and is_vm_hugetlb_page(). NVIDIA 620 and kernels before 7.4 are not affected.</li>
+          <li xml:lang="es">Añadido: drivers NVIDIA 550, 580, 590 y 610 en Linux 7.4. Los parches que se aplican a las fuentes DKMS antes de compilar el módulo incluyen ahora los del 7.4, que quitó los hooks reset de DRM, VM_SPECIAL e is_vm_hugetlb_page(). NVIDIA 620 y los kernels anteriores al 7.4 no se ven afectados.</li>
+          <li xml:lang="fr">Ajouté : pilotes NVIDIA 550, 580, 590 et 610 sous Linux 7.4. Les correctifs appliqués aux sources DKMS avant de compiler le module incluent désormais ceux du 7.4, qui a supprimé les hooks reset de DRM, VM_SPECIAL et is_vm_hugetlb_page(). NVIDIA 620 et les noyaux antérieurs au 7.4 ne sont pas concernés.</li>
+          <li xml:lang="pt">Adicionado: drivers NVIDIA 550, 580, 590 e 610 no Linux 7.4. Os patches aplicados às fontes DKMS antes de compilar o módulo incluem agora os do 7.4, que removeu os hooks reset do DRM, VM_SPECIAL e is_vm_hugetlb_page(). NVIDIA 620 e os kernels anteriores ao 7.4 não são afetados.</li>
+          <li xml:lang="de">Neu: NVIDIA-Treiber 550, 580, 590 und 610 unter Linux 7.4. Die Patches, die vor dem Bau des Moduls auf die DKMS-Quellen angewendet werden, enthalten jetzt die für 7.4, das die reset-Hooks von DRM, VM_SPECIAL und is_vm_hugetlb_page() entfernt hat. NVIDIA 620 und Kernel vor 7.4 sind nicht betroffen.</li>
+          <li xml:lang="it">Aggiunto: driver NVIDIA 550, 580, 590 e 610 su Linux 7.4. Le patch applicate ai sorgenti DKMS prima di compilare il modulo includono ora quelle per il 7.4, che ha rimosso gli hook reset di DRM, VM_SPECIAL e is_vm_hugetlb_page(). NVIDIA 620 e i kernel precedenti al 7.4 non sono interessati.</li>
+          <li xml:lang="ru">Добавлено: драйверы NVIDIA 550, 580, 590 и 610 в Linux 7.4. Патчи, применяемые к исходникам DKMS перед сборкой модуля, теперь включают патчи для 7.4, в котором удалены хуки reset в DRM, VM_SPECIAL и is_vm_hugetlb_page(). NVIDIA 620 и ядра до 7.4 не затронуты.</li>
+          <li xml:lang="ro">Adăugat: drivere NVIDIA 550, 580, 590 și 610 pe Linux 7.4. Patch-urile aplicate surselor DKMS înainte de compilarea modulului includ acum cele pentru 7.4, care a eliminat hook-urile reset din DRM, VM_SPECIAL și is_vm_hugetlb_page(). NVIDIA 620 și nucleele dinaintea 7.4 nu sunt afectate.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-8" date="2026-12-14">
       <description>
         <p>Kernel builds no longer fill the disk: the build folder only exists while a kernel is built, and the window cannot be closed during a build.</p>
