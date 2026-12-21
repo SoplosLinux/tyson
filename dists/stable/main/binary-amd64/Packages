@@ -583,20 +583,20 @@ Description: Soplos Icons, the original icon theme of Soplos Linux
  Build date: 2026-12-20
 
 Package: soplos-kernel-installer
-Version: 3.0.1
+Version: 3.0.1-1
 Architecture: amd64
-Installed-Size: 7564
+Installed-Size: 7610
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, apt, curl, gpg, pciutils, util-linux, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: mokutil, openssl, sbsigntool, efibootmgr
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-kernel-installer/soplos-kernel-installer_3.0.1_amd64.deb
-Size: 3564446
-SHA256: 0718f075bca0444322e96c8bec42a7e09849359c84f61e4576eb5a4d814a4488
-SHA1: 764fae080f9b64ca6da1e6e3f5a2af87dff2e20a
-MD5sum: c664a1e71f98abe44cde56fa25083810
+Filename: pool/main/s/soplos-kernel-installer/soplos-kernel-installer_3.0.1-1_amd64.deb
+Size: 3570766
+SHA256: 6818faa6476b949863e3f6f824f7388482808c718d675c7fee1af409db6fe61b
+SHA1: 5d4a277c22102764654ef6239680f9dfb2ed5825
+MD5sum: 75919e4a22a6dd21a6cd83541b46d881
 Description: Build and install Linux kernels on Soplos Linux
  Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
 
@@ -635,19 +635,19 @@ Description: Soplos Linux look for the Limine boot menu
  and copies the background to the FAT partition Limine boots from.
 
 Package: soplos-linux-installer
-Version: 3.0.1-4
+Version: 3.0.1-5
 Architecture: amd64
-Installed-Size: 16329
+Installed-Size: 16368
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: sudo, curl, util-linux, parted, dosfstools, e2fsprogs, btrfs-progs, xfsprogs, f2fs-tools, jfsutils, exfatprogs, squashfs-tools, cryptsetup, ntfs-3g, efibootmgr, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.1-4_amd64.deb
-Size: 12512882
-SHA256: bfce3e2039d43eaeaa6db82dac3d555b3db8bb296df457b51dae33ce9b43937e
-SHA1: 902f147c9c84a8c1139d8a32847e800cbfc6ff82
-MD5sum: cd69908c350cd60e5585932b1332fd59
+Filename: pool/main/s/soplos-linux-installer/soplos-linux-installer_3.0.1-5_amd64.deb
+Size: 12516500
+SHA256: 064f9efd72cbf656c88d3f86cb9c2a7abc6fbaa447376fdbf18778626e50d330
+SHA1: bb2c8a9b54ee7896b7f13a7dc9dfe3e0dc071540
+MD5sum: e61d3f4abaafcc104a02c46b41421a4c
 Description: Installer of Soplos Linux
  The installer of Soplos Linux. It copies the system to the disk, lets you choose GRUB, systemd-boot or Limine as the boot loader, and installs the drivers the hardware needs.
 
@@ -822,19 +822,19 @@ Description: Advanced APT repository manager for Soplos Linux
  Manage, optimize and configure APT software repositories for Soplos Linux: enable/disable repos, modernize legacy .list files to DEB822 .sources, find the fastest mirrors, and manage GPG signing keys.
 
 Package: soplos-store
-Version: 3.0.0-4
+Version: 3.0.0-5
 Architecture: amd64
-Installed-Size: 10281
+Installed-Size: 10337
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, fwupd, appstream, packagekit, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: admin
-Filename: pool/main/s/soplos-store/soplos-store_3.0.0-4_amd64.deb
-Size: 5568072
-SHA256: c17bb40db0754128cc3fb116c86653a3aa4d93f09a2e9c83645fd57865bc82b4
-SHA1: 03c4a5b772000ebabb1ab0a80785ba5dd2d41d2c
-MD5sum: b3a88ad8541b573243dadc24f319ecfd
+Filename: pool/main/s/soplos-store/soplos-store_3.0.0-5_amd64.deb
+Size: 5580032
+SHA256: ea8159c135f44696153d318d5c61aed16fa1860a6941dc21eb57cf9e3f1acbd7
+SHA1: 3c6f419260889d75ba70a1a68aa3d2964805cf4c
+MD5sum: fac8df750ced7fe0098696ce8ad5601e
 Description: Software store for Soplos Linux
  Find, install, update and remove applications from APT, Flatpak, Snap and AppImages in one place.
 
@@ -999,19 +999,19 @@ Description: Create and manage isolated Web Applications
  A lightweight Site Specific Browser (SSB) manager for Soplos Linux. Creates isolated, desktop-integrated web applications with support for multiple browsers.
 
 Package: soplos-welcome
-Version: 3.0.1-3
+Version: 3.0.1-4
 Architecture: amd64
-Installed-Size: 66180
+Installed-Size: 66226
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: curl, wget, pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-welcome/soplos-welcome_3.0.1-3_amd64.deb
-Size: 62302044
-SHA256: 547c21e69b31d6125fa60c46cca8f05c9e585417ee878f67a4854a1bad432a73
-SHA1: ac1416442be7bfa0bb06b5ddf56b5758c8d07a90
-MD5sum: 496bb382a39aa8c049a3d8eb1258de13
+Filename: pool/main/s/soplos-welcome/soplos-welcome_3.0.1-4_amd64.deb
+Size: 62306662
+SHA256: ede2879f47eb75d6aa7c3591bb74144b501a0a8f876b8af3625439028f84d523
+SHA1: 459a8b77ab0d493fd6062a550fa148a72d30d0b0
+MD5sum: 69c9b990a2ef6f8473b7ae0e15d3c92a
 Description: Welcome screen for Soplos Linux
  A welcome application for new users of Soplos Linux. Provides easy access to common system configuration and software installation tasks.
 
