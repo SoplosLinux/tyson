@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261221T140851
+Time: 20261221T141622
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4562,6 +4562,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.1-3"
+    type: stable
+    unix-timestamp: 1797811200
+    description:
+      C: "<p>The NVIDIA drivers 550, 580, 590 and 610 build on Linux 7.4.</p><ul><li>Added: NVIDIA drivers 550, 580, 590 and 610 on Linux 7.4. The patches applied to the DKMS sources before the module is built now include the ones for 7.4, which removed DRM reset hooks, VM_SPECIAL and is_vm_hugetlb_page(). NVIDIA 620 and kernels before 7.4 are not affected.</li></ul>"
+      de: "<p>Die NVIDIA-Treiber 550, 580, 590 und 610 lassen sich unter Linux 7.4 bauen.</p><ul><li>Neu: NVIDIA-Treiber 550, 580, 590 und 610 unter Linux 7.4. Die Patches, die vor dem Bau des Moduls auf die DKMS-Quellen angewendet werden, enthalten jetzt die für 7.4, das die reset-Hooks von DRM, VM_SPECIAL und is_vm_hugetlb_page() entfernt hat. NVIDIA 620 und Kernel vor 7.4 sind nicht betroffen.</li></ul>"
+      es: "<p>Los drivers NVIDIA 550, 580, 590 y 610 se compilan en Linux 7.4.</p><ul><li>Añadido: drivers NVIDIA 550, 580, 590 y 610 en Linux 7.4. Los parches que se aplican a las fuentes DKMS antes de compilar el módulo incluyen ahora los del 7.4, que quitó los hooks reset de DRM, VM_SPECIAL e is_vm_hugetlb_page(). NVIDIA 620 y los kernels anteriores al 7.4 no se ven afectados.</li></ul>"
+      fr: "<p>Les pilotes NVIDIA 550, 580, 590 et 610 se compilent sous Linux 7.4.</p><ul><li>Ajouté : pilotes NVIDIA 550, 580, 590 et 610 sous Linux 7.4. Les correctifs appliqués aux sources DKMS avant de compiler le module incluent désormais ceux du 7.4, qui a supprimé les hooks reset de DRM, VM_SPECIAL et is_vm_hugetlb_page(). NVIDIA 620 et les noyaux antérieurs au 7.4 ne sont pas concernés.</li></ul>"
+      it: "<p>I driver NVIDIA 550, 580, 590 e 610 si compilano su Linux 7.4.</p><ul><li>Aggiunto: driver NVIDIA 550, 580, 590 e 610 su Linux 7.4. Le patch applicate ai sorgenti DKMS prima di compilare il modulo includono ora quelle per il 7.4, che ha rimosso gli hook reset di DRM, VM_SPECIAL e is_vm_hugetlb_page(). NVIDIA 620 e i kernel precedenti al 7.4 non sono interessati.</li></ul>"
+      pt: "<p>Os drivers NVIDIA 550, 580, 590 e 610 compilam no Linux 7.4.</p><ul><li>Adicionado: drivers NVIDIA 550, 580, 590 e 610 no Linux 7.4. Os patches aplicados às fontes DKMS antes de compilar o módulo incluem agora os do 7.4, que removeu os hooks reset do DRM, VM_SPECIAL e is_vm_hugetlb_page(). NVIDIA 620 e os kernels anteriores ao 7.4 não são afetados.</li></ul>"
+      ro: "<p>Driverele NVIDIA 550, 580, 590 și 610 se compilează pe Linux 7.4.</p><ul><li>Adăugat: drivere NVIDIA 550, 580, 590 și 610 pe Linux 7.4. Patch-urile aplicate surselor DKMS înainte de compilarea modulului includ acum cele pentru 7.4, care a eliminat hook-urile reset din DRM, VM_SPECIAL și is_vm_hugetlb_page(). NVIDIA 620 și nucleele dinaintea 7.4 nu sunt afectate.</li></ul>"
+      ru: "<p>Драйверы NVIDIA 550, 580, 590 и 610 собираются в Linux 7.4.</p><ul><li>Добавлено: драйверы NVIDIA 550, 580, 590 и 610 в Linux 7.4. Патчи, применяемые к исходникам DKMS перед сборкой модуля, теперь включают патчи для 7.4, в котором удалены хуки reset в DRM, VM_SPECIAL и is_vm_hugetlb_page(). NVIDIA 620 и ядра до 7.4 не затронуты.</li></ul>"
   - version: "3.0.1-2"
     type: stable
     unix-timestamp: 1797638400
