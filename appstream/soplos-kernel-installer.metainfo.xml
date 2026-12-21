@@ -180,6 +180,28 @@
   </developer>
 
   <releases>
+    <release version="3.0.1" date="2026-12-21">
+      <description>
+        <p>A kernel that has just been released, such as 7.4, now appears in the list of versions.</p>
+        <p xml:lang="es">Un kernel recién publicado, como el 7.4, aparece ahora en la lista de versiones.</p>
+        <p xml:lang="fr">Un noyau qui vient de sortir, comme le 7.4, apparaît désormais dans la liste des versions.</p>
+        <p xml:lang="pt">Um kernel acabado de lançar, como o 7.4, aparece agora na lista de versões.</p>
+        <p xml:lang="de">Ein soeben veröffentlichter Kernel wie 7.4 erscheint jetzt in der Versionsliste.</p>
+        <p xml:lang="it">Un kernel appena rilasciato, come il 7.4, compare ora nell'elenco delle versioni.</p>
+        <p xml:lang="ru">Только что вышедшее ядро, например 7.4, теперь появляется в списке версий.</p>
+        <p xml:lang="ro">Un nucleu abia lansat, cum este 7.4, apare acum în lista de versiuni.</p>
+        <ul>
+          <li>Fixed: a kernel that has just been released did not appear in the list of versions. kernel.org keeps calling it "mainline" until its first stable update (7.4 until 7.4.1), and the program only listed the mainline kernel while it was a release candidate. It is listed now as a stable one, and it is the recommended one when kernel.org says it is the latest stable.</li>
+          <li xml:lang="es">Corregido: un kernel recién publicado no aparecía en la lista de versiones. kernel.org lo sigue llamando «mainline» hasta su primera actualización estable (el 7.4 hasta el 7.4.1), y el programa solo listaba el kernel mainline mientras era una release candidate. Ahora se lista como estable, y es el recomendado cuando kernel.org dice que es la última estable.</li>
+          <li xml:lang="fr">Corrigé : un noyau qui venait de sortir n'apparaissait pas dans la liste des versions. kernel.org continue de l'appeler « mainline » jusqu'à sa première mise à jour stable (le 7.4 jusqu'au 7.4.1), et le programme ne listait le noyau mainline que tant qu'il était une release candidate. Il est désormais listé comme stable, et c'est le recommandé quand kernel.org indique que c'est la dernière stable.</li>
+          <li xml:lang="pt">Corrigido: um kernel acabado de lançar não aparecia na lista de versões. O kernel.org continua a chamar-lhe «mainline» até à sua primeira atualização estável (o 7.4 até ao 7.4.1), e o programa só listava o kernel mainline enquanto era uma release candidate. Agora é listado como estável, e é o recomendado quando o kernel.org diz que é a última estável.</li>
+          <li xml:lang="de">Behoben: ein soeben veröffentlichter Kernel erschien nicht in der Versionsliste. kernel.org nennt ihn bis zu seinem ersten Stable-Update weiter «mainline» (7.4 bis 7.4.1), und das Programm listete den Mainline-Kernel nur, solange er ein Release Candidate war. Er wird jetzt als stabil aufgeführt und ist der empfohlene, wenn kernel.org ihn als neueste stabile Version nennt.</li>
+          <li xml:lang="it">Risolto: un kernel appena rilasciato non compariva nell'elenco delle versioni. kernel.org continua a chiamarlo «mainline» fino al suo primo aggiornamento stabile (il 7.4 fino al 7.4.1), e il programma elencava il kernel mainline solo finché era una release candidate. Ora viene elencato come stabile ed è quello consigliato quando kernel.org indica che è l'ultima stabile.</li>
+          <li xml:lang="ru">Исправлено: только что вышедшее ядро не появлялось в списке версий. kernel.org продолжает называть его «mainline» до первого стабильного обновления (7.4 до 7.4.1), а программа показывала mainline-ядро только пока оно было release candidate. Теперь оно отображается как стабильное и рекомендуется, когда kernel.org называет его последним стабильным.</li>
+          <li xml:lang="ro">Corectat: un nucleu abia lansat nu apărea în lista de versiuni. kernel.org continuă să îl numească «mainline» până la prima sa actualizare stabilă (7.4 până la 7.4.1), iar programul lista nucleul mainline doar cât timp era o release candidate. Acum este listat ca stabil și este cel recomandat când kernel.org spune că este ultima versiune stabilă.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-9" date="2026-12-21">
       <description>
         <p>The kernels it builds show the boot splash on every computer.</p>
