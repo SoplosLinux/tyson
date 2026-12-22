@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261222T195147
+Time: 20261222T200210
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3197,6 +3197,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-6"
+    type: stable
+    unix-timestamp: 1797897600
+    description:
+      C: "<p>Going back from an app to the search shows the results again.</p><ul><li>Fixed: going back from an app to Explore, the search is kept: the text, the results and the open search box, instead of an empty page. F5 clears it.</li><li>Fixed: the same in Installed, which also keeps its source filter.</li><li>Fixed: Back returns to the same place in the list: the scroll position of the page underneath is restored instead of jumping to the top.</li></ul>"
+      de: "<p>Beim Zurückkehren von einer App zur Suche werden die Ergebnisse wieder angezeigt.</p><ul><li>Behoben: Beim Zurückkehren von einer App zu Entdecken bleibt die Suche erhalten: der Text, die Ergebnisse und das geöffnete Suchfeld, statt einer leeren Seite. F5 löscht sie.</li><li>Behoben: dasselbe bei Installiert, das außerdem seinen Quellenfilter behält.</li><li>Behoben: Zurück führt an dieselbe Stelle der Liste: die Scrollposition der darunterliegenden Seite wird wiederhergestellt, statt nach oben zu springen.</li></ul>"
+      es: "<p>Al volver desde una app a la búsqueda se muestran de nuevo los resultados.</p><ul><li>Corregido: al volver desde una app a Explorar se conserva la búsqueda: el texto, los resultados y el cuadro de búsqueda abierto, en lugar de una página vacía. F5 la borra.</li><li>Corregido: lo mismo en Instaladas, que además conserva su filtro de origen.</li><li>Corregido: Atrás vuelve al mismo punto de la lista: se restaura la posición de desplazamiento de la página de debajo en lugar de saltar arriba.</li></ul>"
+      fr: "<p>En revenant d'une application à la recherche, les résultats s'affichent à nouveau.</p><ul><li>Corrigé : en revenant d'une application à Explorer, la recherche est conservée : le texte, les résultats et la zone de recherche ouverte, au lieu d'une page vide. F5 l'efface.</li><li>Corrigé : la même chose dans Installées, qui conserve aussi son filtre de source.</li><li>Corrigé : Retour ramène au même endroit de la liste : la position de défilement de la page en dessous est restaurée au lieu de revenir en haut.</li></ul>"
+      it: "<p>Tornando da un'app alla ricerca, i risultati vengono mostrati di nuovo.</p><ul><li>Corretto: tornando da un'app a Esplora, la ricerca viene mantenuta: il testo, i risultati e la casella di ricerca aperta, invece di una pagina vuota. F5 la cancella.</li><li>Corretto: lo stesso in Installate, che mantiene anche il suo filtro di origine.</li><li>Corretto: Indietro riporta allo stesso punto dell'elenco: la posizione di scorrimento della pagina sottostante viene ripristinata invece di tornare in cima.</li></ul>"
+      pt: "<p>Ao voltar de uma aplicação à pesquisa, os resultados voltam a aparecer.</p><ul><li>Corrigido: ao voltar de uma aplicação a Explorar, a pesquisa é mantida: o texto, os resultados e a caixa de pesquisa aberta, em vez de uma página vazia. F5 apaga-a.</li><li>Corrigido: o mesmo em Instaladas, que também mantém o seu filtro de origem.</li><li>Corrigido: Voltar regressa ao mesmo ponto da lista: a posição de deslocamento da página por baixo é restaurada em vez de saltar para o topo.</li></ul>"
+      ro: "<p>La întoarcerea dintr-o aplicație la căutare, rezultatele apar din nou.</p><ul><li>Corectat: la întoarcerea dintr-o aplicație în Explorare, căutarea se păstrează: textul, rezultatele și caseta de căutare deschisă, în loc de o pagină goală. F5 o șterge.</li><li>Corectat: la fel în Instalate, care păstrează și filtrul de sursă.</li><li>Corectat: Înapoi revine în același loc din listă: poziția de derulare a paginii de dedesubt este restaurată în loc să sară în partea de sus.</li></ul>"
+      ru: "<p>При возврате из приложения к поиску результаты снова отображаются.</p><ul><li>Исправлено: при возврате из приложения в «Обзор» поиск сохраняется: текст, результаты и открытое поле поиска, а не пустая страница. F5 его очищает.</li><li>Исправлено: то же самое в «Установленных», где также сохраняется фильтр источника.</li><li>Исправлено: «Назад» возвращает в то же место списка: восстанавливается положение прокрутки страницы под ним, а не прыжок вверх.</li></ul>"
   - version: "3.0.0-5"
     type: stable
     unix-timestamp: 1797811200

@@ -326,6 +326,44 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-6" date="2026-12-22">
+      <description>
+        <p>Going back from an app to the search shows the results again.</p>
+        <p xml:lang="es">Al volver desde una app a la búsqueda se muestran de nuevo los resultados.</p>
+        <p xml:lang="fr">En revenant d'une application à la recherche, les résultats s'affichent à nouveau.</p>
+        <p xml:lang="pt">Ao voltar de uma aplicação à pesquisa, os resultados voltam a aparecer.</p>
+        <p xml:lang="de">Beim Zurückkehren von einer App zur Suche werden die Ergebnisse wieder angezeigt.</p>
+        <p xml:lang="it">Tornando da un'app alla ricerca, i risultati vengono mostrati di nuovo.</p>
+        <p xml:lang="ru">При возврате из приложения к поиску результаты снова отображаются.</p>
+        <p xml:lang="ro">La întoarcerea dintr-o aplicație la căutare, rezultatele apar din nou.</p>
+        <ul>
+        <li>Fixed: going back from an app to Explore, the search is kept: the text, the results and the open search box, instead of an empty page. F5 clears it.</li>
+        <li xml:lang="es">Corregido: al volver desde una app a Explorar se conserva la búsqueda: el texto, los resultados y el cuadro de búsqueda abierto, en lugar de una página vacía. F5 la borra.</li>
+        <li xml:lang="fr">Corrigé : en revenant d'une application à Explorer, la recherche est conservée : le texte, les résultats et la zone de recherche ouverte, au lieu d'une page vide. F5 l'efface.</li>
+        <li xml:lang="pt">Corrigido: ao voltar de uma aplicação a Explorar, a pesquisa é mantida: o texto, os resultados e a caixa de pesquisa aberta, em vez de uma página vazia. F5 apaga-a.</li>
+        <li xml:lang="de">Behoben: Beim Zurückkehren von einer App zu Entdecken bleibt die Suche erhalten: der Text, die Ergebnisse und das geöffnete Suchfeld, statt einer leeren Seite. F5 löscht sie.</li>
+        <li xml:lang="it">Corretto: tornando da un'app a Esplora, la ricerca viene mantenuta: il testo, i risultati e la casella di ricerca aperta, invece di una pagina vuota. F5 la cancella.</li>
+        <li xml:lang="ru">Исправлено: при возврате из приложения в «Обзор» поиск сохраняется: текст, результаты и открытое поле поиска, а не пустая страница. F5 его очищает.</li>
+        <li xml:lang="ro">Corectat: la întoarcerea dintr-o aplicație în Explorare, căutarea se păstrează: textul, rezultatele și caseta de căutare deschisă, în loc de o pagină goală. F5 o șterge.</li>
+        <li>Fixed: the same in Installed, which also keeps its source filter.</li>
+        <li xml:lang="es">Corregido: lo mismo en Instaladas, que además conserva su filtro de origen.</li>
+        <li xml:lang="fr">Corrigé : la même chose dans Installées, qui conserve aussi son filtre de source.</li>
+        <li xml:lang="pt">Corrigido: o mesmo em Instaladas, que também mantém o seu filtro de origem.</li>
+        <li xml:lang="de">Behoben: dasselbe bei Installiert, das außerdem seinen Quellenfilter behält.</li>
+        <li xml:lang="it">Corretto: lo stesso in Installate, che mantiene anche il suo filtro di origine.</li>
+        <li xml:lang="ru">Исправлено: то же самое в «Установленных», где также сохраняется фильтр источника.</li>
+        <li xml:lang="ro">Corectat: la fel în Instalate, care păstrează și filtrul de sursă.</li>
+        <li>Fixed: Back returns to the same place in the list: the scroll position of the page underneath is restored instead of jumping to the top.</li>
+        <li xml:lang="es">Corregido: Atrás vuelve al mismo punto de la lista: se restaura la posición de desplazamiento de la página de debajo en lugar de saltar arriba.</li>
+        <li xml:lang="fr">Corrigé : Retour ramène au même endroit de la liste : la position de défilement de la page en dessous est restaurée au lieu de revenir en haut.</li>
+        <li xml:lang="pt">Corrigido: Voltar regressa ao mesmo ponto da lista: a posição de deslocamento da página por baixo é restaurada em vez de saltar para o topo.</li>
+        <li xml:lang="de">Behoben: Zurück führt an dieselbe Stelle der Liste: die Scrollposition der darunterliegenden Seite wird wiederhergestellt, statt nach oben zu springen.</li>
+        <li xml:lang="it">Corretto: Indietro riporta allo stesso punto dell'elenco: la posizione di scorrimento della pagina sottostante viene ripristinata invece di tornare in cima.</li>
+        <li xml:lang="ru">Исправлено: «Назад» возвращает в то же место списка: восстанавливается положение прокрутки страницы под ним, а не прыжок вверх.</li>
+        <li xml:lang="ro">Corectat: Înapoi revine în același loc din listă: poziția de derulare a paginii de dedesubt este restaurată în loc să sară în partea de sus.</li>
+      </ul>
+      </description>
+    </release>
     <release version="3.0.0-5" date="2026-12-21">
       <description>
         <p>The NVIDIA drivers 550, 580, 590, 610 and 620 build on Linux 7.4 with the patches of nvidia-patches 1.7.2.</p>
