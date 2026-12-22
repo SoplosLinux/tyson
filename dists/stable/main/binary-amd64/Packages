@@ -687,65 +687,69 @@ Description: The applications of Soplos Linux in one place
  Discover what each Soplos Linux application does and install the ones that fit your desktop and boot loader.
 
 Package: soplos-plasma-classic-black-theme
-Version: 0.0.3-9
+Version: 0.0.4-1
 Architecture: all
+Recommends: soplos-wallpapers2027 (>= 1.0.1-1)
 Maintainer: Sergi Perich <info@soploslinux.com>
 Replaces: soplos-color-scheme
 Conflicts: soplos-color-scheme
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-classic-black-theme/soplos-plasma-classic-black-theme_0.0.3-9_all.deb
-Size: 2193504
-SHA256: f624da248e2d10692b1e991f3fc986543c30abff292c026d86488ef434fe7451
-SHA1: b63c8128d15d155d8ccddaa822983dd9b346e7d1
-MD5sum: 336c85c289f64de7378097a959448308
+Filename: pool/main/s/soplos-plasma-classic-black-theme/soplos-plasma-classic-black-theme_0.0.4-1_all.deb
+Size: 2193280
+SHA256: 7bbde403662f02179b90e6c973c1d249364fc0411ea0005d6ef5858bd68d6eee
+SHA1: bcdc3d1387c4345b338dfecd8afe234ee82dbfd5
+MD5sum: 4e6c5074e7af0184c7d182d4bab17c09
 Description: Soplos Classic Black global theme for KDE Plasma 6.
  This package provides the Soplos Classic Black global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
  Build date: 2026-12-07
 
 Package: soplos-plasma-classic-white-theme
-Version: 0.0.3-9
+Version: 0.0.4-1
 Architecture: all
+Recommends: soplos-wallpapers2027 (>= 1.0.1-1)
 Maintainer: Sergi Perich <info@soploslinux.com>
 Replaces: soplos-color-scheme
 Conflicts: soplos-color-scheme
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-classic-white-theme/soplos-plasma-classic-white-theme_0.0.3-9_all.deb
-Size: 2193540
-SHA256: 47a9ca64803af6337f2d9e327feb5b03c723b0f164f6229f63d46f531a4952a8
-SHA1: 7c712bb4add0f5107b0ed4ac1edb5b03d9f7391d
-MD5sum: c823f34d02817d2aa344c1e3f97f0160
+Filename: pool/main/s/soplos-plasma-classic-white-theme/soplos-plasma-classic-white-theme_0.0.4-1_all.deb
+Size: 2193316
+SHA256: 57c7eb83e63e0e09f32c92da82bccafec2f3b887cd992589bbee092b3ec8dae6
+SHA1: c3292b646ed9eba1a0950be2d519dc6dc27a28f4
+MD5sum: 3e09eb59463865327c1ede6c5add0abe
 Description: Soplos Classic White global theme for KDE Plasma 6.
  This package provides the Soplos Classic White global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
  Build date: 2026-12-07
 
 Package: soplos-plasma-modern-black-themes
-Version: 0.0.3-9
+Version: 0.0.4-1
 Architecture: all
+Recommends: soplos-wallpapers2027 (>= 1.0.1-1)
 Maintainer: Sergi Perich <info@soploslinux.com>
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-modern-black-themes/soplos-plasma-modern-black-themes_0.0.3-9_all.deb
-Size: 2193732
-SHA256: 7daa14738ae682cf8de17460753ab602063ea5e05f13a3bb83a6dd06c4893784
-SHA1: 223a07cd0b1c10556c19adc7bf672f39726aaa3b
-MD5sum: d14679022ab832df26cfea0f28e291c6
+Filename: pool/main/s/soplos-plasma-modern-black-themes/soplos-plasma-modern-black-themes_0.0.4-1_all.deb
+Size: 2193492
+SHA256: 5d3556523d653349b59e1f3dbaf51b1461841a46cd9204b6ce96391332c862f2
+SHA1: 957f014daf9b0c4148fea55b24a99704a3a00435
+MD5sum: a626efe9ec4ad5157cb8b8fc0f8d70bb
 Description: Soplos Modern Black global theme for KDE Plasma 6.
  This package provides the Soplos Modern Black global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
  Build date: 2026-12-07
 
 Package: soplos-plasma-modern-white-themes
-Version: 0.0.3-9
+Version: 0.0.4-1
 Architecture: all
+Recommends: soplos-wallpapers2027 (>= 1.0.1-1)
 Maintainer: Sergi Perich <info@soploslinux.com>
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-modern-white-themes/soplos-plasma-modern-white-themes_0.0.3-9_all.deb
-Size: 2193668
-SHA256: cfb91a01b23082b54b74351c175f9055ecd62fbf9234a5f996c9a15492e5a5be
-SHA1: fbd6f09f29b6bfebc567d7d7bacc13db2e9f7e6a
-MD5sum: 7d5517bafe82e6e1a22e79d7b015fc15
+Filename: pool/main/s/soplos-plasma-modern-white-themes/soplos-plasma-modern-white-themes_0.0.4-1_all.deb
+Size: 2193444
+SHA256: 8d7ade567f1fd992151ac511c94f8bcfdcb5b2cb8383adc6f532833d01e32f6a
+SHA1: acd5935c025ecd3563c5c5fdfdf1f502ada2f2fd
+MD5sum: 38d0756d62ea25e338f9d2544ba00775
 Description: Soplos Modern White global theme for KDE Plasma 6.
  This package provides the Soplos Modern White global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
  Build date: 2026-12-07
@@ -934,50 +938,50 @@ Description: VMware kernel modules builder for Soplos Linux
  vmware.service systemd unit.
 
 Package: soplos-wallpapers01
-Version: 1.0.1
+Version: 1.0.1-1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Replaces: soplos-wallpapers-01
 Conflicts: soplos-wallpapers-01
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-wallpapers01/soplos-wallpapers01_1.0.1_all.deb
-Size: 34258416
-SHA256: 2d7184175f580c4cb62c454fc17fd4a819e6ab6573dfd3461c8dc61be0e80b83
-SHA1: 3f42965b2e3c7703df2fe0dd029fc6da00ff6863
-MD5sum: 07ad7b55c69011d3f19e8cc447fceda8
+Filename: pool/main/s/soplos-wallpapers01/soplos-wallpapers01_1.0.1-1_all.deb
+Size: 34259304
+SHA256: 14199822f0728bcb7a0052f8e004a651c8f13f7bf80846dd0ba27fa93af86262
+SHA1: 066456e564f3edb15474cda2305b9c8225b62f65
+MD5sum: 8dd4afc6145de23aab75fd62d5aee8a5
 Description: Soplos Wallpapers Pack 01.
  This package provides the Soplos Wallpapers Pack 01, including a collection of high quality wallpapers for Soplos Linux.
  Build date: 2025-07-27
 
 Package: soplos-wallpapers02
-Version: 1.0.1
+Version: 1.0.1-1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Replaces: soplos-wallpapers-02
 Conflicts: soplos-wallpapers-02
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-wallpapers02/soplos-wallpapers02_1.0.1_all.deb
-Size: 32269824
-SHA256: 02e718cbfb58a8a0402f33bf7de677583c2e377b064f0ebd6c5f38f186827d7c
-SHA1: 11167c0ba69046504d4df8a0f30e92bdba044e4b
-MD5sum: 5b035c3d3f156968957edc50730966af
+Filename: pool/main/s/soplos-wallpapers02/soplos-wallpapers02_1.0.1-1_all.deb
+Size: 32270776
+SHA256: fb0a22d817009348f22ede23e58d5c134fa25df75a23f204eea1f6a7645a3611
+SHA1: 265a547374c92a09e4f1e9736875097d585bdba8
+MD5sum: 9a338cb602a7a923089b72ee6373579c
 Description: Soplos Wallpapers Pack 02.
  This package provides the Soplos Wallpapers Pack 02, including a collection of high quality wallpapers for Soplos Linux.
  Build date: 2025-07-27
 
 Package: soplos-wallpapers2027
-Version: 1.0.1
+Version: 1.0.1-1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-wallpapers2027/soplos-wallpapers2027_1.0.1_all.deb
-Size: 26080860
-SHA256: 50cf58b20acff3c3815e620fc94b17fbc4563a87307892ddfbd568fcea347449
-SHA1: 7c52662f9723eb9041d6897539fae89a81de218a
-MD5sum: 81356a9995f7611fa66ffe923aae266c
+Filename: pool/main/s/soplos-wallpapers2027/soplos-wallpapers2027_1.0.1-1_all.deb
+Size: 26082012
+SHA256: 35a5397a70af0ef84896f2c0ee26bdb8e02caaaf56193a2b690710f788d54849
+SHA1: 8d62e858d2341b800a8f7acbd613979cefbd86a6
+MD5sum: 1215f77374e85dec74cab20575095c03
 Description: Soplos Linux 2027 wallpapers
  Extra pack of twelve wallpapers in 3840x2160 for Soplos Linux Tyson.
 
