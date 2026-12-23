@@ -217,6 +217,7 @@ usr/lib/tmpfiles.d/plasmalogin.conf	    kde/plasma-login-manager
 usr/lib/x86_64-linux-gnu/libexec/plasma-login-greeter	    kde/plasma-login-manager
 usr/lib/x86_64-linux-gnu/libexec/plasmalogin-helper	    kde/plasma-login-manager
 usr/lib/x86_64-linux-gnu/libexec/plasmalogin-helper-start-x11user	    kde/plasma-login-manager
+usr/lib/x86_64-linux-gnu/qt6/plugins/org.kde.kdecoration3/org.soplos.decoration.so	    kde/soplos-kwin-decoration
 usr/lib/x86_64-linux-gnu/qt6/plugins/plasma/kcms/systemsettings/kcm_plasmalogin.so	    kde/plasma-login-manager
 usr/libexec/soplos-fontcache-guard	    fonts/soplos-fontconfig-woff-fix
 usr/sbin/limine-btrfsd	    admin/limine-btrfs

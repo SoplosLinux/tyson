@@ -600,6 +600,22 @@ MD5sum: 75919e4a22a6dd21a6cd83541b46d881
 Description: Build and install Linux kernels on Soplos Linux
  Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
 
+Package: soplos-kwin-decoration
+Version: 0.1.0+plasma6.7
+Architecture: amd64
+Maintainer: Soplos Linux
+Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), libkdecorations3-6 (>= 4:6.4.91), libkf6coreaddons6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libstdc++6 (>= 5), plasma-version-base-6.7
+Priority: optional
+Section: kde
+Filename: pool/main/s/soplos-kwin-decoration/soplos-kwin-decoration_0.1.0+plasma6.7_amd64.deb
+Size: 20676
+SHA256: c362277c3a54a78611d9dcc2cbb6e20a24d3cc22ad392cba600d4b5276bacb50
+SHA1: 83b3574e6062cf20d18ccf5f08641fa0f668f677
+MD5sum: 2198f889971f8bc93541d6ebc06e274b
+Description: Soplos window decoration for KWin
+ Window decoration with the header, buttons and rounded corners of the
+ Soplos applications. It follows the light or dark color scheme.
+
 Package: soplos-limine-editor
 Version: 3.0.0
 Architecture: amd64
@@ -687,72 +703,72 @@ Description: The applications of Soplos Linux in one place
  Discover what each Soplos Linux application does and install the ones that fit your desktop and boot loader.
 
 Package: soplos-plasma-classic-black-theme
-Version: 0.0.4-1
+Version: 0.0.5-1
 Architecture: all
-Recommends: soplos-wallpapers2027 (>= 1.0.1-1)
+Recommends: soplos-wallpapers2027 (>= 1.0.1-1), soplos-kwin-decoration
 Maintainer: Sergi Perich <info@soploslinux.com>
 Replaces: soplos-color-scheme
 Conflicts: soplos-color-scheme
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-classic-black-theme/soplos-plasma-classic-black-theme_0.0.4-1_all.deb
-Size: 2193280
-SHA256: 7bbde403662f02179b90e6c973c1d249364fc0411ea0005d6ef5858bd68d6eee
-SHA1: bcdc3d1387c4345b338dfecd8afe234ee82dbfd5
-MD5sum: 4e6c5074e7af0184c7d182d4bab17c09
+Filename: pool/main/s/soplos-plasma-classic-black-theme/soplos-plasma-classic-black-theme_0.0.5-1_all.deb
+Size: 2193224
+SHA256: a0dd42fb5b8d333621438950d8fb961b86b4d0bb829b20dbb99286e331928d64
+SHA1: 45bb23721beb0c92daf6ae20a988b87bebc9fc1c
+MD5sum: 0a0726b51c01581c800acb4a0e924e09
 Description: Soplos Classic Black global theme for KDE Plasma 6.
  This package provides the Soplos Classic Black global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
- Build date: 2026-12-07
+ Build date: 2026-12-23
 
 Package: soplos-plasma-classic-white-theme
-Version: 0.0.4-1
+Version: 0.0.5-1
 Architecture: all
-Recommends: soplos-wallpapers2027 (>= 1.0.1-1)
+Recommends: soplos-wallpapers2027 (>= 1.0.1-1), soplos-kwin-decoration
 Maintainer: Sergi Perich <info@soploslinux.com>
 Replaces: soplos-color-scheme
 Conflicts: soplos-color-scheme
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-classic-white-theme/soplos-plasma-classic-white-theme_0.0.4-1_all.deb
-Size: 2193316
-SHA256: 57c7eb83e63e0e09f32c92da82bccafec2f3b887cd992589bbee092b3ec8dae6
-SHA1: c3292b646ed9eba1a0950be2d519dc6dc27a28f4
-MD5sum: 3e09eb59463865327c1ede6c5add0abe
+Filename: pool/main/s/soplos-plasma-classic-white-theme/soplos-plasma-classic-white-theme_0.0.5-1_all.deb
+Size: 2193204
+SHA256: 19843993656dfcd236c0681ac65486a2df548c64bb45ab074b27b96206776e5f
+SHA1: 00d3de2e23a4332d9fb2da8f371054987fb8cbcf
+MD5sum: e537f255ffe095f74d8ab0afdc54e27c
 Description: Soplos Classic White global theme for KDE Plasma 6.
  This package provides the Soplos Classic White global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
- Build date: 2026-12-07
+ Build date: 2026-12-23
 
 Package: soplos-plasma-modern-black-themes
-Version: 0.0.4-1
+Version: 0.0.5-1
 Architecture: all
-Recommends: soplos-wallpapers2027 (>= 1.0.1-1)
+Recommends: soplos-wallpapers2027 (>= 1.0.1-1), soplos-kwin-decoration
 Maintainer: Sergi Perich <info@soploslinux.com>
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-modern-black-themes/soplos-plasma-modern-black-themes_0.0.4-1_all.deb
-Size: 2193492
-SHA256: 5d3556523d653349b59e1f3dbaf51b1461841a46cd9204b6ce96391332c862f2
-SHA1: 957f014daf9b0c4148fea55b24a99704a3a00435
-MD5sum: a626efe9ec4ad5157cb8b8fc0f8d70bb
+Filename: pool/main/s/soplos-plasma-modern-black-themes/soplos-plasma-modern-black-themes_0.0.5-1_all.deb
+Size: 2193412
+SHA256: 068bc2f94fcef2ec027ff832c2ac81964aedb05ed8515584f6e8e1dfef27f6cd
+SHA1: b2776fe2d05a81183802d54dd6edb953a9762c4d
+MD5sum: 29f00df16e07fe2e2955dffbc1c4c079
 Description: Soplos Modern Black global theme for KDE Plasma 6.
  This package provides the Soplos Modern Black global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
- Build date: 2026-12-07
+ Build date: 2026-12-23
 
 Package: soplos-plasma-modern-white-themes
-Version: 0.0.4-1
+Version: 0.0.5-1
 Architecture: all
-Recommends: soplos-wallpapers2027 (>= 1.0.1-1)
+Recommends: soplos-wallpapers2027 (>= 1.0.1-1), soplos-kwin-decoration
 Maintainer: Sergi Perich <info@soploslinux.com>
 Priority: optional
 Section: misc
-Filename: pool/main/s/soplos-plasma-modern-white-themes/soplos-plasma-modern-white-themes_0.0.4-1_all.deb
-Size: 2193444
-SHA256: 8d7ade567f1fd992151ac511c94f8bcfdcb5b2cb8383adc6f532833d01e32f6a
-SHA1: acd5935c025ecd3563c5c5fdfdf1f502ada2f2fd
-MD5sum: 38d0756d62ea25e338f9d2544ba00775
+Filename: pool/main/s/soplos-plasma-modern-white-themes/soplos-plasma-modern-white-themes_0.0.5-1_all.deb
+Size: 2193324
+SHA256: f62b1ea2f237d9f3609ad647904bff918d6f69791aa0c1ef06bee29540a2b90a
+SHA1: 425d5f6c7d32f53694bc229f674dd4c3e69823de
+MD5sum: 48ddea54887d400689f0cd9e5d072a0c
 Description: Soplos Modern White global theme for KDE Plasma 6.
  This package provides the Soplos Modern White global theme for KDE Plasma 6, including color schemes, desktop theme, and look-and-feel configuration.
- Build date: 2026-12-07
+ Build date: 2026-12-23
 
 Package: soplos-plymouth-manager
 Version: 3.0.0-2
