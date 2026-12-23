@@ -929,18 +929,18 @@ Description: Terminal emulator for Soplos Linux
  Terminal emulator for Soplos Linux with tabs and an overview of them, split panes and images in the kitty graphics protocol, in the style of the other Soplos 3.0 applications.
 
 Package: soplos-themes
-Version: 0.1.0
+Version: 0.1.1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: librsvg2-common, libglib2.0-bin, procps
 Homepage: https://soplos.org
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-themes/soplos-themes_0.1.0_all.deb
-Size: 37252
-SHA256: 9bdb61ff496beba52eb59710acb66e520ac9e632794c9b56623a24d52a764153
-SHA1: 0cd4548d8b211e335ca3d4fde85834df7d33962a
-MD5sum: 047df8f460164d8e4a308e0fd0685ae1
+Filename: pool/main/s/soplos-themes/soplos-themes_0.1.1_all.deb
+Size: 37436
+SHA256: 1fe7a8c5bb27da3b087ad8408a2680f96fdbfff35913c1db65d962cd5ffd2081
+SHA1: 96d9b1a7c36cb76c8fb5166980aa951ff591eba6
+MD5sum: be87018ac4cd253c89a1f9459717bab1
 Description: Soplos desktop themes
  Dark and light themes matching the Soplos 3.0 applications.
 
