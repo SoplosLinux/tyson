@@ -824,20 +824,20 @@ Replaces: base-files
 Recommends: branding-soplos, soplos-grub-theme, soplos-plasma-classic-black-theme, soplos-plasma-classic-white-theme, soplos-plasma-modern-black-themes, soplos-plasma-modern-white-themes, soplos-plymouth-theme, soplos-wallpapers01, soplos-wallpapers02, fastfetch-soplos, soplos-wallpapers2027, future-soplos-cursors
 
 Package: soplos-repo-selector
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 8552
+Installed-Size: 8637
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, gnupg, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: curl, wget
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-repo-selector/soplos-repo-selector_3.0.0-1_amd64.deb
-Size: 4356140
-SHA256: af54b306135154191305a246a2477c7c8fdc201c7e7f7ef68ca160f585e16a36
-SHA1: 7b2ae0d00a92121d483fe13f7f250d0066e20934
-MD5sum: 39cc1038bcf9239c89ba2619c0f970c1
+Filename: pool/main/s/soplos-repo-selector/soplos-repo-selector_3.0.0-2_amd64.deb
+Size: 4405138
+SHA256: 4900258dc5c3a3e436cf0d6bfb166698ee7eb9de79ee063d27206b4951e20145
+SHA1: 6ccfff784dca7c99a1f10c3d3682a4ca70e48010
+MD5sum: 6f4d8eaf7d797e852de61ba067135bd8
 Description: Advanced APT repository manager for Soplos Linux
  Manage, optimize and configure APT software repositories for Soplos Linux: enable/disable repos, modernize legacy .list files to DEB822 .sources, find the fastest mirrors, and manage GPG signing keys.
 

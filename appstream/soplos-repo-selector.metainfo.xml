@@ -216,6 +216,44 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-2" date="2026-12-24">
+      <description>
+        <p>Your repository files are no longer damaged when you save: only what you change is written, and APT checks the result first. The GPG keys and the speed test are much lighter.</p>
+        <p xml:lang="es">Tus archivos de repositorios ya no se estropean al guardar: solo se escribe lo que cambias y APT comprueba antes el resultado. Las claves GPG y el test de velocidad son mucho más ligeros.</p>
+        <p xml:lang="fr">Vos fichiers de dépôts ne sont plus abîmés à l'enregistrement : seul ce que vous modifiez est écrit et APT vérifie d'abord le résultat. Les clés GPG et le test de vitesse sont beaucoup plus légers.</p>
+        <p xml:lang="de">Ihre Paketquellen werden beim Speichern nicht mehr beschädigt: Nur Ihre Änderungen werden geschrieben und APT prüft vorher das Ergebnis. GPG-Schlüssel und Geschwindigkeitstest sind deutlich sparsamer.</p>
+        <p xml:lang="pt">Os seus ficheiros de repositórios já não se estragam ao guardar: só é escrito o que altera e o APT verifica antes o resultado. As chaves GPG e o teste de velocidade são muito mais leves.</p>
+        <p xml:lang="it">I file dei repository non si danneggiano più al salvataggio: viene scritto solo ciò che cambi e APT controlla prima il risultato. Le chiavi GPG e il test di velocità sono molto più leggeri.</p>
+        <p xml:lang="ro">Fișierele cu depozite nu se mai strică la salvare: se scrie doar ce modificați, iar APT verifică mai întâi rezultatul. Cheile GPG și testul de viteză sunt mult mai ușoare.</p>
+        <p xml:lang="ru">Файлы репозиториев больше не портятся при сохранении: записывается только изменённое, а APT заранее проверяет результат. Ключи GPG и тест скорости стали намного легче.</p>
+        <ul>
+          <li>Fixed: saving keeps the options, architectures, comments and embedded keys of every repository, and repairs the lines that 3.0.0-1 left without brackets.</li>
+          <li xml:lang="es">Corregido: al guardar se conservan las opciones, arquitecturas, comentarios y claves incluidas de cada repositorio, y se reparan las líneas que la 3.0.0-1 dejó sin corchetes.</li>
+          <li xml:lang="fr">Corrigé : l'enregistrement conserve les options, architectures, commentaires et clés intégrées de chaque dépôt, et répare les lignes que la 3.0.0-1 avait laissées sans crochets.</li>
+          <li xml:lang="de">Behoben: Beim Speichern bleiben Optionen, Architekturen, Kommentare und eingebettete Schlüssel jeder Paketquelle erhalten; Zeilen, die 3.0.0-1 ohne Klammern hinterließ, werden repariert.</li>
+          <li xml:lang="pt">Corrigido: ao guardar mantêm-se as opções, arquiteturas, comentários e chaves incluídas de cada repositório, e reparam-se as linhas que a 3.0.0-1 deixou sem parênteses retos.</li>
+          <li xml:lang="it">Risolto: il salvataggio conserva opzioni, architetture, commenti e chiavi incluse di ogni repository e ripara le righe che la 3.0.0-1 aveva lasciato senza parentesi quadre.</li>
+          <li xml:lang="ro">Corectat: la salvare se păstrează opțiunile, arhitecturile, comentariile și cheile incluse ale fiecărui depozit și se repară liniile lăsate fără paranteze de 3.0.0-1.</li>
+          <li xml:lang="ru">Исправлено: при сохранении остаются параметры, архитектуры, комментарии и встроенные ключи каждого репозитория; строки, оставленные версией 3.0.0-1 без скобок, исправляются.</li>
+          <li>Fixed: disabling one repository no longer disables the others of its group, and modernizing a file converts all of its repositories.</li>
+          <li xml:lang="es">Corregido: desactivar un repositorio ya no desactiva los demás de su grupo, y modernizar un archivo convierte todos sus repositorios.</li>
+          <li xml:lang="fr">Corrigé : désactiver un dépôt ne désactive plus les autres de son groupe, et moderniser un fichier convertit tous ses dépôts.</li>
+          <li xml:lang="de">Behoben: Das Deaktivieren einer Paketquelle deaktiviert nicht mehr die anderen ihrer Gruppe, und beim Modernisieren einer Datei werden alle ihre Paketquellen umgewandelt.</li>
+          <li xml:lang="pt">Corrigido: desativar um repositório já não desativa os outros do seu grupo, e modernizar um ficheiro converte todos os seus repositórios.</li>
+          <li xml:lang="it">Risolto: disattivare un repository non disattiva più gli altri del suo gruppo e modernizzare un file converte tutti i suoi repository.</li>
+          <li xml:lang="ro">Corectat: dezactivarea unui depozit nu le mai dezactivează pe celelalte din grupul său, iar modernizarea unui fișier convertește toate depozitele lui.</li>
+          <li xml:lang="ru">Исправлено: отключение одного репозитория больше не отключает остальные в его группе, а модернизация файла преобразует все его репозитории.</li>
+          <li>Improved: the GPG keys open much faster, the speed test counts every server, the theme follows the desktop at once, and unsaved changes stay when you change section.</li>
+          <li xml:lang="es">Mejorado: las claves GPG se abren mucho más rápido, el test de velocidad cuenta todos los servidores, el tema sigue al escritorio al instante y los cambios sin guardar se conservan al cambiar de sección.</li>
+          <li xml:lang="fr">Amélioré : les clés GPG s'ouvrent bien plus vite, le test de vitesse compte tous les serveurs, le thème suit aussitôt le bureau et les changements non enregistrés restent quand on change de section.</li>
+          <li xml:lang="de">Verbessert: Die GPG-Schlüssel öffnen sich viel schneller, der Geschwindigkeitstest zählt alle Server, das Design folgt sofort dem Desktop und ungespeicherte Änderungen bleiben beim Wechsel des Bereichs erhalten.</li>
+          <li xml:lang="pt">Melhorado: as chaves GPG abrem muito mais depressa, o teste de velocidade conta todos os servidores, o tema segue de imediato o ambiente de trabalho e as alterações por guardar mantêm-se ao mudar de secção.</li>
+          <li xml:lang="it">Migliorato: le chiavi GPG si aprono molto più in fretta, il test di velocità conta tutti i server, il tema segue subito il desktop e le modifiche non salvate restano quando si cambia sezione.</li>
+          <li xml:lang="ro">Îmbunătățit: cheile GPG se deschid mult mai repede, testul de viteză numără toate serverele, tema urmează imediat desktopul, iar modificările nesalvate rămân la schimbarea secțiunii.</li>
+          <li xml:lang="ru">Улучшено: ключи GPG открываются намного быстрее, тест скорости учитывает все серверы, тема сразу следует за рабочим столом, а несохранённые изменения остаются при смене раздела.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-12-09">
       <description>
         <p>The fixed hero banner now uses the same layout as the other 3.0 Soplos applications, the fastest-mirror action is highlighted in orange, and virtual machines use shared-memory WebKitGTK rendering to avoid blank or partially painted windows. The screenshots have been updated.</p>
