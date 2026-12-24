@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261224T053852
+Time: 20261224T060125
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1811,6 +1811,18 @@ Provides:
   binaries:
     - "soplos-linux-installer"
 Releases:
+  - version: "3.0.1-6"
+    type: stable
+    unix-timestamp: 1798070400
+    description:
+      C: "<p>The presentation shown during the installation runs more smoothly on old machines.</p><ul><li>Optimized: the presentation needs less processor. The background grid stays still, its colors fade from one scene to the next, and the glows and shades are no longer live blurs.</li><li>Optimized: the installer no longer asks for the light or dark theme every 4 seconds. It follows the desktop when it says that its theme changed.</li><li>Optimized: six images are stored at the size they need.</li></ul>"
+      de: "<p>Die Präsentation während der Installation läuft auf älteren Rechnern flüssiger.</p><ul><li>Optimiert: Die Präsentation braucht weniger Prozessorleistung. Das Raster im Hintergrund steht still, seine Farben blenden von Szene zu Szene über, und Leuchten und Schatten sind keine live berechneten Unschärfen mehr.</li><li>Optimiert: Das Installationsprogramm fragt nicht mehr alle 4 Sekunden nach dem hellen oder dunklen Design. Es folgt dem Desktop, wenn dieser meldet, dass sich sein Design geändert hat.</li><li>Optimiert: Sechs Bilder werden in der benötigten Größe gespeichert.</li></ul>"
+      es: "<p>La presentación que se ve durante la instalación va más fluida en equipos antiguos.</p><ul><li>Optimizado: la presentación necesita menos procesador. La cuadrícula del fondo queda quieta, sus colores se funden de una escena a otra, y los brillos y sombras ya no son desenfoques en vivo.</li><li>Optimizado: el instalador ya no pregunta cada 4 segundos por el tema claro u oscuro. Sigue al escritorio cuando este avisa de que su tema ha cambiado.</li><li>Optimizado: seis imágenes se guardan al tamaño que necesitan.</li></ul>"
+      fr: "<p>La présentation affichée pendant l’installation est plus fluide sur les machines anciennes.</p><ul><li>Optimisé : la présentation demande moins de processeur. La grille du fond reste immobile, ses couleurs se fondent d’une scène à l’autre, et les lueurs et ombres ne sont plus des flous calculés en direct.</li><li>Optimisé : l’installateur ne demande plus le thème clair ou sombre toutes les 4 secondes. Il suit le bureau lorsqu’il signale que son thème a changé.</li><li>Optimisé : six images sont enregistrées à la taille nécessaire.</li></ul>"
+      it: "<p>La presentazione mostrata durante l’installazione è più fluida sui computer datati.</p><ul><li>Ottimizzato: la presentazione richiede meno processore. La griglia dello sfondo resta ferma, i suoi colori sfumano da una scena all’altra, e bagliori e ombre non sono più sfocature calcolate in tempo reale.</li><li>Ottimizzato: il programma di installazione non chiede più ogni 4 secondi il tema chiaro o scuro. Segue il desktop quando questo segnala che il suo tema è cambiato.</li><li>Ottimizzato: sei immagini sono salvate alla dimensione necessaria.</li></ul>"
+      pt: "<p>A apresentação mostrada durante a instalação está mais fluida em computadores antigos.</p><ul><li>Otimizado: a apresentação precisa de menos processador. A grelha do fundo fica parada, as suas cores fundem-se de uma cena para a outra, e os brilhos e sombras já não são desfoques em tempo real.</li><li>Otimizado: o instalador já não pergunta a cada 4 segundos pelo tema claro ou escuro. Segue o ambiente de trabalho quando este avisa que o seu tema mudou.</li><li>Otimizado: seis imagens são guardadas no tamanho de que precisam.</li></ul>"
+      ro: "<p>Prezentarea afișată în timpul instalării rulează mai fluid pe calculatoarele vechi.</p><ul><li>Optimizat: prezentarea are nevoie de mai puțin procesor. Grila fundalului stă pe loc, culorile lui trec treptat de la o scenă la alta, iar strălucirile și umbrele nu mai sunt estompări calculate în timp real.</li><li>Optimizat: programul de instalare nu mai întreabă la fiecare 4 secunde de tema deschisă sau închisă. Urmează desktopul atunci când acesta anunță că tema s-a schimbat.</li><li>Optimizat: șase imagini sunt salvate la dimensiunea necesară.</li></ul>"
+      ru: "<p>Презентация во время установки идёт плавнее на старых компьютерах.</p><ul><li>Оптимизировано: презентация меньше нагружает процессор. Сетка фона неподвижна, его цвета плавно сменяются от сцены к сцене, а свечения и тени больше не являются размытием, вычисляемым на лету.</li><li>Оптимизировано: установщик больше не запрашивает светлую или тёмную тему каждые 4 секунды. Он следует за рабочим столом, когда тот сообщает о смене темы.</li><li>Оптимизировано: шесть изображений хранятся в нужном размере.</li></ul>"
   - version: "3.0.1-5"
     type: stable
     unix-timestamp: 1797811200
