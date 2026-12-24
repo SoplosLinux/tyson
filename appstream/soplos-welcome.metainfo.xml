@@ -254,6 +254,76 @@
   </developer>
 
   <releases>
+    <release version="3.0.1-5" date="2026-12-24">
+      <description>
+        <p>A big optimization of the whole app: tabs open without stopping the window, it uses almost no processor while idle and it takes less space.</p>
+        <p xml:lang="es">Gran optimización de toda la app: las pestañas se abren sin parar la ventana, casi no usa procesador en reposo y ocupa menos.</p>
+        <p xml:lang="fr">Grande optimisation de toute l'application : les onglets s'ouvrent sans figer la fenêtre, elle n'utilise presque pas le processeur au repos et occupe moins d'espace.</p>
+        <p xml:lang="pt">Grande otimização de toda a aplicação: os separadores abrem sem parar a janela, quase não usa processador em repouso e ocupa menos espaço.</p>
+        <p xml:lang="de">Große Optimierung der gesamten App: Tabs öffnen sich, ohne das Fenster anzuhalten, im Leerlauf wird fast keine Prozessorzeit verbraucht und die App belegt weniger Platz.</p>
+        <p xml:lang="it">Grande ottimizzazione di tutta l'app: le schede si aprono senza fermare la finestra, a riposo quasi non usa il processore e occupa meno spazio.</p>
+        <p xml:lang="ru">Большая оптимизация всего приложения: вкладки открываются без остановки окна, в простое процессор почти не используется, а места занимается меньше.</p>
+        <p xml:lang="ro">O optimizare amplă a întregii aplicații: filele se deschid fără să oprească fereastra, în repaus aproape nu folosește procesorul și ocupă mai puțin spațiu.</p>
+        <ul>
+          <li>Optimized: measured on the same computer, the processor used while idle goes from 42 % of a core to 0.2 %, the window no longer stops when Drivers opens (it was 0.7 seconds) and the icons take 4.6 MB instead of 25.7 MB.</li>
+          <li xml:lang="es">Optimizado: medido en el mismo equipo, el procesador en reposo baja del 42 % de un núcleo al 0,2 %, la ventana ya no se para al abrir Drivers (eran 0,7 segundos) y los iconos ocupan 4,6 MB en lugar de 25,7 MB.</li>
+          <li xml:lang="fr">Optimisé : mesuré sur le même ordinateur, le processeur au repos passe de 42 % d'un cœur à 0,2 %, la fenêtre ne se fige plus à l'ouverture de Pilotes (c'était 0,7 seconde) et les icônes occupent 4,6 Mo au lieu de 25,7 Mo.</li>
+          <li xml:lang="pt">Otimizado: medido no mesmo computador, o processador em repouso desce de 42 % de um núcleo para 0,2 %, a janela já não para ao abrir Drivers (eram 0,7 segundos) e os ícones ocupam 4,6 MB em vez de 25,7 MB.</li>
+          <li xml:lang="de">Optimiert: Auf demselben Rechner gemessen sinkt die Prozessorlast im Leerlauf von 42 % eines Kerns auf 0,2 %, das Fenster bleibt beim Öffnen von Treiber nicht mehr stehen (bisher 0,7 Sekunden) und die Symbole belegen 4,6 MB statt 25,7 MB.</li>
+          <li xml:lang="it">Ottimizzato: misurato sullo stesso computer, l'uso del processore a riposo scende dal 42 % di un core allo 0,2 %, la finestra non si ferma più all'apertura di Driver (erano 0,7 secondi) e le icone occupano 4,6 MB invece di 25,7 MB.</li>
+          <li xml:lang="ru">Оптимизировано: по измерениям на одном и том же компьютере нагрузка на процессор в простое снизилась с 42 % одного ядра до 0,2 %, окно больше не замирает при открытии «Драйверов» (было 0,7 секунды), а значки занимают 4,6 МБ вместо 25,7 МБ.</li>
+          <li xml:lang="ro">Optimizat: măsurat pe același calculator, procesorul folosit în repaus scade de la 42 % dintr-un nucleu la 0,2 %, fereastra nu se mai oprește la deschiderea Driverelor (erau 0,7 secunde), iar pictogramele ocupă 4,6 MB în loc de 25,7 MB.</li>
+          <li>Fixed: the window stopped while a tab opened. The questions about packages, Flatpak, Snap, hardware and kernels now run apart from the window, and Drivers, Kernels and Customization ask for all their packages at once.</li>
+          <li xml:lang="es">Corregido: la ventana se paraba al abrir una pestaña. Las consultas de paquetes, Flatpak, Snap, hardware y kernels van ahora aparte de la ventana, y Drivers, Kernels y Personalización preguntan por todos sus paquetes a la vez.</li>
+          <li xml:lang="fr">Corrigé : la fenêtre se figeait à l'ouverture d'un onglet. Les vérifications des paquets, de Flatpak, de Snap, du matériel et des noyaux se font désormais à part de la fenêtre, et Pilotes, Noyaux et Personnalisation demandent tous leurs paquets en une seule fois.</li>
+          <li xml:lang="pt">Corrigido: a janela parava ao abrir um separador. As consultas de pacotes, Flatpak, Snap, hardware e kernels correm agora à parte da janela, e Drivers, Kernels e Personalização perguntam por todos os seus pacotes de uma só vez.</li>
+          <li xml:lang="de">Behoben: Das Fenster blieb beim Öffnen eines Tabs stehen. Die Abfragen zu Paketen, Flatpak, Snap, Hardware und Kerneln laufen jetzt getrennt vom Fenster, und Treiber, Kernel und Anpassung fragen alle ihre Pakete auf einmal ab.</li>
+          <li xml:lang="it">Corretto: la finestra si fermava all'apertura di una scheda. Le richieste su pacchetti, Flatpak, Snap, hardware e kernel vengono ora eseguite a parte dalla finestra, e Driver, Kernel e Personalizzazione chiedono tutti i loro pacchetti in una volta sola.</li>
+          <li xml:lang="ru">Исправлено: окно замирало при открытии вкладки. Запросы о пакетах, Flatpak, Snap, оборудовании и ядрах теперь выполняются отдельно от окна, а «Драйверы», «Ядра» и «Персонализация» запрашивают все свои пакеты сразу.</li>
+          <li xml:lang="ro">Corectat: fereastra se oprea la deschiderea unei file. Interogările despre pachete, Flatpak, Snap, hardware și nuclee rulează acum separat de fereastră, iar Drivere, Nuclee și Personalizare întreabă de toate pachetele lor deodată.</li>
+          <li>Fixed: the hidden progress bar kept using the processor all the time the app was open. Now it only exists while a job runs.</li>
+          <li xml:lang="es">Corregido: la barra de progreso oculta gastaba procesador todo el tiempo que la app estaba abierta. Ahora solo existe mientras hay una tarea.</li>
+          <li xml:lang="fr">Corrigé : la barre de progression cachée utilisait le processeur tant que l'application était ouverte. Elle n'existe désormais que pendant une tâche.</li>
+          <li xml:lang="pt">Corrigido: a barra de progresso oculta gastava processador durante todo o tempo em que a aplicação estava aberta. Agora só existe enquanto há uma tarefa.</li>
+          <li xml:lang="de">Behoben: Der verborgene Fortschrittsbalken verbrauchte Prozessorzeit, solange die App geöffnet war. Jetzt gibt es ihn nur, während eine Aufgabe läuft.</li>
+          <li xml:lang="it">Corretto: la barra di avanzamento nascosta usava il processore per tutto il tempo in cui l'app era aperta. Ora esiste solo durante un'attività.</li>
+          <li xml:lang="ru">Исправлено: скрытая полоса выполнения нагружала процессор всё время, пока приложение было открыто. Теперь она существует только во время выполнения задачи.</li>
+          <li xml:lang="ro">Corectat: bara de progres ascunsă consuma procesor tot timpul cât aplicația era deschisă. Acum există doar cât timp rulează o sarcină.</li>
+          <li>Fixed: the progress bar shows the real progress of apt, Flatpak, AppImages and downloads. It was worked out by counting lines of text.</li>
+          <li xml:lang="es">Corregido: la barra de progreso muestra el avance real de apt, Flatpak, AppImage y descargas. Antes se calculaba contando líneas de texto.</li>
+          <li xml:lang="fr">Corrigé : la barre de progression montre l'avancement réel d'apt, de Flatpak, des AppImage et des téléchargements. Elle était calculée en comptant des lignes de texte.</li>
+          <li xml:lang="pt">Corrigido: a barra de progresso mostra o avanço real do apt, do Flatpak, das AppImage e das transferências. Antes era calculado contando linhas de texto.</li>
+          <li xml:lang="de">Behoben: Der Fortschrittsbalken zeigt den echten Fortschritt von apt, Flatpak, AppImages und Downloads. Bisher wurde er durch das Zählen von Textzeilen berechnet.</li>
+          <li xml:lang="it">Corretto: la barra di avanzamento mostra l'avanzamento reale di apt, Flatpak, AppImage e download. Prima era calcolato contando righe di testo.</li>
+          <li xml:lang="ru">Исправлено: полоса выполнения показывает реальный ход работы apt, Flatpak, AppImage и загрузок. Раньше он вычислялся по числу строк текста.</li>
+          <li xml:lang="ro">Corectat: bara de progres arată avansul real al apt, Flatpak, AppImage și al descărcărilor. Înainte era calculat numărând linii de text.</li>
+          <li>Fixed: Gaming did not recognize the Sway desktop and took it for Xfce when installing the gaming wallpapers.</li>
+          <li xml:lang="es">Corregido: Gaming no reconocía el escritorio Sway y lo trataba como Xfce al instalar los fondos de juegos.</li>
+          <li xml:lang="fr">Corrigé : Jeux ne reconnaissait pas le bureau Sway et le prenait pour Xfce lors de l'installation des fonds d'écran de jeux.</li>
+          <li xml:lang="pt">Corrigido: Gaming não reconhecia o ambiente Sway e tratava-o como Xfce ao instalar os fundos de jogos.</li>
+          <li xml:lang="de">Behoben: Gaming erkannte den Desktop Sway nicht und behandelte ihn beim Installieren der Gaming-Hintergründe wie Xfce.</li>
+          <li xml:lang="it">Corretto: Gaming non riconosceva il desktop Sway e lo trattava come Xfce durante l'installazione degli sfondi di gioco.</li>
+          <li xml:lang="ru">Исправлено: раздел «Игры» не распознавал рабочий стол Sway и принимал его за Xfce при установке игровых обоев.</li>
+          <li xml:lang="ro">Corectat: Gaming nu recunoștea desktopul Sway și îl trata ca Xfce la instalarea fundalurilor de jocuri.</li>
+          <li>Changed: the app no longer asks for the light or dark theme every 4 seconds. It follows the desktop when it says that its theme changed.</li>
+          <li xml:lang="es">Cambiado: la app ya no pregunta cada 4 segundos por el tema claro u oscuro. Sigue al escritorio cuando este avisa de que su tema ha cambiado.</li>
+          <li xml:lang="fr">Modifié : l'application ne demande plus le thème clair ou sombre toutes les 4 secondes. Elle suit le bureau lorsqu'il signale que son thème a changé.</li>
+          <li xml:lang="pt">Alterado: a aplicação já não pergunta pelo tema claro ou escuro a cada 4 segundos. Segue o ambiente de trabalho quando este avisa que o seu tema mudou.</li>
+          <li xml:lang="de">Geändert: Die App fragt nicht mehr alle 4 Sekunden nach dem hellen oder dunklen Design. Sie folgt dem Desktop, wenn dieser meldet, dass sich sein Design geändert hat.</li>
+          <li xml:lang="it">Modificato: l'app non chiede più il tema chiaro o scuro ogni 4 secondi. Segue il desktop quando questo avvisa che il suo tema è cambiato.</li>
+          <li xml:lang="ru">Изменено: приложение больше не запрашивает светлую или тёмную тему каждые 4 секунды. Оно следует за рабочим столом, когда тот сообщает о смене темы.</li>
+          <li xml:lang="ro">Modificat: aplicația nu mai întreabă la fiecare 4 secunde de tema deschisă sau închisă. Urmează desktopul atunci când acesta anunță că tema s-a schimbat.</li>
+          <li>Changed: the icons of the apps are stored at the size they need. They take some 20 MB less, all fill their place by the same amount, and those of Security and the Gaming optimizations are bigger.</li>
+          <li xml:lang="es">Cambiado: los iconos de las aplicaciones se guardan al tamaño que necesitan. Ocupan unos 20 MB menos, todos llenan su hueco por igual y los de Seguridad y las optimizaciones de Gaming son más grandes.</li>
+          <li xml:lang="fr">Modifié : les icônes des applications sont enregistrées à la taille nécessaire. Elles occupent environ 20 Mo de moins, remplissent toutes leur place de la même façon, et celles de Sécurité et des optimisations de Jeux sont plus grandes.</li>
+          <li xml:lang="pt">Alterado: os ícones das aplicações são guardados no tamanho necessário. Ocupam cerca de 20 MB menos, todos preenchem o seu espaço por igual e os de Segurança e das otimizações de Gaming são maiores.</li>
+          <li xml:lang="de">Geändert: Die Symbole der Anwendungen werden in der benötigten Größe gespeichert. Sie belegen rund 20 MB weniger, füllen ihren Platz alle gleich aus, und die von Sicherheit und den Gaming-Optimierungen sind größer.</li>
+          <li xml:lang="it">Modificato: le icone delle applicazioni sono salvate alla dimensione necessaria. Occupano circa 20 MB in meno, riempiono tutte il proprio spazio allo stesso modo e quelle di Sicurezza e delle ottimizzazioni di Gaming sono più grandi.</li>
+          <li xml:lang="ru">Изменено: значки приложений хранятся в нужном размере. Они занимают примерно на 20 МБ меньше, одинаково заполняют своё место, а значки «Безопасности» и оптимизаций раздела «Игры» стали крупнее.</li>
+          <li xml:lang="ro">Modificat: pictogramele aplicațiilor sunt salvate la dimensiunea necesară. Ocupă cu circa 20 MB mai puțin, toate își umplu locul la fel, iar cele din Securitate și ale optimizărilor din Gaming sunt mai mari.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.1-4" date="2026-12-21">
       <description>
         <p>The NVIDIA drivers 550, 580, 590, 610 and 620 build on Linux 7.4 with the patches of nvidia-patches 1.7.2.</p>
@@ -400,31 +470,23 @@
     </release>
     <release version="3.0.1" date="2026-12-11">
       <description>
-        <p>The banners at the top of the pages no longer show colored stripes with WebKitGTK 2.54.</p>
-        <p xml:lang="es">Los banners de la parte superior de las páginas ya no muestran rayas de colores con WebKitGTK 2.54.</p>
-        <p xml:lang="fr">Les bannières en haut des pages n'affichent plus de bandes de couleur avec WebKitGTK 2.54.</p>
-        <p xml:lang="pt">As faixas no topo das páginas já não mostram riscas coloridas com o WebKitGTK 2.54.</p>
-        <p xml:lang="de">Die Banner oben auf den Seiten zeigen mit WebKitGTK 2.54 keine farbigen Streifen mehr.</p>
-        <p xml:lang="it">I banner in cima alle pagine non mostrano più strisce colorate con WebKitGTK 2.54.</p>
-        <p xml:lang="ru">Баннеры в верхней части страниц больше не показывают цветные полосы с WebKitGTK 2.54.</p>
-        <p xml:lang="ro">Bannerele din partea de sus a paginilor nu mai afișează dungi colorate cu WebKitGTK 2.54.</p>
+        <p>The banners at the top of the pages have a solid color under their picture.</p>
+        <p xml:lang="es">Los banners de la parte superior de las páginas tienen un color sólido bajo su imagen.</p>
+        <p xml:lang="fr">Les bannières en haut des pages ont une couleur unie sous leur image.</p>
+        <p xml:lang="pt">As faixas no topo das páginas têm uma cor sólida por baixo da imagem.</p>
+        <p xml:lang="de">Die Banner oben auf den Seiten haben eine feste Farbe unter ihrem Bild.</p>
+        <p xml:lang="it">I banner in cima alle pagine hanno un colore pieno sotto l'immagine.</p>
+        <p xml:lang="ru">Под изображением баннеров в верхней части страниц есть сплошной цвет.</p>
+        <p xml:lang="ro">Bannerele din partea de sus a paginilor au o culoare plină sub imagine.</p>
         <ul>
-          <li>Fixed: the banners of Home, Software, Drivers, Kernels, Security, Recommended, Customization and Gaming could show colored horizontal stripes with WebKitGTK 2.54.</li>
-          <li>Every banner now has a solid color under its picture, as in the other Soplos apps, so WebKitGTK paints it whole. The look is the same as before.</li>
-          <li xml:lang="es">Corregido: los banners de Inicio, Software, Drivers, Kernels, Seguridad, Recomendados, Personalización y Gaming podían mostrar rayas horizontales de colores con WebKitGTK 2.54.</li>
-          <li xml:lang="es">Cada banner tiene ahora un color sólido bajo su imagen, como en las demás apps de Soplos, y WebKitGTK lo pinta entero. El aspecto es el mismo que antes.</li>
-          <li xml:lang="fr">Corrigé : les bannières d'Accueil, Logiciels, Pilotes, Noyaux, Sécurité, Recommandés, Personnalisation et Jeux pouvaient afficher des bandes horizontales de couleur avec WebKitGTK 2.54.</li>
-          <li xml:lang="fr">Chaque bannière a désormais une couleur unie sous son image, comme dans les autres applications Soplos, et WebKitGTK la dessine en entier. L'apparence reste la même.</li>
-          <li xml:lang="pt">Corrigido: as faixas de Início, Software, Drivers, Kernels, Segurança, Recomendados, Personalização e Gaming podiam mostrar riscas horizontais coloridas com o WebKitGTK 2.54.</li>
-          <li xml:lang="pt">Cada faixa tem agora uma cor sólida por baixo da imagem, como nas outras aplicações Soplos, e o WebKitGTK desenha-a inteira. O aspeto é o mesmo de antes.</li>
-          <li xml:lang="de">Behoben: Die Banner von Start, Software, Treiber, Kernel, Sicherheit, Empfohlen, Anpassung und Gaming konnten mit WebKitGTK 2.54 farbige waagerechte Streifen zeigen.</li>
-          <li xml:lang="de">Jedes Banner hat jetzt eine feste Farbe unter seinem Bild, wie in den anderen Soplos-Apps, und WebKitGTK zeichnet es vollständig. Das Aussehen bleibt gleich.</li>
-          <li xml:lang="it">Risolto: i banner di Home, Software, Driver, Kernel, Sicurezza, Consigliati, Personalizzazione e Gaming potevano mostrare strisce orizzontali colorate con WebKitGTK 2.54.</li>
-          <li xml:lang="it">Ogni banner ha ora un colore pieno sotto l'immagine, come nelle altre app Soplos, e WebKitGTK lo disegna per intero. L'aspetto è lo stesso di prima.</li>
-          <li xml:lang="ru">Исправлено: баннеры разделов «Главная», «Программы», «Драйверы», «Ядра», «Безопасность», «Рекомендуемые», «Персонализация» и «Игры» могли показывать цветные горизонтальные полосы с WebKitGTK 2.54.</li>
-          <li xml:lang="ru">Теперь под изображением каждого баннера есть сплошной цвет, как в других приложениях Soplos, и WebKitGTK рисует его целиком. Внешний вид не изменился.</li>
-          <li xml:lang="ro">Corectat: bannerele din Acasă, Software, Drivere, Nuclee, Securitate, Recomandate, Personalizare și Gaming puteau afișa dungi orizontale colorate cu WebKitGTK 2.54.</li>
-          <li xml:lang="ro">Fiecare banner are acum o culoare plină sub imagine, ca în celelalte aplicații Soplos, iar WebKitGTK îl desenează întreg. Aspectul este același ca înainte.</li>
+          <li>Changed: the banners of Home, Software, Drivers, Kernels, Security, Recommended, Customization and Gaming have a solid color under their picture, as in the other Soplos apps. The look is the same as before.</li>
+          <li xml:lang="es">Cambiado: los banners de Inicio, Software, Drivers, Kernels, Seguridad, Recomendados, Personalización y Gaming tienen un color sólido bajo su imagen, como en las demás apps de Soplos. El aspecto es el mismo que antes.</li>
+          <li xml:lang="fr">Modifié : les bannières d'Accueil, Logiciels, Pilotes, Noyaux, Sécurité, Recommandés, Personnalisation et Jeux ont une couleur unie sous leur image, comme dans les autres applications Soplos. L'apparence reste la même.</li>
+          <li xml:lang="pt">Alterado: as faixas de Início, Software, Drivers, Kernels, Segurança, Recomendados, Personalização e Gaming têm uma cor sólida por baixo da imagem, como nas outras aplicações Soplos. O aspeto é o mesmo de antes.</li>
+          <li xml:lang="de">Geändert: Die Banner von Start, Software, Treiber, Kernel, Sicherheit, Empfohlen, Anpassung und Gaming haben eine feste Farbe unter ihrem Bild, wie in den anderen Soplos-Apps. Das Aussehen bleibt gleich.</li>
+          <li xml:lang="it">Modificato: i banner di Home, Software, Driver, Kernel, Sicurezza, Consigliati, Personalizzazione e Gaming hanno un colore pieno sotto l'immagine, come nelle altre app Soplos. L'aspetto è lo stesso di prima.</li>
+          <li xml:lang="ru">Изменено: под изображением баннеров разделов «Главная», «Программы», «Драйверы», «Ядра», «Безопасность», «Рекомендуемые», «Персонализация» и «Игры» есть сплошной цвет, как в других приложениях Soplos. Внешний вид не изменился.</li>
+          <li xml:lang="ro">Modificat: bannerele din Acasă, Software, Drivere, Nuclee, Securitate, Recomandate, Personalizare și Gaming au o culoare plină sub imagine, ca în celelalte aplicații Soplos. Aspectul este același ca înainte.</li>
         </ul>
       </description>
     </release>
