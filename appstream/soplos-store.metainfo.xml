@@ -326,6 +326,60 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-7" date="2026-12-24">
+      <description>
+        <p>Packages that are no application can be found too, the progress is real and the Store does less work.</p>
+        <p xml:lang="es">También se encuentran los paquetes que no son aplicaciones, el progreso es real y la Store trabaja menos.</p>
+        <p xml:lang="fr">Les paquets qui ne sont pas des applications sont aussi trouvés, la progression est réelle et la Store travaille moins.</p>
+        <p xml:lang="pt">Também se encontram os pacotes que não são aplicações, o progresso é real e a Store trabalha menos.</p>
+        <p xml:lang="de">Auch Pakete, die keine Apps sind, werden gefunden, der Fortschritt ist echt und der Store arbeitet weniger.</p>
+        <p xml:lang="it">Si trovano anche i pacchetti che non sono applicazioni, l’avanzamento è reale e lo Store lavora meno.</p>
+        <p xml:lang="ru">Теперь находятся и пакеты, которые не являются приложениями, прогресс настоящий, а Store меньше нагружает систему.</p>
+        <p xml:lang="ro">Se găsesc și pachetele care nu sunt aplicații, progresul este real, iar Store lucrează mai puțin.</p>
+        <ul>
+          <li>New: the search also finds packages that are no application, such as soplos-icons, themes or terminal tools, in a section of their own.</li>
+          <li xml:lang="es">Nuevo: la búsqueda también encuentra paquetes que no son aplicaciones, como soplos-icons, temas o herramientas de terminal, en su propio apartado.</li>
+          <li xml:lang="fr">Nouveau : la recherche trouve aussi les paquets qui ne sont pas des applications, comme soplos-icons, des thèmes ou des outils de terminal, dans leur propre section.</li>
+          <li xml:lang="pt">Novo: a pesquisa também encontra pacotes que não são aplicações, como soplos-icons, temas ou ferramentas de terminal, numa secção própria.</li>
+          <li xml:lang="de">Neu: Die Suche findet auch Pakete, die keine Apps sind, etwa soplos-icons, Designs oder Terminalwerkzeuge, in einem eigenen Abschnitt.</li>
+          <li xml:lang="it">Novità: la ricerca trova anche i pacchetti che non sono applicazioni, come soplos-icons, temi o strumenti da terminale, in una sezione propria.</li>
+          <li xml:lang="ru">Новое: поиск находит и пакеты, которые не являются приложениями, например soplos-icons, темы или инструменты терминала, в отдельном разделе.</li>
+          <li xml:lang="ro">Nou: căutarea găsește și pachete care nu sunt aplicații, precum soplos-icons, teme sau unelte de terminal, într-o secțiune proprie.</li>
+          <li>New: before uninstalling an app or package from APT, the Store shows what else would be removed, and protects what the system needs.</li>
+          <li xml:lang="es">Nuevo: antes de desinstalar una app o un paquete de APT, la Store muestra qué más se quitaría y protege lo que el sistema necesita.</li>
+          <li xml:lang="fr">Nouveau : avant de désinstaller une application ou un paquet APT, la Store montre ce qui serait aussi supprimé et protège ce dont le système a besoin.</li>
+          <li xml:lang="pt">Novo: antes de desinstalar uma aplicação ou um pacote do APT, a Store mostra o que mais seria removido e protege o que o sistema precisa.</li>
+          <li xml:lang="de">Neu: Vor dem Deinstallieren einer App oder eines Pakets aus APT zeigt der Store, was sonst noch entfernt würde, und schützt, was das System braucht.</li>
+          <li xml:lang="it">Novità: prima di disinstallare un’app o un pacchetto di APT, lo Store mostra cos’altro verrebbe rimosso e protegge ciò che serve al sistema.</li>
+          <li xml:lang="ru">Новое: перед удалением приложения или пакета APT Store показывает, что ещё будет удалено, и защищает то, что нужно системе.</li>
+          <li xml:lang="ro">Nou: înainte de a dezinstala o aplicație sau un pachet din APT, Store arată ce altceva ar fi eliminat și protejează ce îi trebuie sistemului.</li>
+          <li>New: the bar at the bottom shows the real progress with APT, Flatpak and AppImage.</li>
+          <li xml:lang="es">Nuevo: la barra inferior muestra el progreso real con APT, Flatpak y AppImage.</li>
+          <li xml:lang="fr">Nouveau : la barre du bas montre la progression réelle avec APT, Flatpak et AppImage.</li>
+          <li xml:lang="pt">Novo: a barra inferior mostra o progresso real com APT, Flatpak e AppImage.</li>
+          <li xml:lang="de">Neu: Die Leiste unten zeigt den echten Fortschritt bei APT, Flatpak und AppImage.</li>
+          <li xml:lang="it">Novità: la barra in basso mostra l’avanzamento reale con APT, Flatpak e AppImage.</li>
+          <li xml:lang="ru">Новое: нижняя полоса показывает настоящий прогресс для APT, Flatpak и AppImage.</li>
+          <li xml:lang="ro">Nou: bara de jos arată progresul real cu APT, Flatpak și AppImage.</li>
+          <li>Optimized: carousels, icons and screenshots only load when they are seen, and settings no longer make the window wait.</li>
+          <li xml:lang="es">Optimizado: los carruseles, iconos y capturas solo se cargan cuando se ven, y los ajustes ya no hacen esperar a la ventana.</li>
+          <li xml:lang="fr">Optimisé : les carrousels, icônes et captures ne se chargent que lorsqu’ils sont visibles, et les réglages ne font plus attendre la fenêtre.</li>
+          <li xml:lang="pt">Otimizado: os carrosséis, ícones e capturas só são carregados quando se veem, e as definições já não fazem a janela esperar.</li>
+          <li xml:lang="de">Optimiert: Karussells, Symbole und Bildschirmfotos werden erst geladen, wenn sie zu sehen sind, und Einstellungen halten das Fenster nicht mehr auf.</li>
+          <li xml:lang="it">Ottimizzato: caroselli, icone e schermate si caricano solo quando si vedono, e le impostazioni non fanno più attendere la finestra.</li>
+          <li xml:lang="ru">Оптимизировано: карусели, значки и снимки экрана загружаются, только когда их видно, а настройки больше не задерживают окно.</li>
+          <li xml:lang="ro">Optimizat: caruselele, pictogramele și capturile se încarcă doar când se văd, iar setările nu mai țin fereastra în așteptare.</li>
+          <li>Optimized: the light or dark theme of the desktop is followed at once, without asking for it every 4 seconds.</li>
+          <li xml:lang="es">Optimizado: el tema claro u oscuro del escritorio se sigue al momento, sin preguntarlo cada 4 segundos.</li>
+          <li xml:lang="fr">Optimisé : le thème clair ou sombre du bureau est suivi immédiatement, sans le demander toutes les 4 secondes.</li>
+          <li xml:lang="pt">Otimizado: o tema claro ou escuro do ambiente de trabalho é seguido de imediato, sem o perguntar a cada 4 segundos.</li>
+          <li xml:lang="de">Optimiert: Dem hellen oder dunklen Design des Desktops wird sofort gefolgt, ohne alle 4 Sekunden danach zu fragen.</li>
+          <li xml:lang="it">Ottimizzato: il tema chiaro o scuro del desktop viene seguito subito, senza chiederlo ogni 4 secondi.</li>
+          <li xml:lang="ru">Оптимизировано: светлая или тёмная тема рабочего стола применяется сразу, без запроса каждые 4 секунды.</li>
+          <li xml:lang="ro">Optimizat: tema deschisă sau închisă a desktopului este urmată imediat, fără a o întreba la fiecare 4 secunde.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-6" date="2026-12-22">
       <description>
         <p>Going back from an app to the search shows the results again.</p>
