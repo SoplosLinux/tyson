@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261224T051836
+Time: 20261224T053852
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -5054,6 +5054,18 @@ Screenshots:
       width: 1000
       height: 760
 Releases:
+  - version: "3.0.0-6"
+    type: stable
+    unix-timestamp: 1798070400
+    description:
+      C: "<p>The app does less work while idle and follows the light or dark theme at once.</p><ul><li>Optimized: the app no longer asks for the light or dark theme every 4 seconds. It follows the desktop when it says that its theme changed.</li><li>Optimized: the icon of the About window is stored at the size it needs.</li></ul>"
+      de: "<p>Die App arbeitet im Leerlauf weniger und folgt dem hellen oder dunklen Design sofort.</p><ul><li>Optimiert: Die App fragt nicht mehr alle 4 Sekunden nach dem hellen oder dunklen Design. Sie folgt dem Desktop, wenn dieser meldet, dass sich sein Design geändert hat.</li><li>Optimiert: Das Symbol des Info-Fensters wird in der benötigten Größe gespeichert.</li></ul>"
+      es: "<p>La app trabaja menos en reposo y sigue al momento el tema claro u oscuro.</p><ul><li>Optimizado: la app ya no pregunta cada 4 segundos por el tema claro u oscuro. Sigue al escritorio cuando este avisa de que su tema ha cambiado.</li><li>Optimizado: el icono de la ventana Acerca de se guarda al tamaño que necesita.</li></ul>"
+      fr: "<p>L’application travaille moins au repos et suit immédiatement le thème clair ou sombre.</p><ul><li>Optimisé : l’application ne demande plus le thème clair ou sombre toutes les 4 secondes. Elle suit le bureau lorsqu’il signale que son thème a changé.</li><li>Optimisé : l’icône de la fenêtre À propos est enregistrée à la taille nécessaire.</li></ul>"
+      it: "<p>L’app lavora meno a riposo e segue subito il tema chiaro o scuro.</p><ul><li>Ottimizzato: l’app non chiede più il tema chiaro o scuro ogni 4 secondi. Segue il desktop quando questo avvisa che il suo tema è cambiato.</li><li>Ottimizzato: l’icona della finestra Informazioni è salvata alla dimensione necessaria.</li></ul>"
+      pt: "<p>A aplicação trabalha menos em repouso e segue de imediato o tema claro ou escuro.</p><ul><li>Otimizado: a aplicação já não pergunta pelo tema claro ou escuro a cada 4 segundos. Segue o ambiente de trabalho quando este avisa que o seu tema mudou.</li><li>Otimizado: o ícone da janela Acerca de é guardado no tamanho necessário.</li></ul>"
+      ro: "<p>Aplicația lucrează mai puțin în repaus și urmează imediat tema deschisă sau închisă.</p><ul><li>Optimizat: aplicația nu mai întreabă la fiecare 4 secunde de tema deschisă sau închisă. Urmează desktopul atunci când acesta anunță că tema s-a schimbat.</li><li>Optimizat: pictograma ferestrei Despre este salvată la dimensiunea necesară.</li></ul>"
+      ru: "<p>Приложение меньше работает в простое и сразу следует за светлой или тёмной темой.</p><ul><li>Оптимизировано: приложение больше не запрашивает светлую или тёмную тему каждые 4 секунды. Оно следует за рабочим столом, когда тот сообщает о смене темы.</li><li>Оптимизировано: значок окна «О программе» хранится в нужном размере.</li></ul>"
   - version: "3.0.0-5"
     type: stable
     unix-timestamp: 1797552000

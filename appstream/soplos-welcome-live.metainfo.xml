@@ -220,6 +220,36 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-6" date="2026-12-24">
+      <description>
+        <p>The app does less work while idle and follows the light or dark theme at once.</p>
+        <p xml:lang="es">La app trabaja menos en reposo y sigue al momento el tema claro u oscuro.</p>
+        <p xml:lang="fr">L’application travaille moins au repos et suit immédiatement le thème clair ou sombre.</p>
+        <p xml:lang="pt">A aplicação trabalha menos em repouso e segue de imediato o tema claro ou escuro.</p>
+        <p xml:lang="de">Die App arbeitet im Leerlauf weniger und folgt dem hellen oder dunklen Design sofort.</p>
+        <p xml:lang="it">L’app lavora meno a riposo e segue subito il tema chiaro o scuro.</p>
+        <p xml:lang="ro">Aplicația lucrează mai puțin în repaus și urmează imediat tema deschisă sau închisă.</p>
+        <p xml:lang="ru">Приложение меньше работает в простое и сразу следует за светлой или тёмной темой.</p>
+        <ul>
+          <li>Optimized: the app no longer asks for the light or dark theme every 4 seconds. It follows the desktop when it says that its theme changed.</li>
+          <li xml:lang="es">Optimizado: la app ya no pregunta cada 4 segundos por el tema claro u oscuro. Sigue al escritorio cuando este avisa de que su tema ha cambiado.</li>
+          <li xml:lang="fr">Optimisé : l’application ne demande plus le thème clair ou sombre toutes les 4 secondes. Elle suit le bureau lorsqu’il signale que son thème a changé.</li>
+          <li xml:lang="pt">Otimizado: a aplicação já não pergunta pelo tema claro ou escuro a cada 4 segundos. Segue o ambiente de trabalho quando este avisa que o seu tema mudou.</li>
+          <li xml:lang="de">Optimiert: Die App fragt nicht mehr alle 4 Sekunden nach dem hellen oder dunklen Design. Sie folgt dem Desktop, wenn dieser meldet, dass sich sein Design geändert hat.</li>
+          <li xml:lang="it">Ottimizzato: l’app non chiede più il tema chiaro o scuro ogni 4 secondi. Segue il desktop quando questo avvisa che il suo tema è cambiato.</li>
+          <li xml:lang="ro">Optimizat: aplicația nu mai întreabă la fiecare 4 secunde de tema deschisă sau închisă. Urmează desktopul atunci când acesta anunță că tema s-a schimbat.</li>
+          <li xml:lang="ru">Оптимизировано: приложение больше не запрашивает светлую или тёмную тему каждые 4 секунды. Оно следует за рабочим столом, когда тот сообщает о смене темы.</li>
+          <li>Optimized: the icon of the About window is stored at the size it needs.</li>
+          <li xml:lang="es">Optimizado: el icono de la ventana Acerca de se guarda al tamaño que necesita.</li>
+          <li xml:lang="fr">Optimisé : l’icône de la fenêtre À propos est enregistrée à la taille nécessaire.</li>
+          <li xml:lang="pt">Otimizado: o ícone da janela Acerca de é guardado no tamanho necessário.</li>
+          <li xml:lang="de">Optimiert: Das Symbol des Info-Fensters wird in der benötigten Größe gespeichert.</li>
+          <li xml:lang="it">Ottimizzato: l’icona della finestra Informazioni è salvata alla dimensione necessaria.</li>
+          <li xml:lang="ro">Optimizat: pictograma ferestrei Despre este salvată la dimensiunea necesară.</li>
+          <li xml:lang="ru">Оптимизировано: значок окна «О программе» хранится в нужном размере.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-5" date="2026-12-18">
       <description>
         <p>The screen resolution card works on GNOME and on Xfce over Wayland.</p>
