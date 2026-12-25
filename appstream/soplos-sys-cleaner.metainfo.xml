@@ -213,6 +213,55 @@
   </developer>
 
   <releases>
+    <release version="3.0.0-2" date="2026-12-25">
+      <description>
+        <p>Faster and safer: temporary files in use are never cleaned, long lists are drawn in parts, the theme follows the desktop without asking it every few seconds, and Sway is recognised.</p>
+        <p xml:lang="es">Más rápido y más seguro: los archivos temporales en uso nunca se limpian, las listas largas se dibujan por partes, el tema sigue al escritorio sin preguntarle cada pocos segundos y se reconoce Sway.</p>
+        <p xml:lang="fr">Plus rapide et plus sûr : les fichiers temporaires en cours d'utilisation ne sont jamais nettoyés, les longues listes sont dessinées par parties, le thème suit le bureau sans l'interroger toutes les quelques secondes et Sway est reconnu.</p>
+        <p xml:lang="de">Schneller und sicherer: Temporäre Dateien in Benutzung werden nie bereinigt, lange Listen werden in Teilen gezeichnet, das Design folgt der Arbeitsumgebung, ohne sie alle paar Sekunden abzufragen, und Sway wird erkannt.</p>
+        <p xml:lang="pt">Mais rápido e mais seguro: os ficheiros temporários em uso nunca são limpos, as listas longas são desenhadas por partes, o tema segue o ambiente de trabalho sem o consultar a cada poucos segundos e o Sway é reconhecido.</p>
+        <p xml:lang="it">Più veloce e più sicuro: i file temporanei in uso non vengono mai puliti, gli elenchi lunghi vengono disegnati a parti, il tema segue il desktop senza interrogarlo ogni pochi secondi e Sway viene riconosciuto.</p>
+        <p xml:lang="ro">Mai rapid și mai sigur: fișierele temporare în uz nu sunt curățate niciodată, listele lungi sunt desenate pe părți, tema urmează desktopul fără a-l întreba la fiecare câteva secunde, iar Sway este recunoscut.</p>
+        <p xml:lang="ru">Быстрее и безопаснее: используемые временные файлы никогда не очищаются, длинные списки рисуются по частям, тема следует за рабочим столом без опроса каждые несколько секунд, а Sway распознаётся.</p>
+        <ul>
+          <li>Optimized: each category appears as soon as it is read, long lists such as Installed apps or History are drawn as the page scrolls, and the window no longer starts programs every few seconds to learn the theme.</li>
+          <li xml:lang="es">Optimizado: cada categoría aparece en cuanto se lee, las listas largas como Aplicaciones instaladas o Historial se dibujan al desplazar la página y la ventana ya no lanza programas cada pocos segundos para conocer el tema.</li>
+          <li xml:lang="fr">Optimisé : chaque catégorie apparaît dès qu'elle est lue, les longues listes comme Applications installées ou Historique sont dessinées au fil du défilement et la fenêtre ne lance plus de programmes toutes les quelques secondes pour connaître le thème.</li>
+          <li xml:lang="de">Optimiert: Jede Kategorie erscheint, sobald sie gelesen ist, lange Listen wie Installierte Apps oder Verlauf werden beim Scrollen gezeichnet, und das Fenster startet nicht mehr alle paar Sekunden Programme, um das Design zu erfahren.</li>
+          <li xml:lang="pt">Otimizado: cada categoria aparece assim que é lida, as listas longas como Aplicações instaladas ou Histórico são desenhadas ao deslocar a página e a janela já não lança programas a cada poucos segundos para saber o tema.</li>
+          <li xml:lang="it">Ottimizzato: ogni categoria appare appena viene letta, gli elenchi lunghi come App installate o Cronologia vengono disegnati scorrendo la pagina e la finestra non avvia più programmi ogni pochi secondi per conoscere il tema.</li>
+          <li xml:lang="ro">Optimizat: fiecare categorie apare imediat ce este citită, listele lungi precum Aplicații instalate sau Istoricul sunt desenate la derularea paginii, iar fereastra nu mai pornește programe la fiecare câteva secunde pentru a afla tema.</li>
+          <li xml:lang="ru">Оптимизировано: каждая категория появляется сразу после чтения, длинные списки, такие как установленные приложения или история, рисуются по мере прокрутки, а окно больше не запускает программы каждые несколько секунд, чтобы узнать тему.</li>
+
+          <li>Fixed: temporary files that a running program uses are shown locked and are never cleaned, however old they are. It is checked again right before deleting.</li>
+          <li xml:lang="es">Corregido: los archivos temporales que usa un programa en marcha salen bloqueados y nunca se limpian, por antiguos que sean. Se comprueba otra vez justo antes de borrar.</li>
+          <li xml:lang="fr">Corrigé : les fichiers temporaires utilisés par un programme en cours d'exécution apparaissent verrouillés et ne sont jamais nettoyés, quel que soit leur âge. Une nouvelle vérification a lieu juste avant la suppression.</li>
+          <li xml:lang="de">Behoben: Temporäre Dateien, die ein laufendes Programm benutzt, werden gesperrt angezeigt und nie bereinigt, egal wie alt sie sind. Direkt vor dem Löschen wird es erneut geprüft.</li>
+          <li xml:lang="pt">Corrigido: os ficheiros temporários que um programa em execução usa aparecem bloqueados e nunca são limpos, por mais antigos que sejam. É verificado de novo mesmo antes de eliminar.</li>
+          <li xml:lang="it">Risolto: i file temporanei usati da un programma in esecuzione appaiono bloccati e non vengono mai puliti, per quanto vecchi siano. Viene verificato di nuovo subito prima di eliminare.</li>
+          <li xml:lang="ro">Corectat: fișierele temporare folosite de un program în execuție apar blocate și nu sunt curățate niciodată, oricât de vechi ar fi. Se verifică din nou chiar înainte de ștergere.</li>
+          <li xml:lang="ru">Исправлено: временные файлы, которые использует работающая программа, показываются заблокированными и никогда не очищаются, какими бы старыми они ни были. Это проверяется ещё раз прямо перед удалением.</li>
+
+          <li>Fixed: the packages the system needs are also refused by the part that runs as administrator, and what could not be deleted is no longer counted as freed.</li>
+          <li xml:lang="es">Corregido: la parte que se ejecuta como administrador también rechaza quitar los paquetes que el sistema necesita, y lo que no se pudo borrar ya no se cuenta como liberado.</li>
+          <li xml:lang="fr">Corrigé : la partie exécutée en tant qu'administrateur refuse aussi de supprimer les paquets dont le système a besoin, et ce qui n'a pas pu être supprimé n'est plus compté comme libéré.</li>
+          <li xml:lang="de">Behoben: Auch der Teil, der als Administrator läuft, verweigert das Entfernen der Pakete, die das System braucht, und was nicht gelöscht werden konnte, zählt nicht mehr als freigegeben.</li>
+          <li xml:lang="pt">Corrigido: a parte que é executada como administrador também recusa remover os pacotes de que o sistema precisa, e o que não foi possível eliminar já não é contado como libertado.</li>
+          <li xml:lang="it">Risolto: anche la parte eseguita come amministratore rifiuta di rimuovere i pacchetti necessari al sistema, e ciò che non è stato possibile eliminare non viene più conteggiato come liberato.</li>
+          <li xml:lang="ro">Corectat: și partea care rulează ca administrator refuză eliminarea pachetelor de care sistemul are nevoie, iar ceea ce nu a putut fi șters nu mai este socotit ca eliberat.</li>
+          <li xml:lang="ru">Исправлено: часть, работающая от имени администратора, тоже отказывается удалять нужные системе пакеты, а то, что не удалось удалить, больше не считается освобождённым.</li>
+
+          <li>Added: Sway is recognised.</li>
+          <li xml:lang="es">Añadido: se reconoce Sway.</li>
+          <li xml:lang="fr">Ajouté : Sway est reconnu.</li>
+          <li xml:lang="de">Hinzugefügt: Sway wird erkannt.</li>
+          <li xml:lang="pt">Adicionado: o Sway é reconhecido.</li>
+          <li xml:lang="it">Aggiunto: Sway viene riconosciuto.</li>
+          <li xml:lang="ro">Adăugat: Sway este recunoscut.</li>
+          <li xml:lang="ru">Добавлено: распознаётся Sway.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-1" date="2026-12-09">
       <description>
         <p>Advanced and basic programs share a new hero banner. Window controls float in the top-right corner, the basic footer shows the environment and cleaned version, and virtual machines use shared-memory WebKitGTK rendering to avoid blank or partially painted windows.</p>

@@ -859,19 +859,19 @@ Description: Software store for Soplos Linux
  Find, install, update and remove applications from APT, Flatpak, Snap and AppImages in one place.
 
 Package: soplos-sys-cleaner
-Version: 3.0.0-1
+Version: 3.0.0-2
 Architecture: amd64
-Installed-Size: 15301
+Installed-Size: 15418
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pkexec, apt, dpkg, systemd, pciutils, usbutils, kmod, dracut | initramfs-tools, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-sys-cleaner/soplos-sys-cleaner_3.0.0-1_amd64.deb
-Size: 7391476
-SHA256: 4d19cd5ac2ba53a28fc58d59d72437d86133664a10ceeab11d972a98e5e1abc1
-SHA1: 99635570526b6ac01f960f2dd7910ead88beb19e
-MD5sum: 83e666d20123d3fbf9e149a9f744a703
+Filename: pool/main/s/soplos-sys-cleaner/soplos-sys-cleaner_3.0.0-2_amd64.deb
+Size: 7441294
+SHA256: e776f269598b13eeb43bfab0e324dcb6862124dced0809d413bd81054cc3c09b
+SHA1: 0608c2fd889b03119b4f369cfa5439ec4a49511f
+MD5sum: 2e8031f2e446aff5b68d32e2008ae0cf
 Description: System cleaner and maintenance tool for Soplos Linux
  Scans and cleans APT cache, old kernels, unused drivers and firmware, orphaned packages, logs, temporary files, Flatpak/Snap leftovers and more, with a clear preview before anything is removed.
 
