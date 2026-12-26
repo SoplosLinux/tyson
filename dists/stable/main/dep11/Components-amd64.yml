@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261226T233219
+Time: 20261226T234713
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -2403,6 +2403,18 @@ Provides:
   binaries:
     - "soplos-panel"
 Releases:
+  - version: "3.0.0-4"
+    type: stable
+    unix-timestamp: 1798329600
+    description:
+      C: "<p>Soplos Sway Settings is now included in the catalog.</p><ul><li>Added Soplos Sway Settings to the Customize category, for the Sway desktop, with its screenshots and description.</li></ul>"
+      de: "<p>Soplos Sway Settings ist jetzt im Katalog enthalten.</p><ul><li>Soplos Sway Settings zur Kategorie Anpassen für den Sway-Desktop mit Bildschirmfotos und Beschreibung hinzugefügt.</li></ul>"
+      es: "<p>Soplos Sway Settings se incluye ahora en el catálogo.</p><ul><li>Añadido Soplos Sway Settings a la categoría Personalizar, para el escritorio Sway, con sus capturas y descripción.</li></ul>"
+      fr: "<p>Soplos Sway Settings est désormais inclus dans le catalogue.</p><ul><li>Ajout de Soplos Sway Settings à la catégorie Personnaliser, pour le bureau Sway, avec ses captures et sa description.</li></ul>"
+      it: "<p>Soplos Sway Settings è ora incluso nel catalogo.</p><ul><li>Aggiunto Soplos Sway Settings alla categoria Personalizza, per il desktop Sway, con schermate e descrizione.</li></ul>"
+      pt: "<p>O Soplos Sway Settings está agora incluído no catálogo.</p><ul><li>Adicionado o Soplos Sway Settings à categoria Personalizar, para o ambiente Sway, com as suas capturas e descrição.</li></ul>"
+      ro: "<p>Soplos Sway Settings este acum inclus în catalog.</p><ul><li>Soplos Sway Settings a fost adăugat în categoria Personalizare, pentru desktopul Sway, cu capturile și descrierea sa.</li></ul>"
+      ru: "<p>Soplos Sway Settings теперь включён в каталог.</p><ul><li>Soplos Sway Settings добавлен в категорию «Персонализация» для рабочего стола Sway со снимками экрана и описанием.</li></ul>"
   - version: "3.0.0-3"
     type: stable
     unix-timestamp: 1797638400
