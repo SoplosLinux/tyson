@@ -201,6 +201,82 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.1" date="2026-12-27">
+      <description>
+        <p>Fixes for the keyboard, the selection and images, and much faster long outputs.</p>
+        <p xml:lang="es">Correcciones del teclado, la selección y las imágenes, y salidas largas mucho más rápidas.</p>
+        <p xml:lang="fr">Corrections du clavier, de la sélection et des images, et longues sorties bien plus rapides.</p>
+        <p xml:lang="de">Korrekturen bei Tastatur, Auswahl und Bildern sowie deutlich schnellere lange Ausgaben.</p>
+        <p xml:lang="pt">Correções no teclado, na seleção e nas imagens, e saídas longas muito mais rápidas.</p>
+        <p xml:lang="it">Correzioni a tastiera, selezione e immagini, e output lunghi molto più veloci.</p>
+        <p xml:lang="ro">Corecturi pentru tastatură, selecție și imagini și ieșiri lungi mult mai rapide.</p>
+        <p xml:lang="ru">Исправления клавиатуры, выделения и изображений, а также намного более быстрый длинный вывод.</p>
+        <ul>
+          <li>The text adapts when the width of the window changes, also in the history.</li>
+          <li xml:lang="es">El texto se adapta al cambiar el ancho de la ventana, también en el historial.</li>
+          <li xml:lang="fr">Le texte s'adapte quand la largeur de la fenêtre change, y compris dans l'historique.</li>
+          <li xml:lang="de">Der Text passt sich an, wenn sich die Fensterbreite ändert, auch im Verlauf.</li>
+          <li xml:lang="pt">O texto adapta-se quando a largura da janela muda, também no histórico.</li>
+          <li xml:lang="it">Il testo si adatta quando cambia la larghezza della finestra, anche nella cronologia.</li>
+          <li xml:lang="ro">Textul se adaptează când se schimbă lățimea ferestrei, inclusiv în istoric.</li>
+          <li xml:lang="ru">Текст подстраивается при изменении ширины окна, в том числе в истории.</li>
+
+          <li>New scrollbar, lighter and always in its place.</li>
+          <li xml:lang="es">Nueva barra de desplazamiento, más ligera y siempre en su sitio.</li>
+          <li xml:lang="fr">Nouvelle barre de défilement, plus légère et toujours à sa place.</li>
+          <li xml:lang="de">Neue Bildlaufleiste, sparsamer und immer an der richtigen Stelle.</li>
+          <li xml:lang="pt">Nova barra de deslocamento, mais leve e sempre no sítio certo.</li>
+          <li xml:lang="it">Nuova barra di scorrimento, più leggera e sempre al suo posto.</li>
+          <li xml:lang="ro">Bară de derulare nouă, mai ușoară și mereu la locul ei.</li>
+          <li xml:lang="ru">Новая полоса прокрутки: легче и всегда на своём месте.</li>
+
+          <li>Switching windows with Alt+Tab no longer types tabs in the terminal.</li>
+          <li xml:lang="es">Cambiar de ventana con Alt+Tab ya no escribe tabulaciones en la terminal.</li>
+          <li xml:lang="fr">Changer de fenêtre avec Alt+Tab n'écrit plus de tabulations dans le terminal.</li>
+          <li xml:lang="de">Der Fensterwechsel mit Alt+Tab schreibt keine Tabulatoren mehr ins Terminal.</li>
+          <li xml:lang="pt">Mudar de janela com Alt+Tab já não escreve tabulações no terminal.</li>
+          <li xml:lang="it">Cambiare finestra con Alt+Tab non scrive più tabulazioni nel terminale.</li>
+          <li xml:lang="ro">Schimbarea ferestrei cu Alt+Tab nu mai scrie tabulatori în terminal.</li>
+          <li xml:lang="ru">Переключение окон по Alt+Tab больше не вводит табуляции в терминал.</li>
+
+          <li>The selection goes away when typing, pasting or clearing the screen.</li>
+          <li xml:lang="es">La selección desaparece al escribir, pegar o limpiar la pantalla.</li>
+          <li xml:lang="fr">La sélection disparaît lorsqu'on écrit, colle ou efface l'écran.</li>
+          <li xml:lang="de">Die Auswahl verschwindet beim Tippen, Einfügen oder Leeren des Bildschirms.</li>
+          <li xml:lang="pt">A seleção desaparece ao escrever, colar ou limpar o ecrã.</li>
+          <li xml:lang="it">La selezione scompare quando si scrive, si incolla o si pulisce lo schermo.</li>
+          <li xml:lang="ro">Selecția dispare când scrii, lipești sau cureți ecranul.</li>
+          <li xml:lang="ru">Выделение исчезает при вводе, вставке или очистке экрана.</li>
+
+          <li>Images are kept after leaving programs such as htop or btop.</li>
+          <li xml:lang="es">Las imágenes se conservan al salir de programas como htop o btop.</li>
+          <li xml:lang="fr">Les images sont conservées après avoir quitté des programmes comme htop ou btop.</li>
+          <li xml:lang="de">Bilder bleiben nach dem Beenden von Programmen wie htop oder btop erhalten.</li>
+          <li xml:lang="pt">As imagens mantêm-se ao sair de programas como o htop ou o btop.</li>
+          <li xml:lang="it">Le immagini restano dopo l'uscita da programmi come htop o btop.</li>
+          <li xml:lang="ro">Imaginile se păstrează după ieșirea din programe precum htop sau btop.</li>
+          <li xml:lang="ru">Изображения сохраняются после выхода из таких программ, как htop или btop.</li>
+
+          <li>The window appears already drawn, never empty.</li>
+          <li xml:lang="es">La ventana aparece ya dibujada, nunca vacía.</li>
+          <li xml:lang="fr">La fenêtre apparaît déjà dessinée, jamais vide.</li>
+          <li xml:lang="de">Das Fenster erscheint fertig gezeichnet, nie leer.</li>
+          <li xml:lang="pt">A janela aparece já desenhada, nunca vazia.</li>
+          <li xml:lang="it">La finestra appare già disegnata, mai vuota.</li>
+          <li xml:lang="ro">Fereastra apare deja desenată, niciodată goală.</li>
+          <li xml:lang="ru">Окно появляется уже отрисованным, а не пустым.</li>
+
+          <li>Very long outputs are faster and use far less memory.</li>
+          <li xml:lang="es">Las salidas muy largas son más rápidas y gastan mucha menos memoria.</li>
+          <li xml:lang="fr">Les très longues sorties sont plus rapides et consomment beaucoup moins de mémoire.</li>
+          <li xml:lang="de">Sehr lange Ausgaben sind schneller und brauchen deutlich weniger Speicher.</li>
+          <li xml:lang="pt">As saídas muito longas são mais rápidas e gastam muito menos memória.</li>
+          <li xml:lang="it">Gli output molto lunghi sono più veloci e usano molta meno memoria.</li>
+          <li xml:lang="ro">Ieșirile foarte lungi sunt mai rapide și folosesc mult mai puțină memorie.</li>
+          <li xml:lang="ru">Очень длинный вывод работает быстрее и занимает намного меньше памяти.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0" date="2026-12-19">
       <description>
         <p>First production release: a fast terminal with its own engine, in the style of the other Soplos 3.0 applications.</p>
