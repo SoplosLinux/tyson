@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261227T012940
+Time: 20261228T011226
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4196,6 +4196,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "3.0.0-2"
+    type: stable
+    unix-timestamp: 1798416000
+    description:
+      C: "<p>A new icon for Soplos Terminal.</p><ul><li>The icon follows the style of the other Soplos 3.0 applications and fills the whole space.</li><li>It is sharp at every size, from the menu to the dock.</li></ul>"
+      de: "<p>Ein neues Symbol für Soplos Terminal.</p><ul><li>Das Symbol folgt dem Stil der anderen Soplos-3.0-Anwendungen und füllt den ganzen Platz.</li><li>Es ist in jeder Größe scharf, vom Menü bis zum Dock.</li></ul>"
+      es: "<p>Un icono nuevo para Soplos Terminal.</p><ul><li>El icono sigue el estilo de las demás aplicaciones Soplos 3.0 y ocupa todo el espacio.</li><li>Se ve nítido en todos los tamaños, del menú al dock.</li></ul>"
+      fr: "<p>Une nouvelle icône pour Soplos Terminal.</p><ul><li>L'icône suit le style des autres applications Soplos 3.0 et occupe tout l'espace.</li><li>Elle est nette à toutes les tailles, du menu au dock.</li></ul>"
+      it: "<p>Una nuova icona per Soplos Terminal.</p><ul><li>L'icona segue lo stile delle altre applicazioni Soplos 3.0 e occupa tutto lo spazio.</li><li>È nitida a ogni dimensione, dal menu al dock.</li></ul>"
+      pt: "<p>Um ícone novo para o Soplos Terminal.</p><ul><li>O ícone segue o estilo das outras aplicações Soplos 3.0 e ocupa todo o espaço.</li><li>Fica nítido em todos os tamanhos, do menu à dock.</li></ul>"
+      ro: "<p>O pictogramă nouă pentru Soplos Terminal.</p><ul><li>Pictograma urmează stilul celorlalte aplicații Soplos 3.0 și ocupă tot spațiul.</li><li>Este clară la orice dimensiune, din meniu până în dock.</li></ul>"
+      ru: "<p>Новый значок для Soplos Terminal.</p><ul><li>Значок выполнен в стиле других приложений Soplos 3.0 и занимает всё пространство.</li><li>Он чёткий в любом размере, от меню до дока.</li></ul>"
   - version: "3.0.0-1"
     type: stable
     unix-timestamp: 1798329600
