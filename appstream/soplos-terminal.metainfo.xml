@@ -201,6 +201,73 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.0-3" date="2026-12-28">
+      <description>
+        <p>Better support for modern programs, lighter typing and two fixes.</p>
+        <p xml:lang="es">Mejor compatibilidad con programas modernos, escritura más ligera y dos correcciones.</p>
+        <p xml:lang="fr">Meilleure compatibilité avec les programmes récents, saisie plus légère et deux corrections.</p>
+        <p xml:lang="de">Bessere Unterstützung moderner Programme, leichteres Tippen und zwei Korrekturen.</p>
+        <p xml:lang="pt">Melhor compatibilidade com programas modernos, escrita mais leve e duas correções.</p>
+        <p xml:lang="it">Migliore compatibilità con i programmi moderni, digitazione più leggera e due correzioni.</p>
+        <p xml:lang="ro">Compatibilitate mai bună cu programele moderne, scriere mai ușoară și două corecturi.</p>
+        <p xml:lang="ru">Лучшая поддержка современных программ, более лёгкий ввод и два исправления.</p>
+        <ul>
+          <li>Programs such as editors can redraw the screen without flicker.</li>
+          <li xml:lang="es">Programas como los editores pueden redibujar la pantalla sin parpadeos.</li>
+          <li xml:lang="fr">Des programmes comme les éditeurs peuvent redessiner l'écran sans scintillement.</li>
+          <li xml:lang="de">Programme wie Editoren können den Bildschirm ohne Flackern neu zeichnen.</li>
+          <li xml:lang="pt">Programas como os editores podem redesenhar o ecrã sem cintilação.</li>
+          <li xml:lang="it">Programmi come gli editor possono ridisegnare lo schermo senza sfarfallio.</li>
+          <li xml:lang="ro">Programe precum editoarele pot redesena ecranul fără pâlpâire.</li>
+          <li xml:lang="ru">Такие программы, как редакторы, перерисовывают экран без мерцания.</li>
+
+          <li>Programs can copy to your clipboard, also over SSH, but cannot read it.</li>
+          <li xml:lang="es">Los programas pueden copiar a tu portapapeles, también por SSH, pero no leerlo.</li>
+          <li xml:lang="fr">Les programmes peuvent copier dans ton presse-papiers, aussi via SSH, mais pas le lire.</li>
+          <li xml:lang="de">Programme können in deine Zwischenablage kopieren, auch über SSH, sie aber nicht lesen.</li>
+          <li xml:lang="pt">Os programas podem copiar para a tua área de transferência, também por SSH, mas não lê-la.</li>
+          <li xml:lang="it">I programmi possono copiare nei tuoi appunti, anche via SSH, ma non leggerli.</li>
+          <li xml:lang="ro">Programele pot copia în clipboardul tău, și prin SSH, dar nu îl pot citi.</li>
+          <li xml:lang="ru">Программы могут копировать в твой буфер обмена, в том числе по SSH, но не читать его.</li>
+
+          <li>Blinking text, colors changed by programs and the keyboard protocol of kitty.</li>
+          <li xml:lang="es">Texto parpadeante, colores cambiados por los programas y el protocolo de teclado de kitty.</li>
+          <li xml:lang="fr">Texte clignotant, couleurs modifiées par les programmes et protocole clavier de kitty.</li>
+          <li xml:lang="de">Blinkender Text, von Programmen geänderte Farben und das Tastaturprotokoll von kitty.</li>
+          <li xml:lang="pt">Texto intermitente, cores alteradas pelos programas e o protocolo de teclado do kitty.</li>
+          <li xml:lang="it">Testo lampeggiante, colori modificati dai programmi e protocollo di tastiera di kitty.</li>
+          <li xml:lang="ro">Text care clipește, culori schimbate de programe și protocolul de tastatură kitty.</li>
+          <li xml:lang="ru">Мигающий текст, изменение цветов программами и клавиатурный протокол kitty.</li>
+
+          <li>Less work for each key you type and for the screen updates.</li>
+          <li xml:lang="es">Menos trabajo en cada tecla que escribes y al actualizar la pantalla.</li>
+          <li xml:lang="fr">Moins de travail à chaque touche que tu tapes et à la mise à jour de l'écran.</li>
+          <li xml:lang="de">Weniger Arbeit bei jeder Taste, die du tippst, und beim Aktualisieren des Bildschirms.</li>
+          <li xml:lang="pt">Menos trabalho em cada tecla que escreves e na atualização do ecrã.</li>
+          <li xml:lang="it">Meno lavoro a ogni tasto che premi e nell'aggiornamento dello schermo.</li>
+          <li xml:lang="ro">Mai puțină muncă la fiecare tastă apăsată și la actualizarea ecranului.</li>
+          <li xml:lang="ru">Меньше работы при каждом нажатии клавиши и при обновлении экрана.</li>
+
+          <li>You can scroll back through the whole output of apt while it shows its progress bar.</li>
+          <li xml:lang="es">Puedes subir por toda la salida de apt mientras muestra su barra de progreso.</li>
+          <li xml:lang="fr">Tu peux remonter toute la sortie d'apt pendant qu'il affiche sa barre de progression.</li>
+          <li xml:lang="de">Du kannst durch die ganze Ausgabe von apt zurückblättern, während es seinen Fortschrittsbalken zeigt.</li>
+          <li xml:lang="pt">Podes recuar por toda a saída do apt enquanto mostra a barra de progresso.</li>
+          <li xml:lang="it">Puoi scorrere all'indietro tutto l'output di apt mentre mostra la barra di avanzamento.</li>
+          <li xml:lang="ro">Poți derula înapoi toată ieșirea apt în timp ce își arată bara de progres.</li>
+          <li xml:lang="ru">Можно прокрутить весь вывод apt, пока он показывает индикатор выполнения.</li>
+
+          <li>The right-click menu stays inside the window.</li>
+          <li xml:lang="es">El menú del clic derecho se queda dentro de la ventana.</li>
+          <li xml:lang="fr">Le menu du clic droit reste dans la fenêtre.</li>
+          <li xml:lang="de">Das Rechtsklick-Menü bleibt im Fenster.</li>
+          <li xml:lang="pt">O menu do botão direito fica dentro da janela.</li>
+          <li xml:lang="it">Il menu del tasto destro resta dentro la finestra.</li>
+          <li xml:lang="ro">Meniul de la clic dreapta rămâne în fereastră.</li>
+          <li xml:lang="ru">Меню по правой кнопке остаётся внутри окна.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-2" date="2026-12-28">
       <description>
         <p>A new icon for Soplos Terminal.</p>

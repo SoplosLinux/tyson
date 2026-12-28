@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261228T011226
+Time: 20261228T040314
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4196,6 +4196,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "3.0.0-3"
+    type: stable
+    unix-timestamp: 1798416000
+    description:
+      C: "<p>Better support for modern programs, lighter typing and two fixes.</p><ul><li>Programs such as editors can redraw the screen without flicker.</li><li>Programs can copy to your clipboard, also over SSH, but cannot read it.</li><li>Blinking text, colors changed by programs and the keyboard protocol of kitty.</li><li>Less work for each key you type and for the screen updates.</li><li>You can scroll back through the whole output of apt while it shows its progress bar.</li><li>The right-click menu stays inside the window.</li></ul>"
+      de: "<p>Bessere Unterstützung moderner Programme, leichteres Tippen und zwei Korrekturen.</p><ul><li>Programme wie Editoren können den Bildschirm ohne Flackern neu zeichnen.</li><li>Programme können in deine Zwischenablage kopieren, auch über SSH, sie aber nicht lesen.</li><li>Blinkender Text, von Programmen geänderte Farben und das Tastaturprotokoll von kitty.</li><li>Weniger Arbeit bei jeder Taste, die du tippst, und beim Aktualisieren des Bildschirms.</li><li>Du kannst durch die ganze Ausgabe von apt zurückblättern, während es seinen Fortschrittsbalken zeigt.</li><li>Das Rechtsklick-Menü bleibt im Fenster.</li></ul>"
+      es: "<p>Mejor compatibilidad con programas modernos, escritura más ligera y dos correcciones.</p><ul><li>Programas como los editores pueden redibujar la pantalla sin parpadeos.</li><li>Los programas pueden copiar a tu portapapeles, también por SSH, pero no leerlo.</li><li>Texto parpadeante, colores cambiados por los programas y el protocolo de teclado de kitty.</li><li>Menos trabajo en cada tecla que escribes y al actualizar la pantalla.</li><li>Puedes subir por toda la salida de apt mientras muestra su barra de progreso.</li><li>El menú del clic derecho se queda dentro de la ventana.</li></ul>"
+      fr: "<p>Meilleure compatibilité avec les programmes récents, saisie plus légère et deux corrections.</p><ul><li>Des programmes comme les éditeurs peuvent redessiner l'écran sans scintillement.</li><li>Les programmes peuvent copier dans ton presse-papiers, aussi via SSH, mais pas le lire.</li><li>Texte clignotant, couleurs modifiées par les programmes et protocole clavier de kitty.</li><li>Moins de travail à chaque touche que tu tapes et à la mise à jour de l'écran.</li><li>Tu peux remonter toute la sortie d'apt pendant qu'il affiche sa barre de progression.</li><li>Le menu du clic droit reste dans la fenêtre.</li></ul>"
+      it: "<p>Migliore compatibilità con i programmi moderni, digitazione più leggera e due correzioni.</p><ul><li>Programmi come gli editor possono ridisegnare lo schermo senza sfarfallio.</li><li>I programmi possono copiare nei tuoi appunti, anche via SSH, ma non leggerli.</li><li>Testo lampeggiante, colori modificati dai programmi e protocollo di tastiera di kitty.</li><li>Meno lavoro a ogni tasto che premi e nell'aggiornamento dello schermo.</li><li>Puoi scorrere all'indietro tutto l'output di apt mentre mostra la barra di avanzamento.</li><li>Il menu del tasto destro resta dentro la finestra.</li></ul>"
+      pt: "<p>Melhor compatibilidade com programas modernos, escrita mais leve e duas correções.</p><ul><li>Programas como os editores podem redesenhar o ecrã sem cintilação.</li><li>Os programas podem copiar para a tua área de transferência, também por SSH, mas não lê-la.</li><li>Texto intermitente, cores alteradas pelos programas e o protocolo de teclado do kitty.</li><li>Menos trabalho em cada tecla que escreves e na atualização do ecrã.</li><li>Podes recuar por toda a saída do apt enquanto mostra a barra de progresso.</li><li>O menu do botão direito fica dentro da janela.</li></ul>"
+      ro: "<p>Compatibilitate mai bună cu programele moderne, scriere mai ușoară și două corecturi.</p><ul><li>Programe precum editoarele pot redesena ecranul fără pâlpâire.</li><li>Programele pot copia în clipboardul tău, și prin SSH, dar nu îl pot citi.</li><li>Text care clipește, culori schimbate de programe și protocolul de tastatură kitty.</li><li>Mai puțină muncă la fiecare tastă apăsată și la actualizarea ecranului.</li><li>Poți derula înapoi toată ieșirea apt în timp ce își arată bara de progres.</li><li>Meniul de la clic dreapta rămâne în fereastră.</li></ul>"
+      ru: "<p>Лучшая поддержка современных программ, более лёгкий ввод и два исправления.</p><ul><li>Такие программы, как редакторы, перерисовывают экран без мерцания.</li><li>Программы могут копировать в твой буфер обмена, в том числе по SSH, но не читать его.</li><li>Мигающий текст, изменение цветов программами и клавиатурный протокол kitty.</li><li>Меньше работы при каждом нажатии клавиши и при обновлении экрана.</li><li>Можно прокрутить весь вывод apt, пока он показывает индикатор выполнения.</li><li>Меню по правой кнопке остаётся внутри окна.</li></ul>"
   - version: "3.0.0-2"
     type: stable
     unix-timestamp: 1798416000
