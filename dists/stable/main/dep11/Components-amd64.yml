@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261230T185028
+Time: 20261230T191244
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -3245,6 +3245,18 @@ Screenshots:
       width: 1100
       height: 720
 Releases:
+  - version: "3.0.0-8"
+    type: stable
+    unix-timestamp: 1798588800
+    description:
+      C: "<p>Updates no longer stop when a package changes a configuration file: the Store asks you what to do.</p><ul><li>Fixed: an update, installation or uninstallation from APT failed when a package brought a new version of a configuration file that you had changed.</li><li>New: the Store shows the question of dpkg, to keep your file or install the new one, with a button to see the differences. Nothing is lost: the other version is saved beside the file.</li></ul>"
+      de: "<p>Updates bleiben nicht mehr stehen, wenn ein Paket eine Konfigurationsdatei ändert: Der Store fragt, was zu tun ist.</p><ul><li>Behoben: Ein Update, eine Installation oder Deinstallation über APT schlug fehl, wenn ein Paket eine neue Version einer von Ihnen geänderten Konfigurationsdatei mitbrachte.</li><li>Neu: Der Store zeigt die Frage von dpkg, die eigene Datei zu behalten oder die neue zu installieren, mit einer Schaltfläche für die Unterschiede. Es geht nichts verloren: Die andere Version wird neben der Datei gespeichert.</li></ul>"
+      es: "<p>Las actualizaciones ya no se detienen cuando un paquete cambia un archivo de configuración: la Store te pregunta qué hacer.</p><ul><li>Corregido: una actualización, instalación o desinstalación de APT fallaba cuando un paquete traía una versión nueva de un archivo de configuración que habías modificado.</li><li>Nuevo: la Store muestra la pregunta de dpkg, conservar tu archivo o instalar el nuevo, con un botón para ver las diferencias. No se pierde nada: la otra versión se guarda junto al archivo.</li></ul>"
+      fr: "<p>Les mises à jour ne s’arrêtent plus lorsqu’un paquet modifie un fichier de configuration : la Store vous demande quoi faire.</p><ul><li>Corrigé : une mise à jour, installation ou désinstallation APT échouait lorsqu’un paquet apportait une nouvelle version d’un fichier de configuration que vous aviez modifié.</li><li>Nouveau : la Store affiche la question de dpkg, garder votre fichier ou installer le nouveau, avec un bouton pour voir les différences. Rien n’est perdu : l’autre version est enregistrée à côté du fichier.</li></ul>"
+      it: "<p>Gli aggiornamenti non si fermano più quando un pacchetto modifica un file di configurazione: lo Store chiede cosa fare.</p><ul><li>Corretto: un aggiornamento, un’installazione o una disinstallazione di APT falliva quando un pacchetto portava una nuova versione di un file di configurazione che avevi modificato.</li><li>Novità: lo Store mostra la domanda di dpkg, tenere il tuo file o installare il nuovo, con un pulsante per vedere le differenze. Non si perde nulla: l’altra versione viene salvata accanto al file.</li></ul>"
+      pt: "<p>As atualizações já não param quando um pacote altera um ficheiro de configuração: a Store pergunta-lhe o que fazer.</p><ul><li>Corrigido: uma atualização, instalação ou desinstalação do APT falhava quando um pacote trazia uma versão nova de um ficheiro de configuração que tinha alterado.</li><li>Novo: a Store mostra a pergunta do dpkg, manter o seu ficheiro ou instalar o novo, com um botão para ver as diferenças. Nada se perde: a outra versão fica guardada junto ao ficheiro.</li></ul>"
+      ro: "<p>Actualizările nu se mai opresc când un pachet modifică un fișier de configurare: Store te întreabă ce să facă.</p><ul><li>Corectat: o actualizare, instalare sau dezinstalare din APT eșua când un pachet aducea o versiune nouă a unui fișier de configurare modificat de tine.</li><li>Nou: Store afișează întrebarea dpkg, să păstrezi fișierul tău sau să îl instalezi pe cel nou, cu un buton pentru a vedea diferențele. Nu se pierde nimic: cealaltă versiune se salvează lângă fișier.</li></ul>"
+      ru: "<p>Обновления больше не останавливаются, когда пакет меняет файл конфигурации: Store спрашивает, что делать.</p><ul><li>Исправлено: обновление, установка или удаление через APT завершались ошибкой, когда пакет приносил новую версию изменённого вами файла конфигурации.</li><li>Новое: Store показывает вопрос dpkg — оставить ваш файл или установить новый — с кнопкой для просмотра различий. Ничего не теряется: другая версия сохраняется рядом с файлом.</li></ul>"
   - version: "3.0.0-7"
     type: stable
     unix-timestamp: 1798070400
