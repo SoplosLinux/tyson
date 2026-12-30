@@ -276,6 +276,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.1-7" date="2026-12-30">
+      <description>
+        <p>The installed system no longer comes with the rar compressor; unrar stays.</p>
+        <p xml:lang="es">El sistema instalado ya no trae el compresor rar; unrar se queda.</p>
+        <p xml:lang="fr">Le système installé n’inclut plus le compresseur rar ; unrar reste.</p>
+        <p xml:lang="pt">O sistema instalado já não traz o compressor rar; o unrar fica.</p>
+        <p xml:lang="de">Das installierte System enthält den Kompressor rar nicht mehr; unrar bleibt.</p>
+        <p xml:lang="it">Il sistema installato non include più il compressore rar; unrar resta.</p>
+        <p xml:lang="ro">Sistemul instalat nu mai vine cu compresorul rar; unrar rămâne.</p>
+        <p xml:lang="ru">Установленная система больше не содержит архиватор rar; unrar остаётся.</p>
+        <ul>
+          <li>Changed: rar is removed from the installed system in every edition, because it is proprietary software; unrar stays, and anyone who wants to create RAR archives installs rar by hand.</li>
+          <li xml:lang="es">Cambiado: rar se elimina del sistema instalado en todas las ediciones, porque es software privativo; unrar se queda, y quien quiera crear archivos RAR instala rar a mano.</li>
+          <li xml:lang="fr">Modifié : rar est supprimé du système installé dans toutes les éditions, car c’est un logiciel propriétaire ; unrar reste, et qui veut créer des archives RAR installe rar à la main.</li>
+          <li xml:lang="pt">Alterado: o rar é removido do sistema instalado em todas as edições, por ser software proprietário; o unrar fica, e quem quiser criar arquivos RAR instala o rar à mão.</li>
+          <li xml:lang="de">Geändert: rar wird in allen Editionen vom installierten System entfernt, da es proprietäre Software ist; unrar bleibt, und wer RAR-Archive erstellen möchte, installiert rar von Hand.</li>
+          <li xml:lang="it">Modificato: rar viene rimosso dal sistema installato in tutte le edizioni, perché è software proprietario; unrar resta, e chi vuole creare archivi RAR installa rar a mano.</li>
+          <li xml:lang="ro">Modificat: rar este eliminat din sistemul instalat în toate edițiile, fiindcă este software proprietar; unrar rămâne, iar cine vrea să creeze arhive RAR instalează rar manual.</li>
+          <li xml:lang="ru">Изменено: rar удаляется из установленной системы во всех выпусках, так как это проприетарное ПО; unrar остаётся, а кто хочет создавать архивы RAR, устанавливает rar вручную.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.1-6" date="2026-12-24">
       <description>
         <p>The presentation shown during the installation runs more smoothly on old machines.</p>
