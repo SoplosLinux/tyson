@@ -220,19 +220,20 @@ Description: Kora Soplos icon themes (dark and light) for Soplos Linux.
  Build date: 2026-11-16
 
 Package: kuteditor
-Version: 2.75-1
+Version: 2.95-1
 Architecture: amd64
 Maintainer: Sergi Perich <info@soploslinux.com>
-Installed-Size: 16802
-Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), librnnoise0 (>= 0.2+ds), libsamplerate0 (>= 0.1.7), libstdc++6 (>= 11), libtag2 (>= 2.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), pipewire-jack, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qt-labs-platform, libqt6svg6
+Installed-Size: 17060
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), librnnoise0 (>= 0.2+ds), libsamplerate0 (>= 0.1.7), libstdc++6 (>= 11), libtag2 (>= 2.0), libwhisper1 (>= 1.8.2+dfsg), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), pipewire-jack, qml6-module-qtqml, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qt-labs-platform, libqt6svg6
+Recommends: curl, ffmpeg
 Homepage: https://github.com/ernestoacostame/kuteditor
 Priority: optional
 Section: sound
-Filename: pool/main/k/kuteditor/kuteditor_2.75-1_amd64.deb
-Size: 3912088
-SHA256: c5a51b190553d425fdc759bc26d4354e36112f7c22fe5fe54be7b2138097f8bf
-SHA1: 00c2c540e0203bbdbc95b2144ad9dc80b2be9de9
-MD5sum: 2404e9d4cd48eca4b9cac4413e75ee26
+Filename: pool/main/k/kuteditor/kuteditor_2.95-1_amd64.deb
+Size: 4007892
+SHA256: 73908cd0141a34122a41de685046ec8713d931af1275f733f1f9d131f5db8e9d
+SHA1: 6c09ad9d4c9034561a2645c1ee67c0ac96f29485
+MD5sum: 09d2e1fe80dd00f819ea01f38f97fe67
 Description: Native podcast editor with multitrack audio and chapters
  KutEditor is a Qt6/QML podcast editor with multitrack recording and
  editing, a per-track effects chain (compressor, limiter, equaliser,

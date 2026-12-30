@@ -6,56 +6,56 @@ Label: SoplosLinux
 Suite: stable
 Codename: stable
 Version: 1.0
-Date: Wed, 30 Dec 2026 19:12:44 UTC
+Date: Wed, 30 Dec 2026 20:04:49 UTC
 Architectures: amd64
 Components: main
 Description: Repositorio APT Oficial de Soplos Linux Tyson
 MD5Sum:
- 9c012368070f22d0b7df70b6363f6b8b 52648 main/binary-amd64/Packages
- 18bb7fcaafd9ae89613f91220f0e4d50 17601 main/binary-amd64/Packages.gz
+ c18b829bd24cbd099ff6ee473fe3717e 52702 main/binary-amd64/Packages
+ 5efa4be1e5b5b450af0c26dd676d0147 17630 main/binary-amd64/Packages.gz
  28a4f92c73b997be7d923c36571d475a 163 main/binary-amd64/Release
  b22cd46e88071657893656b9a10e5c76 9254094 main/Contents-amd64
  ed186ebd694f322764cc0b16a03dff3a 603759 main/Contents-amd64.gz
- 3a99febd38fed4648a8c84c288fe7384 678198 main/dep11/Components-amd64.yml
- 6ac865d57a4a861199858e87553b1446 203281 main/dep11/Components-amd64.yml.gz
- f92cdceef0244a8707cefc7c6407f2d3 81920 main/dep11/icons-48x48.tar
- cdaa1aa33c22161e5f66339057fca28d 112640 main/dep11/icons-64x64.tar
- 47f54f33653b90628ae1689aaa586ac8 296960 main/dep11/icons-128x128.tar
+ 01a13d88e3c0bd9d8ccb49be56669466 678198 main/dep11/Components-amd64.yml
+ d29e956daed9e4abeb1f848498c64a8c 203281 main/dep11/Components-amd64.yml.gz
+ ff058a1ebd2491fb592bc9471da66bca 81920 main/dep11/icons-48x48.tar
+ 6e5ea51fb2357704d290af9dc625528e 112640 main/dep11/icons-64x64.tar
+ f7f2473cc93cc9b42e8cb0594ea69fe3 296960 main/dep11/icons-128x128.tar
 SHA1:
- e062bb3c97e5b0d81220c073326f2382a7df4757 52648 main/binary-amd64/Packages
- a8dcd03ca2e6e26bdfefdce81ccbe9626b9bcc97 17601 main/binary-amd64/Packages.gz
+ ce2e062962a66372ae8e400a390ae6e95d44f320 52702 main/binary-amd64/Packages
+ aae42c6206256dab7703c5277b6564107730d9a7 17630 main/binary-amd64/Packages.gz
  fdfc34c88d9b3768cca0f724ad953c0fc0eabcc6 163 main/binary-amd64/Release
  97d19a782f32719a8e32d17d36b22cf47567597a 9254094 main/Contents-amd64
  70f8e1752ac07f64acfcf416fb4d5a509b6711a6 603759 main/Contents-amd64.gz
- 7deaa17617bd7e275ccd2416e4628dfa551aaa5a 678198 main/dep11/Components-amd64.yml
- 31803e21442bdc90843d8f7c19e58981b5a75f12 203281 main/dep11/Components-amd64.yml.gz
- bbabf403cc536a492e0314e076c9b92066e78140 81920 main/dep11/icons-48x48.tar
- 2a855b6aa00a6b7d7e93dd3c39f46bd76bd68729 112640 main/dep11/icons-64x64.tar
- ebedfba44b06f9cb0ba81730fe0c2759eb62f41e 296960 main/dep11/icons-128x128.tar
+ 284a15c56572dc1cf2500e18a13691a0c1e73dbd 678198 main/dep11/Components-amd64.yml
+ d1fb86e6f81f64cf1aac52e5402a84bc1d7958c5 203281 main/dep11/Components-amd64.yml.gz
+ f60ede3da2cc4389129465f48609d3b16e122366 81920 main/dep11/icons-48x48.tar
+ 7a45f91b51f883c17fe50538bab36e49268a1f02 112640 main/dep11/icons-64x64.tar
+ 31d3ba14c856b5eac780ca9d844b5c098b762ca6 296960 main/dep11/icons-128x128.tar
 SHA256:
- 89d08909b5825a380dbef523a051d5d1b637a4cfaf005a5c1f68716797cd5833 52648 main/binary-amd64/Packages
- 78bd35c349c219b3cbe3bb9de940e380c28b22299bf2df3bcac6ceee1e39a1bf 17601 main/binary-amd64/Packages.gz
+ aca0c049efddb90490d8c2a7ff694aac19a45b2949a1c242927ad1262d42702e 52702 main/binary-amd64/Packages
+ abb57a0997cdb9b05cd24bd05c8aeaab16373fc32a93a5f1eb65e3a71a724331 17630 main/binary-amd64/Packages.gz
  4d93d68ac0c23048f7b7b4cc35ae9930f6bbdc017ce28da0c2dda22abd5ad11e 163 main/binary-amd64/Release
  f11d07dc8ce1c18841b2d48f5561ac3a1f40a8c46f0363b0d4a91830691ad2f2 9254094 main/Contents-amd64
  cdc923445bac87399d2ffdb3b0f1bcd5b7f4394ecafe482e087f2def34a64ce6 603759 main/Contents-amd64.gz
- 68e3d095bfe319581788183fba35715cd8d390233d9f64d00dfc94c0a6d17501 678198 main/dep11/Components-amd64.yml
- 5086c12a55a718096f2f80931a3222c385af0167136b11a32650bbbe0e8d7023 203281 main/dep11/Components-amd64.yml.gz
- a30372c40621f48d518fb53a6be05548eefd18d9c8a3f170b75c5c8d05a53299 81920 main/dep11/icons-48x48.tar
- 0594b6ef40ad71eba7bbb0a61daf59b19f5729ebc13d2f7d2ebbc786b033f4bb 112640 main/dep11/icons-64x64.tar
- 95f502d573c65a204c472fc52f1c4f3cd7b7757effeb4a7e51ded1b0d1574d2d 296960 main/dep11/icons-128x128.tar
+ 3ce91402a290cba6301b06ab299e898d12b504009038ba05a84673b38d3721e3 678198 main/dep11/Components-amd64.yml
+ 68715d55b10efbfc86f8915482650b49617267b01738ea88f6b7b019580a9400 203281 main/dep11/Components-amd64.yml.gz
+ 1de06cd9e12f692168edfa4cf7fd68087f4c0439d2a12ab271f8b5c78ff610a2 81920 main/dep11/icons-48x48.tar
+ ae05a74e9d22a06f8a30c23293ede63b5a5c81b456cfee680a2ce31deec6bc78 112640 main/dep11/icons-64x64.tar
+ 2d6a1bebf45365b03c22d1e7b5eeea502f466dc2935f95384a9565e48d9a3f7a 296960 main/dep11/icons-128x128.tar
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEGfD0EIDZtAmGkhEmiEVBnx3uS2QFAms1V64ACgkQiEVBnx3u
-S2Tj0xAAomt21oFJb1GpBzDuFFsmivgL0ZINvFZ0YU2dIAdr9KL3TWogpNDQbG4h
-5lkr09joX6KXC8S+0AC/0JWqPW5/xS29vWieLOPerJoEjLovBw0Bb1lV+VEdis6h
-3reow7cArA6AWVnj3zpsbwc/zsb+qaaBkQc/d13hNSLpijUS4kiuQQhIg3khiAOT
-odRf/MxLGjFQmspWh2IQBw0WHK6RRmeiRZGBdhECcvpkRMXYX6qjqTuyPxpfJv6Z
-EL6oRiqdQ/iFRHy0qV5ZQ2I6i/NNJ9ec69EKde0nl6ThJmz8f7/UCHhe73AnfLR4
-GDdaJ/UZqEWHQVDCrPQsvWeZ3MKazc3QEHcayMjYAtUg00ZTyhimCEadsad9s94b
-8e6ep4UkA4UvOOsdS8aiq8lH/sNIL6utqhn0o/qPm7RjX2JLVaxxof1FCbpa9csb
-xh09WPpkTPxYIFJobM+tYdfBZcpzR2Ux9ITvgtldz/aooerWhBxw2JcsRz7t2f1O
-GZ0ZgSNykUreaJx09T4JPGC4QhYf16L9pwIXxDHb9DUnSDAqFzI/X4qum3vjFnSq
-V+1M5pIyXtGdp2O4HLiQb8bz6ChJ9Xp+xTJ9pYy4zNKTaAndZImBphriFCog/BcH
-R+T4cGM6zQ0L+JFaz232SOYAjaalpGuD+z5EKFYDUaVbBn2RV5Q=
-=QyPU
+iQIzBAEBCgAdFiEEGfD0EIDZtAmGkhEmiEVBnx3uS2QFAms1Y+MACgkQiEVBnx3u
+S2THoA/9EtFryQsc9iNRyAh4mHuSoOy35s2tSueY6Pa3PPrcXlb6sVyD3eu3mUUY
+LDaBT4DuvRXxhe/jFgwjwR2tXhA/iuEUTLZC5qLMxWfRmODLwHsEPSIig9y+QnM2
+gRerPkOqMGTpkEmPv48XyGKEZOvwzkSW3bJrIn432dQ8fbcBeotn8Jx13ZVMwg1D
+Vd4I7GeuzIT8AvWCnj/qQ/IYm+rshf9jcxpRPeh5HWSzok4M4G2fPIrWQF4z/Bib
+o64ZuoDwAsbJU6M9tU26sDS32hY9w7XsACxkKmrmuRIozWF6XivvVr1A5PkOua5I
+PgUh+PldnoyyBt6RhHFWN5BqQTL4F0OH4FbvuKL0t/kMleTsut59WCzYcy4Eih0a
+8OOCE+mIY3CTNps14cVtk4AHTspRlWQKTa1W3+pHX79rQa3ZG57JZXEbTbB/zCRy
+HQGriLjhA3EZI2PbH0VPi1tTztfSJRjcf0GS86Ukwobpf7+fL3cke4Xzs4zq5kE7
+MmRU95JC7ZhdFwR+/Z1w4uUzrY6jKUQNgRb6wG1IfxkRA3lquhDS6HpCl8vG2lAh
+LXzHPYaHRBbIiRIoLl51KHLUTu0kanH2e3Z28V3nR0TgwSfXhEba9Cg09Wz8AGr3
+hwvJOuzEW1mjJy9vyGQ8q51oNEnG/CODryZdYV3YZ2WwTQSRz/w=
+=zQph
 -----END PGP SIGNATURE-----
