@@ -203,6 +203,7 @@ usr/lib/systemd/system/plasmalogin.service	    kde/plasma-login-manager
 usr/lib/systemd/system/scx_loader.service	    admin/scx-loader
 usr/lib/systemd/system/soplos-gaming-panel.service	    utils/soplos-gaming-panel
 usr/lib/systemd/system/systemd-boot-btrfsd.service	    admin/systemd-boot-btrfs
+usr/lib/systemd/system/xfs_healer@.service.d/soplos.conf	    admin/soplos-release
 usr/lib/systemd/user/app-com.mitchellh.ghostty.service	    utils/ghostty,utils/ghostty-tip
 usr/lib/systemd/user/plasma-login-kwin_wayland.service	    kde/plasma-login-manager
 usr/lib/systemd/user/plasma-login-wayland.target	    kde/plasma-login-manager
