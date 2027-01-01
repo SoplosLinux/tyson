@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20261231T231945
+Time: 20270101T064720
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -4220,6 +4220,18 @@ Provides:
   binaries:
     - "soplos-terminal"
 Releases:
+  - version: "3.0.0-4"
+    type: stable
+    unix-timestamp: 1798761600
+    description:
+      C: "<p>Soplos Terminal in the default applications of Xfce.</p><ul><li>In Xfce, choose Soplos Terminal from the list of terminal emulators in the default applications.</li></ul>"
+      de: "<p>Soplos Terminal bei den Standardanwendungen von Xfce.</p><ul><li>Wähle Soplos Terminal in Xfce aus der Liste der Terminal-Emulatoren bei den Standardanwendungen.</li></ul>"
+      es: "<p>Soplos Terminal en las aplicaciones predeterminadas de Xfce.</p><ul><li>En Xfce, elige Soplos Terminal en la lista de emuladores de terminal de las aplicaciones predeterminadas.</li></ul>"
+      fr: "<p>Soplos Terminal dans les applications par défaut de Xfce.</p><ul><li>Dans Xfce, choisis Soplos Terminal dans la liste des émulateurs de terminal des applications par défaut.</li></ul>"
+      it: "<p>Soplos Terminal nelle applicazioni predefinite di Xfce.</p><ul><li>In Xfce, scegli Soplos Terminal nell'elenco degli emulatori di terminale delle applicazioni predefinite.</li></ul>"
+      pt: "<p>Soplos Terminal nas aplicações predefinidas do Xfce.</p><ul><li>No Xfce, escolhe o Soplos Terminal na lista de emuladores de terminal das aplicações predefinidas.</li></ul>"
+      ro: "<p>Soplos Terminal în aplicațiile implicite din Xfce.</p><ul><li>În Xfce, alege Soplos Terminal din lista emulatoarelor de terminal de la aplicațiile implicite.</li></ul>"
+      ru: "<p>Soplos Terminal в приложениях по умолчанию Xfce.</p><ul><li>В Xfce выбери Soplos Terminal в списке эмуляторов терминала в приложениях по умолчанию.</li></ul>"
   - version: "3.0.0-3"
     type: stable
     unix-timestamp: 1798416000
