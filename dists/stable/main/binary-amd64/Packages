@@ -562,18 +562,18 @@ Description: GRUB theme package for Soplos Linux Tyson.
  Build date: 2026-09-28
 
 Package: soplos-icons
-Version: 1.0.1-4
+Version: 1.0.1-5
 Architecture: all
 Recommends: tela-soplos-icons
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://github.com/SoplosLinux/soplos-icons
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-icons/soplos-icons_1.0.1-4_all.deb
-Size: 432528
-SHA256: fd3b7afceff6898f55c3e801613ceabe9f20ad517d79b598e9072eb658e13ba7
-SHA1: d6945dae3a776d69914dea7eae25ffc1f42230f7
-MD5sum: ce3ce8794f463eb23c9ac890360aa05e
+Filename: pool/main/s/soplos-icons/soplos-icons_1.0.1-5_all.deb
+Size: 434744
+SHA256: f3241c4e87d369a8ed36365d7bff94e046d649c6512b47bd7bb624655ac66fd2
+SHA1: c8df9590d7bffab4e22678360eb38d3013948a3c
+MD5sum: c35b75d43adb3522095e8e9fee121595
 Description: Soplos Icons, the original icon theme of Soplos Linux
  An original SVG icon theme in amber, orange, red and graphite, installed in
  /usr/share/icons/Soplos. Icons it does not have are looked for in the Tela
@@ -581,7 +581,7 @@ Description: Soplos Icons, the original icon theme of Soplos Linux
  are installed.
  .
  Artwork by Sergi Perich and Juanjo Menent.
- Build date: 2026-12-27
+ Build date: 2027-01-01
 
 Package: soplos-kernel-installer
 Version: 3.0.1-1
