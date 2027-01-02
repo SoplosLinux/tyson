@@ -99,6 +99,28 @@
     <category>Game</category>
   </categories>
   <releases>
+    <release version="3.0.0-4" date="2027-01-02">
+      <description>
+        <p>The balanced and quiet profiles now work on processors that do not offer the schedutil governor.</p>
+        <p xml:lang="es">Los perfiles Equilibrado y Silencioso ya funcionan en procesadores que no ofrecen el gobernador schedutil.</p>
+        <p xml:lang="fr">Les profils Équilibré et Silencieux fonctionnent désormais sur les processeurs qui n'offrent pas le gouverneur schedutil.</p>
+        <p xml:lang="pt">Os perfis Equilibrado e Silencioso já funcionam em processadores que não oferecem o governador schedutil.</p>
+        <p xml:lang="de">Die Profile Ausgewogen und Leise funktionieren jetzt auch auf Prozessoren, die den Governor schedutil nicht anbieten.</p>
+        <p xml:lang="it">I profili Bilanciato e Silenzioso ora funzionano sui processori che non offrono il governor schedutil.</p>
+        <p xml:lang="ru">Профили «Сбалансированный» и «Тихий» теперь работают на процессорах, которые не предлагают регулятор schedutil.</p>
+        <p xml:lang="ro">Profilurile Echilibrat și Silențios funcționează acum pe procesoarele care nu oferă guvernatorul schedutil.</p>
+        <ul>
+          <li>Fixed: on processors whose driver manages the frequency itself (amd-pstate or intel_pstate in active mode), the balanced and quiet profiles failed with "this kernel does not offer schedutil". They now use the powersave governor there.</li>
+          <li xml:lang="es">Corregido: en procesadores cuyo controlador gestiona la frecuencia por sí mismo (amd-pstate o intel_pstate en modo activo), los perfiles Equilibrado y Silencioso fallaban con «this kernel does not offer schedutil». Ahora usan allí el gobernador powersave.</li>
+          <li xml:lang="fr">Corrigé : sur les processeurs dont le pilote gère lui-même la fréquence (amd-pstate ou intel_pstate en mode actif), les profils Équilibré et Silencieux échouaient avec « this kernel does not offer schedutil ». Ils utilisent désormais le gouverneur powersave.</li>
+          <li xml:lang="pt">Corrigido: em processadores cujo controlador gere a frequência por si próprio (amd-pstate ou intel_pstate em modo ativo), os perfis Equilibrado e Silencioso falhavam com «this kernel does not offer schedutil». Agora usam aí o governador powersave.</li>
+          <li xml:lang="de">Behoben: Bei Prozessoren, deren Treiber die Frequenz selbst verwaltet (amd-pstate oder intel_pstate im aktiven Modus), schlugen die Profile Ausgewogen und Leise mit „this kernel does not offer schedutil“ fehl. Dort wird jetzt der Governor powersave verwendet.</li>
+          <li xml:lang="it">Risolto: sui processori il cui driver gestisce da sé la frequenza (amd-pstate o intel_pstate in modalità attiva), i profili Bilanciato e Silenzioso fallivano con «this kernel does not offer schedutil». Ora usano il governor powersave.</li>
+          <li xml:lang="ru">Исправлено: на процессорах, драйвер которых сам управляет частотой (amd-pstate или intel_pstate в активном режиме), профили «Сбалансированный» и «Тихий» завершались ошибкой «this kernel does not offer schedutil». Теперь там используется регулятор powersave.</li>
+          <li xml:lang="ro">Corectat: pe procesoarele al căror driver gestionează singur frecvența (amd-pstate sau intel_pstate în mod activ), profilurile Echilibrat și Silențios eșuau cu „this kernel does not offer schedutil”. Acum folosesc acolo guvernatorul powersave.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.0-3" date="2026-12-09">
       <description>
         <p>Fixes the images that showed as black squares on real hardware.</p>

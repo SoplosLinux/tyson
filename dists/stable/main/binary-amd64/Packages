@@ -511,20 +511,20 @@ Description: Reject WOFF/WOFF2 web fonts in fontconfig
  configuration, and restores Type1 fonts.
 
 Package: soplos-gaming-panel
-Version: 3.0.0-3
+Version: 3.0.0-4
 Architecture: amd64
-Installed-Size: 9882
+Installed-Size: 9886
 Maintainer: Sergi Perich <info@soploslinux.com>
 Homepage: https://soplos.org
 Depends: pciutils, x11-utils, xdotool, wmctrl, libgtk-layer-shell0, scx-loader, scx-scheds, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: gamemode, mangohud, pkexec
 Priority: optional
 Section: utils
-Filename: pool/main/s/soplos-gaming-panel/soplos-gaming-panel_3.0.0-3_amd64.deb
-Size: 5222830
-SHA256: e32c9b1dbc346f2eb6430e0eb945b86791cb2a93daa3de03b709db031094e3e6
-SHA1: 91dda8171def0f2e2421579716dbc51d63153a7b
-MD5sum: 3d494890cf503f8723a9c030e47b45c8
+Filename: pool/main/s/soplos-gaming-panel/soplos-gaming-panel_3.0.0-4_amd64.deb
+Size: 5224256
+SHA256: 00ac564b0dae02e51ff38a602f2c7ad14d6334f13afbdcfd4d507b49815c6a7a
+SHA1: b651cb9057e3808a88f4d40b86c88083d30cca12
+MD5sum: 0815094b3f5698b1c368a8e6b196cb8b
 Description: Live gaming companion for Soplos Linux
  Control GameMode while playing, read and write the configuration of MangoHud, watch the use of the machine and open the games of Steam, Lutris and Heroic, from a small overlay drawn over the game.
 
