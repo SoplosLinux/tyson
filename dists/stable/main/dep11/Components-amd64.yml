@@ -3,7 +3,7 @@ File: DEP-11
 Version: '1.0'
 Origin: "SoplosLinux"
 MediaBaseUrl: "https://raw.githubusercontent.com/SoplosLinux/tyson/main/media"
-Time: 20270102T104439
+Time: 20270102T110911
 ---
 Type: desktop-application
 ID: "com.mitchellh.ghostty"
@@ -1823,6 +1823,18 @@ Provides:
   binaries:
     - "soplos-linux-installer"
 Releases:
+  - version: "3.0.1-8"
+    type: stable
+    unix-timestamp: 1798848000
+    description:
+      C: "<p>Fixes the boot of systems installed with encryption and swap for hibernation.</p><ul><li>Fixed: with encryption and swap for hibernation, the installed system could wait forever for the swap after you entered the passphrase.</li></ul>"
+      de: "<p>Behebt den Start von Systemen, die mit Verschlüsselung und Swap für den Ruhezustand installiert wurden.</p><ul><li>Behoben: Mit Verschlüsselung und Swap für den Ruhezustand konnte das installierte System nach Eingabe deiner Passphrase endlos auf den Swap warten.</li></ul>"
+      es: "<p>Corrige el arranque de los sistemas instalados con cifrado y swap para hibernar.</p><ul><li>Corregido: con cifrado y swap para hibernar, el sistema instalado podía quedarse esperando el swap para siempre después de escribir tu contraseña.</li></ul>"
+      fr: "<p>Corrige le démarrage des systèmes installés avec chiffrement et swap pour l’hibernation.</p><ul><li>Corrigé : avec chiffrement et swap pour l’hibernation, le système installé pouvait attendre le swap indéfiniment après la saisie de ta phrase secrète.</li></ul>"
+      it: "<p>Corregge l’avvio dei sistemi installati con cifratura e swap per l’ibernazione.</p><ul><li>Corretto: con cifratura e swap per l’ibernazione, il sistema installato poteva attendere lo swap all’infinito dopo l’inserimento della tua passphrase.</li></ul>"
+      pt: "<p>Corrige o arranque dos sistemas instalados com encriptação e swap para hibernação.</p><ul><li>Corrigido: com encriptação e swap para hibernação, o sistema instalado podia ficar à espera do swap para sempre depois de introduzires a tua palavra-passe.</li></ul>"
+      ro: "<p>Corectează pornirea sistemelor instalate cu criptare și swap pentru hibernare.</p><ul><li>Corectat: cu criptare și swap pentru hibernare, sistemul instalat putea aștepta la nesfârșit partiția swap după ce introduceai parola.</li></ul>"
+      ru: "<p>Исправлена загрузка систем, установленных с шифрованием и разделом подкачки для гибернации.</p><ul><li>Исправлено: при шифровании и разделе подкачки для гибернации установленная система могла бесконечно ждать этот раздел после ввода твоей парольной фразы.</li></ul>"
   - version: "3.0.1-7"
     type: stable
     unix-timestamp: 1798588800

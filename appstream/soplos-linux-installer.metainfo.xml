@@ -276,6 +276,28 @@
   </screenshots>
 
   <releases>
+    <release version="3.0.1-8" date="2027-01-02">
+      <description>
+        <p>Fixes the boot of systems installed with encryption and swap for hibernation.</p>
+        <p xml:lang="es">Corrige el arranque de los sistemas instalados con cifrado y swap para hibernar.</p>
+        <p xml:lang="fr">Corrige le démarrage des systèmes installés avec chiffrement et swap pour l’hibernation.</p>
+        <p xml:lang="pt">Corrige o arranque dos sistemas instalados com encriptação e swap para hibernação.</p>
+        <p xml:lang="de">Behebt den Start von Systemen, die mit Verschlüsselung und Swap für den Ruhezustand installiert wurden.</p>
+        <p xml:lang="it">Corregge l’avvio dei sistemi installati con cifratura e swap per l’ibernazione.</p>
+        <p xml:lang="ro">Corectează pornirea sistemelor instalate cu criptare și swap pentru hibernare.</p>
+        <p xml:lang="ru">Исправлена загрузка систем, установленных с шифрованием и разделом подкачки для гибернации.</p>
+        <ul>
+          <li>Fixed: with encryption and swap for hibernation, the installed system could wait forever for the swap after you entered the passphrase.</li>
+          <li xml:lang="es">Corregido: con cifrado y swap para hibernar, el sistema instalado podía quedarse esperando el swap para siempre después de escribir tu contraseña.</li>
+          <li xml:lang="fr">Corrigé : avec chiffrement et swap pour l’hibernation, le système installé pouvait attendre le swap indéfiniment après la saisie de ta phrase secrète.</li>
+          <li xml:lang="pt">Corrigido: com encriptação e swap para hibernação, o sistema instalado podia ficar à espera do swap para sempre depois de introduzires a tua palavra-passe.</li>
+          <li xml:lang="de">Behoben: Mit Verschlüsselung und Swap für den Ruhezustand konnte das installierte System nach Eingabe deiner Passphrase endlos auf den Swap warten.</li>
+          <li xml:lang="it">Corretto: con cifratura e swap per l’ibernazione, il sistema installato poteva attendere lo swap all’infinito dopo l’inserimento della tua passphrase.</li>
+          <li xml:lang="ro">Corectat: cu criptare și swap pentru hibernare, sistemul instalat putea aștepta la nesfârșit partiția swap după ce introduceai parola.</li>
+          <li xml:lang="ru">Исправлено: при шифровании и разделе подкачки для гибернации установленная система могла бесконечно ждать этот раздел после ввода твоей парольной фразы.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.0.1-7" date="2026-12-30">
       <description>
         <p>The installed system no longer comes with the rar compressor; unrar stays.</p>
