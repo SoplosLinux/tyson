@@ -602,17 +602,17 @@ Description: Build and install Linux kernels on Soplos Linux
  Build your own Linux kernel with an assistant, install ready-made kernels from Soplos, Debian, XanMod and Liquorix, see and remove the installed ones, and set up Secure Boot step by step for GRUB, systemd-boot and Limine.
 
 Package: soplos-kwin-decoration
-Version: 0.1.0+plasma6.7
+Version: 0.1.0+plasma6.7-1
 Architecture: amd64
 Maintainer: Soplos Linux
 Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.0), libkdecorations3-6 (>= 4:6.4.91), libkf6coreaddons6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libstdc++6 (>= 5), plasma-version-base-6.7
 Priority: optional
 Section: kde
-Filename: pool/main/s/soplos-kwin-decoration/soplos-kwin-decoration_0.1.0+plasma6.7_amd64.deb
-Size: 20676
-SHA256: c362277c3a54a78611d9dcc2cbb6e20a24d3cc22ad392cba600d4b5276bacb50
-SHA1: 83b3574e6062cf20d18ccf5f08641fa0f668f677
-MD5sum: 2198f889971f8bc93541d6ebc06e274b
+Filename: pool/main/s/soplos-kwin-decoration/soplos-kwin-decoration_0.1.0+plasma6.7-1_amd64.deb
+Size: 20660
+SHA256: 9ac0dc6298ac9f6f935296fac54ceffa9d57074930d7193ac7db39daa85fee07
+SHA1: c6ce652e50d8b133dd154324302a80d4ef7c40a8
+MD5sum: 57a27ec05a69e72855845f1fce8b8223
 Description: Soplos window decoration for KWin
  Window decoration with the header, buttons and rounded corners of the
  Soplos applications. It follows the light or dark color scheme.
@@ -930,18 +930,18 @@ Description: Terminal emulator for Soplos Linux
  Terminal emulator for Soplos Linux with tabs and an overview of them, split panes and images in the kitty graphics protocol, in the style of the other Soplos 3.0 applications.
 
 Package: soplos-themes
-Version: 0.1.1
+Version: 0.1.1-1
 Architecture: all
 Maintainer: Sergi Perich <info@soploslinux.com>
 Depends: librsvg2-common, libglib2.0-bin, procps
 Homepage: https://soplos.org
 Priority: optional
 Section: x11
-Filename: pool/main/s/soplos-themes/soplos-themes_0.1.1_all.deb
-Size: 37436
-SHA256: 1fe7a8c5bb27da3b087ad8408a2680f96fdbfff35913c1db65d962cd5ffd2081
-SHA1: 96d9b1a7c36cb76c8fb5166980aa951ff591eba6
-MD5sum: be87018ac4cd253c89a1f9459717bab1
+Filename: pool/main/s/soplos-themes/soplos-themes_0.1.1-1_all.deb
+Size: 37400
+SHA256: 1f294ee6ff5397afb2b5180ad2c484044e48dde13a50bf5b2e5a9e2867afb1fe
+SHA1: 1fd333485e5a8af9312cc024bb1357b9a87afbb8
+MD5sum: 7502d503ffac3170571d7e1e80b43619
 Description: Soplos desktop themes
  Dark and light themes matching the Soplos 3.0 applications.
 
